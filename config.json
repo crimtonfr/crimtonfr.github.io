@@ -1,0 +1,36 @@
+{
+  "site_url": "https://crimtonfr.github.io",
+  "name": "CRIMTON",
+  "tagline": "Le média qui touche. Toujours sourcé.",
+  "description": "CRIMTON : actualité, faits divers, insolite et histoires qui touchent. Toujours sourcé.",
+  "handle": "@crimtonfr",
+  "posts_per_page": 20,
+  "default_category": "actualite",
+  "categories": [
+    {"name": "Actualité", "slug": "actualite"},
+    {"name": "Faits divers", "slug": "faits-divers"},
+    {"name": "Insolite", "slug": "insolite"},
+    {"name": "Touchant", "slug": "touchant"},
+    {"name": "Sport", "slug": "sport"},
+    {"name": "Économie", "slug": "economie"},
+    {"name": "Citation", "slug": "citation"}
+  ],
+  "socials": [
+    {"id": "fb", "name": "Facebook", "url": "https://www.facebook.com/crimtonfr"},
+    {"id": "ig", "name": "Instagram", "url": "https://www.instagram.com/crimtonfr"},
+    {"id": "yt", "name": "YouTube", "url": "https://www.youtube.com/@crimtonfr"},
+    {"id": "tt", "name": "TikTok", "url": "https://www.tiktok.com/@crimton.fr"},
+    {"id": "x", "name": "X", "url": "https://x.com/crimtonfr"},
+    {"id": "bs", "name": "Bluesky", "url": "https://bsky.app/profile/crimtonfr.bsky.social"},
+    {"id": "tg", "name": "Telegram", "url": "https://t.me/crimtonFR"}
+  ],
+  "contact": {
+    "email": "Crimtoncontact@gmail.com",
+    "telegram": "contact_crimton"
+  },
+  "legal": {
+    "editeur": "CRIMTON",
+    "responsable": "",
+    "mis_a_jour": "6 décembre 2026"
+  }
+}

@@ -1,0 +1,990 @@
+#!/usr/bin/env python3
+"""CRIMTON : transforme les publications d'un canal Telegram en site web statique.
+
+Commandes :
+    python3 crimton.py fetch   récupère les nouvelles publications Telegram
+    python3 crimton.py build   construit le site dans le dossier _site
+    python3 crimton.py all     fetch puis build
+
+Aucune dépendance externe : uniquement la bibliothèque standard de Python.
+Secrets lus dans l'environnement : TELEGRAM_BOT_TOKEN, TELEGRAM_CHANNEL.
+"""
+import datetime as dt
+import hashlib
+import html
+import json
+import os
+import pathlib
+import re
+import shutil
+import sys
+import unicodedata
+import urllib.error
+import urllib.parse
+import urllib.request
+
+ROOT = pathlib.Path(__file__).resolve().parent
+DATA = ROOT / "data"
+IMAGES = ROOT / "images"
+OUT = ROOT / "_site"
+PAIR_WINDOW = 3600  # une photo sans légende + le texte qui suit dans l'heure = une publication
+TZ_FALLBACK = dt.timezone(dt.timedelta(hours=1))  # heure du Cameroun pour l'affichage sans JavaScript
+
+
+# ----------------------------------------------------------------------------
+# Outils
+# ----------------------------------------------------------------------------
+def load_json(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return default
+
+
+def save_json(path, obj):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1, sort_keys=True)
+        f.write("\n")
+    os.replace(tmp, path)
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def slugify(s, maxlen=60):
+    s = unicodedata.normalize("NFKD", str(s)).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    if len(s) > maxlen:
+        s = s[:maxlen].rsplit("-", 1)[0] or s[:maxlen]
+    return s or "publication"
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+# ----------------------------------------------------------------------------
+# Telegram
+# ----------------------------------------------------------------------------
+class TelegramError(Exception):
+    pass
+
+
+def tg_call(token, method, params=None):
+    url = "https://api.telegram.org/bot%s/%s" % (token, method)
+    data = json.dumps(params or {}).encode()
+    req = urllib.request.Request(url, data=data, headers={"Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            res = json.load(r)
+    except urllib.error.HTTPError as e:
+        try:
+            res = json.load(e)
+        except Exception:
+            raise TelegramError("%s : erreur HTTP %s" % (method, e.code))
+    except Exception as e:  # le jeton ne doit jamais apparaître dans les journaux
+        raise TelegramError("%s : %s" % (method, type(e).__name__))
+    if not res.get("ok"):
+        raise TelegramError("%s : %s" % (method, res.get("description", "erreur")))
+    return res["result"]
+
+
+def tg_download(token, file_id, dest):
+    info = tg_call(token, "getFile", {"file_id": file_id})
+    url = "https://api.telegram.org/file/bot%s/%s" % (token, info["file_path"])
+    try:
+        with urllib.request.urlopen(url, timeout=60) as r, open(dest, "wb") as f:
+            shutil.copyfileobj(r, f)
+    except Exception as e:
+        if dest.exists():
+            dest.unlink()
+        raise TelegramError("téléchargement : %s" % type(e).__name__)
+
+
+# ----------------------------------------------------------------------------
+# Texte Telegram -> HTML (les positions des entités sont en UTF-16)
+# ----------------------------------------------------------------------------
+def u16(s):
+    return s.encode("utf-16-le")
+
+
+def u16slice(b, a, z):
+    return b[a * 2:z * 2].decode("utf-16-le", "ignore")
+
+
+def safe_url(u):
+    u = (u or "").strip()
+    return u if re.match(r"^https?://", u, re.I) else ""
+
+
+def short_url(u):
+    s = re.sub(r"^https?://(www\.)?", "", u).rstrip("/")
+    return s if len(s) <= 48 else s[:45] + "…"
+
+
+def render_range(text, entities, a, z, skip=(), mark_bold=False):
+    """HTML de text[a:z] (positions UTF-16). skip = plages à supprimer."""
+    b = u16(text)
+    pts = {a, z}
+    for e in entities:
+        for p in (e["offset"], e["offset"] + e["length"]):
+            if a < p < z:
+                pts.add(p)
+    for s0, s1 in skip:
+        for p in (s0, s1):
+            if a < p < z:
+                pts.add(p)
+    pts = sorted(pts)
+    out = []
+    for x, y in zip(pts, pts[1:]):
+        if any(s0 <= x and y <= s1 for s0, s1 in skip):
+            continue
+        seg = u16slice(b, x, y)
+        h = esc(seg)
+        active = [e for e in entities if e["offset"] <= x and y <= e["offset"] + e["length"]]
+        for e in active:
+            t = e.get("type")
+            if t == "text_link" and safe_url(e.get("url")):
+                h = '<a href="%s" target="_blank" rel="noopener noreferrer nofollow">%s</a>' % (esc(safe_url(e["url"])), h)
+            elif t == "url" and safe_url(seg):
+                u = safe_url(seg)
+                h = '<a href="%s" target="_blank" rel="noopener noreferrer nofollow">%s</a>' % (esc(u), esc(short_url(u)))
+            elif t == "bold":
+                h = "<mark>%s</mark>" % h if mark_bold else "<strong>%s</strong>" % h
+            elif t == "italic":
+                h = "<em>%s</em>" % h
+            elif t == "underline":
+                h = "<u>%s</u>" % h
+            elif t == "strikethrough":
+                h = "<s>%s</s>" % h
+            elif t == "code":
+                h = "<code>%s</code>" % h
+        out.append(h)
+    return "".join(out)
+
+
+def split_title(text):
+    """Renvoie (début_titre, fin_titre, début_corps) en positions UTF-16, hors espaces."""
+    b = u16(text)
+    n = len(b) // 2
+    i = 0
+    while i < n and u16slice(b, i, i + 1).isspace():
+        i += 1
+    j = i
+    while j < n and u16slice(b, j, j + 1) != "\n":
+        j += 1
+    return i, j, min(j + 1, n)
+
+
+def hashtag_ranges(text, entities, categories):
+    """Renvoie (plages à masquer, slug de rubrique trouvé ou None)."""
+    skip, found = [], None
+    b = u16(text)
+    for e in entities:
+        if e.get("type") != "hashtag":
+            continue
+        tag = norm(u16slice(b, e["offset"], e["offset"] + e["length"]))
+        for c in categories:
+            if tag in (norm(c["name"]), norm(c["slug"])):
+                skip.append((e["offset"], e["offset"] + e["length"]))
+                found = found or c["slug"]
+                break
+    return skip, found
+
+
+def clean_html_block(h):
+    h = re.sub(r"(<br>\s*)+$", "", h.strip())
+    return re.sub(r"^(<br>\s*)+", "", h)
+
+
+def body_to_html(h):
+    paras = [p for p in re.split(r"\n\s*\n", h) if p.strip()]
+    out = []
+    for p in paras:
+        p = p.strip("\n ").replace("\n", "<br>")
+        plain = norm(re.sub(r"<[^>]+>", "", p))
+        cls = ' class="src"' if plain.startswith("source") else ""
+        out.append("<p%s>%s</p>" % (cls, p))
+    return "\n".join(out)
+
+
+def parse_post(raw, categories, default_slug):
+    """raw = {"text":…, "entities":[…]}. Renvoie les champs d'affichage."""
+    text = raw.get("text") or ""
+    ents = raw.get("entities") or []
+    skip, cat = hashtag_ranges(text, ents, categories)
+    n = len(u16(text)) // 2
+    ts, te, bs = split_title(text)
+    title_html = clean_html_block(render_range(text, ents, ts, te, skip, mark_bold=True))
+    title_plain = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", title_html))).strip()
+    marked = "".join(re.findall(r"<mark>(.*?)</mark>", title_html))
+    marked_plain = re.sub(r"\s", "", html.unescape(re.sub(r"<[^>]+>", "", marked)))
+    all_plain = re.sub(r"\s", "", title_plain)
+    if all_plain and len(marked_plain) >= 0.9 * len(all_plain):  # tout le titre en gras : pas de blocs
+        title_html = re.sub(r"</?mark>", "", title_html)
+    body_raw = render_range(text, ents, bs, n, skip)
+    body_html = body_to_html(body_raw)
+    body_plain = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", body_html))).strip()
+    first_p = ""
+    for m in re.finditer(r"<p( class=\"src\")?>(.*?)</p>", body_html, re.S):
+        if not m.group(1):
+            first_p = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", m.group(2)))).strip()
+            break
+    return {
+        "title_html": title_html,
+        "title": title_plain or "Publication",
+        "body_html": body_html,
+        "excerpt": first_p or body_plain,
+        "category": cat or default_slug,
+    }
+
+
+# ----------------------------------------------------------------------------
+# Réception des publications
+# ----------------------------------------------------------------------------
+def iso(ts):
+    return dt.datetime.fromtimestamp(ts, dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def find_post(posts, msg_id):
+    for p in posts:
+        if msg_id in p.get("msg_ids", []):
+            return p
+    return None
+
+
+def ingest(update, state, posts, config, downloader=None):
+    """Applique une mise à jour Telegram. Renvoie True si les publications ont changé."""
+    edited = "edited_channel_post" in update
+    msg = update.get("channel_post") or update.get("edited_channel_post")
+    if not msg:
+        return False
+    if msg.get("chat", {}).get("id") != state.get("chat_id"):
+        return False  # seul le canal configuré compte
+    mid = msg["message_id"]
+    date = msg.get("date", 0)
+    text = msg.get("text")
+    caption = msg.get("caption")
+    photo = msg.get("photo")
+    default_slug = config.get("default_category", "actualite")
+    cats = config.get("categories", [])
+
+    # --- commande de suppression : répondre « supprimer » à une publication
+    if text is not None and norm(text) == "supprimer":
+        target = find_post(posts, (msg.get("reply_to_message") or {}).get("message_id"))
+        if target:
+            posts.remove(target)
+            if target.get("image"):
+                try:
+                    (ROOT / target["image"]).unlink()
+                except OSError:
+                    pass
+            return True
+        return False
+
+    # --- photo
+    if photo:
+        biggest = photo[-1]
+        group = msg.get("media_group_id")
+        existing = find_post(posts, mid)
+        if existing:  # modification d'une publication existante
+            changed = False
+            if caption is not None and existing["msg_ids"][0] == mid:
+                existing["raw"] = {"text": caption, "entities": msg.get("caption_entities", [])}
+                changed = True
+            if existing.get("photo_uid") != biggest.get("file_unique_id") and existing["msg_ids"][0] == mid:
+                existing["photo_uid"] = biggest.get("file_unique_id")
+                existing["file_id"] = biggest["file_id"]
+                existing["image"] = None
+                changed = True
+            return changed
+        if group and group in state.get("groups", []):
+            return False  # seule la première photo d'un album est gardée
+        if group:
+            state["groups"] = (state.get("groups", []) + [group])[-30:]
+        if caption:
+            posts.append({
+                "id": mid, "slug": "%s-%d" % (slugify(caption.split("\n", 1)[0] or "publication"), mid),
+                "date": iso(date), "msg_ids": [mid], "image": None,
+                "file_id": biggest["file_id"], "photo_uid": biggest.get("file_unique_id"),
+                "raw": {"text": caption, "entities": msg.get("caption_entities", [])},
+            })
+            fix_slug(posts[-1], cats, default_slug)
+            return True
+        state["pending"] = {"id": mid, "date": date, "file_id": biggest["file_id"],
+                            "uid": biggest.get("file_unique_id")}
+        return False
+
+    # --- texte
+    if text is not None and text.strip():
+        existing = find_post(posts, mid)
+        if existing:
+            existing["raw"] = {"text": text, "entities": msg.get("entities", [])}
+            return True
+        pend = state.get("pending")
+        post = {"id": mid, "date": iso(date), "msg_ids": [mid], "image": None,
+                "raw": {"text": text, "entities": msg.get("entities", [])}}
+        if pend and 0 <= date - pend["date"] <= PAIR_WINDOW and not edited:
+            post["id"] = pend["id"]
+            post["date"] = iso(pend["date"])
+            post["msg_ids"] = [pend["id"], mid]
+            post["file_id"] = pend["file_id"]
+            post["photo_uid"] = pend.get("uid")
+        state["pending"] = None
+        post["slug"] = "p-%d" % post["id"]
+        fix_slug(post, cats, default_slug)
+        posts.append(post)
+        return True
+    return False
+
+
+def fix_slug(post, cats, default_slug):
+    info = parse_post(post["raw"], cats, default_slug)
+    post["slug"] = "%s-%d" % (slugify(info["title"]), post["id"])
+
+
+def fetch_images(token, posts, downloader=None):
+    dl = downloader or (lambda fid, dest: tg_download(token, fid, dest))
+    changed = False
+    for p in posts:
+        if not p.get("image") and p.get("file_id"):
+            dest = IMAGES / ("%d.jpg" % p["id"])
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            try:
+                dl(p["file_id"], dest)
+                p["image"] = "images/%d.jpg" % p["id"]
+                changed = True
+            except TelegramError as e:
+                log("Image non téléchargée (nouvel essai au prochain passage) :", e)
+    return changed
+
+
+def resolve_chat(token, channel, state):
+    try:
+        chat = tg_call(token, "getChat", {"chat_id": channel})
+        state["chat_id"] = chat["id"]
+        state["channel_username"] = chat.get("username", "")
+        return True
+    except TelegramError as e:
+        log("Canal introuvable avec TELEGRAM_CHANNEL :", e)
+        return bool(state.get("chat_id"))  # on retombe sur l'identifiant mémorisé
+
+
+def cmd_fetch():
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    channel = os.environ.get("TELEGRAM_CHANNEL", "").strip()
+    if not token or not channel:
+        log("TELEGRAM_BOT_TOKEN ou TELEGRAM_CHANNEL manquant : récupération ignorée.")
+        return False
+    config = load_json(ROOT / "config.json", {})
+    state = load_json(DATA / "state.json", {})
+    posts = load_json(DATA / "posts.json", [])
+    before = json.dumps([state, posts], sort_keys=True)
+    if not resolve_chat(token, channel, state):
+        log("Impossible de trouver le canal. Vérifiez TELEGRAM_CHANNEL et que le bot est administrateur.")
+        return False
+    changed = False
+    while True:
+        params = {"limit": 100, "timeout": 0, "allowed_updates": ["channel_post", "edited_channel_post"]}
+        if state.get("offset"):
+            params["offset"] = state["offset"]
+        try:
+            updates = tg_call(token, "getUpdates", params)
+        except TelegramError as e:
+            log("Lecture de Telegram impossible :", e)
+            break
+        for u in updates:
+            changed |= ingest(u, state, posts, config)
+            state["offset"] = u["update_id"] + 1
+        if len(updates) < 100:
+            break
+    changed |= fetch_images(token, posts)
+    month = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
+    state["heartbeat"] = month  # un commit par mois : GitHub n'arrête pas le planning
+    posts.sort(key=lambda p: p["date"], reverse=True)
+    if json.dumps([state, posts], sort_keys=True) != before:
+        save_json(DATA / "state.json", state)
+        save_json(DATA / "posts.json", posts)
+        log("Données mises à jour. Publications :", len(posts))
+        return True
+    log("Rien de nouveau.")
+    return False
+
+
+# ----------------------------------------------------------------------------
+# Icônes (SVG)
+# ----------------------------------------------------------------------------
+def svg(inner, cls=""):
+    return '<svg viewBox="0 0 24 24" aria-hidden="true"%s>%s</svg>' % (' class="%s"' % cls if cls else "", inner)
+
+
+IC = {
+    "home": '<path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/>',
+    "sun": '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    "moon": '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
+    "menu": '<path d="M4 7h16M4 12h16M4 17h16"/>',
+    "close": '<path d="M5 5l14 14M19 5L5 19"/>',
+    "back": '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    "share": '<path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/>',
+    "wa": '<path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3l-4.5 1.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.7-2-1-1 .8c-.9-.4-1.7-1.2-2.1-2.1l.8-1-1-2L9 8.5z"/>',
+    "fb": '<path d="M14 8.5V7c0-.8.4-1.2 1.2-1.2H17V3h-2.5C11.8 3 10.5 4.6 10.5 6.8v1.7H8V12h2.5v9H14v-9h2.7l.5-3.5H14z"/>',
+    "link": '<path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.5 1.5"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.5-1.5"/>',
+    "check": '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    "mail": '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/>',
+    "send": '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    "plane": '<path d="M21 4 3 11l6 2.2L11 20l3-4.5 4.5 3.3L21 4z"/><path d="M9 13.2 21 4"/>',
+    "copy": '<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8"/>',
+    "general": '<rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/>',
+    "actualite": '<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h4"/>',
+    "faits-divers": '<path d="M12 3 2.5 20h19L12 3z"/><path d="M12 10v4M12 17v.5"/>',
+    "insolite": '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z"/><path d="M19 17v4M17 19h4"/>',
+    "touchant": '<path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20z"/>',
+    "sport": '<circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5.6 5.6c3.5 3 3.5 9.8 0 12.8M18.4 5.6c-3.5 3-3.5 9.8 0 12.8"/>',
+    "economie": '<path d="M3 20h18"/><path d="M6 20v-6M12 20V9M18 20V5"/><path d="M4 9l5-4 4 3 6-4"/>',
+    "citation": '<path d="M10 7H5v6h4c0 2-1 3-3 3.5M19 7h-5v6h4c0 2-1 3-3 3.5"/>',
+    "culture": '<path d="M4 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4V5zM20 5h-7"/><path d="M20 5v13h-7"/>',
+    "people": '<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7L12 3z"/>',
+    "international": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+    "default": '<circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/>',
+}
+
+
+def icon(name, cls=""):
+    return svg(IC.get(name, IC["default"]), cls)
+
+
+# ----------------------------------------------------------------------------
+# Feuille de style et script
+# ----------------------------------------------------------------------------
+CSS = r'''
+@font-face{font-family:Anton;src:url(fonts/anton.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter400.woff) format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter500.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter700.woff) format("woff");font-weight:600 700;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter800.woff) format("woff");font-weight:800;font-display:swap}
+:root{--bg:#fff;--fg:#0F1419;--fg2:#3E4B56;--mut:#536471;--bd:#EFF3F4;--bd2:#B9CAD3;--dim:rgba(0,0,0,.4);color-scheme:light;
+--cw:min(640px,100vw);--cl:calc((100vw - var(--cw))/2);--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--tbh:calc(53px + var(--sat))}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--fg:#E7E9EA;--fg2:#A7ADB2;--mut:#71767B;--bd:#2F3336;--bd2:#536471;--dim:rgba(91,112,131,.4);color-scheme:dark}}
+:root[data-theme=dark]{--bg:#000;--fg:#E7E9EA;--fg2:#A7ADB2;--mut:#71767B;--bd:#2F3336;--bd2:#536471;--dim:rgba(91,112,131,.4);color-scheme:dark}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.4;
+padding-top:var(--tbh);padding-bottom:calc(76px + var(--sab));min-height:100vh;-webkit-font-smoothing:antialiased}
+body.nodrawer{overflow:auto}
+body.lock{overflow:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+svg{stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--fg);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.topbar{position:fixed;top:0;left:var(--cl);width:var(--cw);height:var(--tbh);padding:var(--sat) 16px 0;display:flex;align-items:center;justify-content:space-between;
+background:var(--bg);z-index:50;transition:transform .25s ease;border-inline:1px solid var(--bd)}
+body.nb .topbar{transform:translateY(-100%)}
+.tbtn{width:36px;height:36px;border-radius:50%;border:1px solid var(--bd2);display:flex;align-items:center;justify-content:center;color:var(--fg);flex:0 0 auto;text-decoration:none}
+.tbtn svg{width:19px;height:19px}
+.btns{display:flex;gap:8px}
+.word,.logo{display:block;background:var(--fg);-webkit-mask:url(logo.png) center/contain no-repeat;mask:url(logo.png) center/contain no-repeat;aspect-ratio:3.1/.72}
+.word{position:absolute;left:50%;top:calc(var(--sat) + 15px);width:93px;height:22px;transform:translateX(-50%)}
+.i-sun{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .i-sun{display:block}:root:not([data-theme=light]) .i-moon{display:none}}
+:root[data-theme=dark] .i-sun{display:block}:root[data-theme=dark] .i-moon{display:none}
+:root[data-theme=light] .i-sun{display:none}:root[data-theme=light] .i-moon{display:block}
+main,.tabs{max-width:var(--cw);margin-inline:auto;border-inline:1px solid var(--bd)}
+main{min-height:60vh}
+.tabs{position:sticky;top:var(--tbh);height:53px;display:flex;overflow-x:auto;border-bottom:1px solid var(--bd);background:var(--bg);z-index:40;white-space:nowrap;scrollbar-width:none;transition:top .25s ease}
+.tabs::-webkit-scrollbar{display:none}
+body.nb .tabs{top:var(--sat)}
+.tab{padding:0 16px;display:flex;align-items:center;font-size:15px;font-weight:500;color:var(--mut);position:relative;text-decoration:none;flex:0 0 auto}
+.tab.on{color:var(--fg);font-weight:700}
+.tab.on:after{content:"";position:absolute;left:16px;right:16px;bottom:0;height:4px;border-radius:2px;background:var(--fg)}
+.meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--mut)}
+.rub{font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--fg);text-transform:uppercase;text-decoration:none}
+.ttl{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.3px;color:var(--fg);overflow-wrap:anywhere}
+.ttl mark{background:var(--fg);color:var(--bg);padding:1px 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.img{width:100%;aspect-ratio:1/1;border-radius:12px;border:1px solid var(--bd);position:relative;overflow:hidden;background:radial-gradient(120% 90% at 30% 20%,#5A5F66 0%,#24272B 50%,#0A0B0C 100%)}
+.img img{width:100%;height:100%;object-fit:cover}
+.noimg:after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.55);-webkit-mask:url(logo.png) center/46% no-repeat;mask:url(logo.png) center/46% no-repeat}
+.hero{display:block;padding:14px 16px 16px;border-bottom:1px solid var(--bd);text-decoration:none;color:inherit}
+.hero .meta{margin-top:14px}
+.hero .ttl{margin-top:8px;font-size:31px;line-height:1.3}
+.exc{margin-top:10px;font-size:15px;line-height:1.45;color:var(--fg2);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.row{display:flex;gap:14px;align-items:flex-start;padding:14px 16px;border-bottom:1px solid var(--bd);text-decoration:none;color:inherit}
+.row .t{flex:1;min-width:0}
+.row .ttl{margin-top:6px;font-size:21px;line-height:1.3}
+.thumb{flex:0 0 112px;width:112px;height:84px;border-radius:10px;border:1px solid var(--bd);position:relative;overflow:hidden;background:radial-gradient(120% 100% at 30% 20%,#5A5F66 0%,#24272B 55%,#0A0B0C 100%)}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb.noimg:after{-webkit-mask-size:62%;mask-size:62%}
+.empty{padding:60px 24px;text-align:center;color:var(--fg2);font-size:17px}
+.empty b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:28px;color:var(--fg);margin-bottom:8px}
+.pager{display:flex;justify-content:space-between;gap:12px;padding:18px 16px}
+.pager a{height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--bd2);display:flex;align-items:center;font-weight:700;font-size:15px;text-decoration:none}
+.post .img{border-radius:0;border-inline:0}
+.pb{padding:14px 16px 0}
+.post .ttl{margin-top:8px;font-size:31px;line-height:1.3}
+.share{display:flex;align-items:center;gap:8px;margin-top:16px;padding:12px 0;border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.sb{height:40px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:700;text-decoration:none;color:var(--fg)}
+.sb.main{background:var(--fg);color:var(--bg);padding:0 18px}
+.sb.main svg{width:18px;height:18px}
+.sb.ic{width:40px;border:1px solid var(--bd2)}
+.sb.ic svg{width:19px;height:19px}
+.sp{flex:1}
+.body{margin-top:16px;font-size:17px;line-height:1.55;color:var(--fg)}
+.body p+p{margin-top:14px}
+.body a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.body p.src{font-size:14px;color:var(--mut)}
+.body p.src a{color:var(--fg2)}
+.more{padding:16px 16px 0;font-size:20px;font-weight:800;margin-top:12px;border-top:1px solid var(--bd)}
+.page{padding:20px 16px 24px}
+.page h1{font-size:26px;font-weight:800;line-height:1.2;margin-bottom:14px}
+.page h2{font-size:18px;font-weight:800;margin:22px 0 6px}
+.page p,.page li{font-size:16px;line-height:1.6;color:var(--fg2)}
+.page p+p{margin-top:10px}
+.page ul{padding-left:20px}
+.page a{color:var(--fg);text-underline-offset:3px}
+.adz{position:fixed;bottom:0;left:var(--cl);width:var(--cw);height:calc(76px + var(--sab));padding:10px 16px var(--sab);border-top:1px solid var(--bd2);background:var(--bg);display:flex;flex-direction:column;justify-content:space-between;z-index:40;border-inline:1px solid var(--bd)}
+.adz .r1{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700;height:16px}
+.adz .r1 small{font-weight:500;color:var(--mut);margin-left:6px;font-size:13px}
+.adz .pub{font-size:9px;letter-spacing:1.5px;font-weight:700;color:var(--mut);border:1px solid var(--bd2);border-radius:999px;padding:2px 7px}
+.adz .soc{display:flex;justify-content:space-between;align-items:center;padding:0 6px}
+.adz .s{display:flex;align-items:center;justify-content:center;height:34px;min-width:30px}
+.adz .s img{height:22px;width:auto}
+.adz .s.yt img{height:17px}.adz .s.x img,.adz .s.bs img{height:20px}
+.dim{position:fixed;inset:0;background:var(--dim);z-index:60;opacity:0;visibility:hidden;transition:opacity .25s}
+.drawer{position:fixed;left:var(--cl);top:0;bottom:0;width:min(272px,84vw);background:var(--bg);border-right:1px solid var(--bd);z-index:70;
+padding:calc(22px + var(--sat)) 0 0;display:flex;flex-direction:column;transform:translateX(-105%);visibility:hidden;transition:transform .25s ease,visibility .25s}
+body.open .dim{opacity:1;visibility:visible}
+body.open .drawer{transform:none;visibility:visible}
+.dh{padding:0 18px;position:relative;height:36px;display:flex;align-items:center}
+.dh .logo{width:116px;height:30px}
+.dh .tbtn{position:absolute;right:14px;top:0}
+.view{display:none;flex-direction:column;flex:1;min-height:0;overflow-y:auto}
+.view.on{display:flex}
+.menu{margin-top:30px;display:flex;flex-direction:column}
+.it{display:flex;align-items:center;gap:20px;height:51px;padding:0 18px;font-size:19px;font-weight:700;color:var(--fg);text-decoration:none;width:100%;text-align:left}
+.it svg{width:25px;height:25px;flex:0 0 25px}
+.it[aria-current=page]{box-shadow:inset 3px 0 0 var(--fg)}
+.foot{margin-top:auto;border-top:1px solid var(--bd);padding:6px 0 calc(14px + var(--sab))}
+.legal{display:flex;flex-wrap:wrap;gap:4px 14px;padding:8px 18px 4px;font-size:12.5px;color:var(--mut)}
+.legal a{color:var(--mut);text-decoration:none}
+.ct{height:44px;font-size:22px;font-weight:800}
+.ct svg{width:22px;height:22px;flex:0 0 22px}
+.intro{padding:2px 18px 18px;font-size:15px;line-height:1.4;color:var(--fg2);border-bottom:1px solid var(--bd)}
+.cb{padding:16px 18px;border-bottom:1px solid var(--bd)}
+.cl{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--mut)}
+.cl svg{width:16px;height:16px}
+.cv{margin-top:8px;font-size:17px;font-weight:700;color:var(--fg);overflow-wrap:anywhere}
+.cbtn{margin-top:14px;display:flex;gap:8px}
+.b1{flex:1;height:38px;border-radius:999px;background:var(--fg);color:var(--bg);display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:700;text-decoration:none}
+.b1 svg,.b2 svg{width:18px;height:18px}
+.b2{width:38px;height:38px;border-radius:50%;border:1px solid var(--bd2);display:flex;align-items:center;justify-content:center;color:var(--fg)}
+.toast{position:fixed;left:50%;transform:translate(-50%,12px);bottom:calc(92px + var(--sab));z-index:90;background:var(--fg);color:var(--bg);font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;display:flex;gap:8px;align-items:center;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s}
+.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.toast svg{width:16px;height:16px;stroke:var(--bg)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:640px){main,.tabs,.topbar,.adz{border-inline:0}}
+'''
+
+JS = r'''
+(function(){
+var d=document,r=d.documentElement,b=d.body;
+function $(s,c){return (c||d).querySelector(s)}
+function $$(s,c){return Array.prototype.slice.call((c||d).querySelectorAll(s))}
+function eff(){return r.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}
+function meta(){var t=eff(),m=$('meta[name=theme-color]');if(m)m.setAttribute('content',t==='dark'?'#000000':'#ffffff')}
+var tb=$('#themebtn');
+if(tb)tb.addEventListener('click',function(){var t=eff()==='dark'?'light':'dark';r.setAttribute('data-theme',t);try{localStorage.setItem('crimton-theme',t)}catch(e){}meta()});
+meta();
+// toast
+var tt=$('#toast'),tto;
+function toast(msg){if(!tt)return;$('span',tt).textContent=msg;tt.classList.add('on');clearTimeout(tto);tto=setTimeout(function(){tt.classList.remove('on')},2000)}
+function copy(text){
+ if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(text).catch(fb);
+ return fb();
+ function fb(){return new Promise(function(ok,ko){var a=d.createElement('textarea');a.value=text;a.setAttribute('readonly','');a.style.cssText='position:fixed;opacity:0';d.body.appendChild(a);a.select();try{d.execCommand('copy')?ok():ko()}catch(e){ko()}a.remove()})}
+}
+d.addEventListener('click',function(e){
+ var c=e.target.closest('[data-copy]');
+ if(c){e.preventDefault();copy(c.getAttribute('data-copy')).then(function(){toast(c.getAttribute('data-msg')||'Lien copié');
+   var s=$('svg',c),old=c.getAttribute('data-ok');if(s&&old){var h=s.innerHTML;s.innerHTML=old;setTimeout(function(){s.innerHTML=h},2000)}},function(){toast('Copie impossible')});return}
+ var s=e.target.closest('[data-share]');
+ if(s){e.preventDefault();var u=s.getAttribute('data-url'),t=s.getAttribute('data-title');
+  if(navigator.share){navigator.share({title:t,text:t,url:u}).catch(function(){})}
+  else{copy(u).then(function(){toast('Lien copié')},function(){})}}
+});
+// dates
+var mois=['janv.','févr.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];
+function two(n){return (n<10?'0':'')+n}
+function dateStr(x){return x.getDate()+' '+mois[x.getMonth()]+' '+x.getFullYear()}
+$$('time[datetime]').forEach(function(el){
+ var x=new Date(el.getAttribute('datetime'));if(isNaN(x))return;
+ if(el.hasAttribute('data-abs')){el.textContent=dateStr(x)+' · '+two(x.getHours())+':'+two(x.getMinutes());return}
+ var m=Math.floor((Date.now()-x.getTime())/60000);
+ if(m<1)el.textContent="À l'instant";else if(m<60)el.textContent='Il y a '+m+' min';
+ else if(m<1440)el.textContent='Il y a '+Math.floor(m/60)+' h';else if(m<2880)el.textContent='Hier';else el.textContent=dateStr(x);
+});
+// barre du haut : disparaît en descendant, revient en remontant
+var last=window.pageYOffset||0,tick=false;
+function onScroll(){
+ var y=Math.max(0,window.pageYOffset||0),dy=y-last;
+ if(b.classList.contains('open'))return;
+ if(y<=60)b.classList.remove('nb');
+ else if(dy>6)b.classList.add('nb');
+ else if(dy<-6)b.classList.remove('nb');
+ if(Math.abs(dy)>6||y<=60)last=y;
+ tick=false;
+}
+window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(onScroll)}},{passive:true});
+// bouton d'accueil
+$$('[data-home]').forEach(function(a){a.addEventListener('click',function(e){
+ var p=location.pathname.replace(/index\.html$/,'');
+ if(p==='/'||p===''){e.preventDefault();b.classList.remove('nb');window.scrollTo({top:0,behavior:'smooth'})}})});
+// menu
+var dr=$('#drawer'),dim=$('#dim'),mb=$('#menubtn');
+function view(n){$$('.view',dr).forEach(function(v){v.classList.toggle('on',v.getAttribute('data-view')===n)})}
+function openD(n){view(n||'menu');b.classList.add('open','lock');dr.removeAttribute('aria-hidden');if(mb)mb.setAttribute('aria-expanded','true');var c=$('.on [data-close]',dr)||$('[data-close]',dr);if(c)setTimeout(function(){c.focus()},60)}
+function closeD(){b.classList.remove('open','lock');dr.setAttribute('aria-hidden','true');if(mb){mb.setAttribute('aria-expanded','false');mb.focus()}}
+if(dr){
+ if(mb)mb.addEventListener('click',function(){openD('menu')});
+ if(dim)dim.addEventListener('click',closeD);
+ $$('[data-close]',dr).forEach(function(x){x.addEventListener('click',closeD)});
+ $$('[data-view-go]',dr).forEach(function(x){x.addEventListener('click',function(){view(x.getAttribute('data-view-go'))})});
+ d.addEventListener('keydown',function(e){if(e.key==='Escape'&&b.classList.contains('open'))closeD()});
+ if(location.hash==='#contact')openD('contact');
+}
+// rubrique active visible dans la barre
+var on=$('.tabs .on');if(on&&on.scrollIntoView){var t=$('.tabs');t.scrollLeft=on.offsetLeft-16}
+})();
+'''
+
+THEME_BOOT = "try{var t=localStorage.getItem('crimton-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}"
+
+
+# ----------------------------------------------------------------------------
+# Construction des pages
+# ----------------------------------------------------------------------------
+class Site:
+    def __init__(self, config, posts):
+        self.c = config
+        self.url = config["site_url"].rstrip("/")
+        self.cats = config["categories"]
+        self.cat_by_slug = {c["slug"]: c for c in self.cats}
+        self.default = config.get("default_category", self.cats[0]["slug"])
+        self.per = int(config.get("posts_per_page", 20))
+        self.posts = []
+        for p in sorted(posts, key=lambda p: p["date"], reverse=True):
+            info = parse_post(p["raw"], self.cats, self.default)
+            if info["category"] not in self.cat_by_slug:
+                info["category"] = self.default
+            q = dict(p)
+            q.update(info)
+            self.posts.append(q)
+        self.version = hashlib.md5((CSS + JS).encode()).hexdigest()[:8]
+
+    # -- briques HTML
+    def cat_name(self, slug):
+        return self.cat_by_slug.get(slug, {}).get("name", "")
+
+    def abs(self, path):
+        return self.url + path
+
+    def post_path(self, p):
+        return "/p/%s/" % p["slug"]
+
+    def time_tag(self, p, absolute=False):
+        d = dt.datetime.strptime(p["date"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc).astimezone(TZ_FALLBACK)
+        mois = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+        txt = "%d %s %d" % (d.day, mois[d.month - 1], d.year)
+        if absolute:
+            txt += " · %02d:%02d" % (d.hour, d.minute)
+        return '<time datetime="%s"%s>%s</time>' % (p["date"], " data-abs" if absolute else "", txt)
+
+    def img_html(self, p, thumb=False, eager=False):
+        if p.get("image"):
+            return '<img src="/%s" alt="" width="%d" height="%d" decoding="async"%s>' % (
+                esc(p["image"]), 112 if thumb else 800, 84 if thumb else 800, "" if eager else ' loading="lazy"')
+        return ""
+
+    def hero(self, p):
+        cls = "img" + ("" if p.get("image") else " noimg")
+        return ('<a class="hero" href="%s"><div class="%s">%s</div>'
+                '<div class="meta"><span class="rub">%s</span><span>·</span>%s</div>'
+                '<div class="ttl">%s</div><div class="exc">%s</div></a>') % (
+            self.post_path(p), cls, self.img_html(p, eager=True), esc(self.cat_name(p["category"])),
+            self.time_tag(p), p["title_html"], esc(p["excerpt"]))
+
+    def row(self, p):
+        cls = "thumb" + ("" if p.get("image") else " noimg")
+        return ('<a class="row" href="%s"><div class="t"><div class="meta"><span class="rub">%s</span><span>·</span>%s</div>'
+                '<div class="ttl">%s</div></div><div class="%s">%s</div></a>') % (
+            self.post_path(p), esc(self.cat_name(p["category"])), self.time_tag(p), p["title_html"], cls,
+            self.img_html(p, thumb=True))
+
+    def tabs(self, active):
+        items = [("", "Général", "general")] + [("rubrique/%s/" % c["slug"], c["name"], c["slug"]) for c in self.cats]
+        out = []
+        for path, name, slug in items:
+            on = slug == active
+            out.append('<a class="tab%s" href="/%s"%s>%s</a>' % (" on" if on else "", path, ' aria-current="page"' if on else "", esc(name)))
+        return '<nav class="tabs" aria-label="Rubriques">%s</nav>' % "".join(out)
+
+    def contact_blocks(self):
+        ct = self.c["contact"]
+        mail, tgu = ct["email"], ct["telegram"].lstrip("@")
+        ck = IC["check"]
+        return (
+            '<div class="cb"><div class="cl">%s E-MAIL</div><div class="cv">%s</div><div class="cbtn">'
+            '<a class="b1" href="mailto:%s">%s Écrire</a>'
+            '<button class="b2" type="button" data-copy="%s" data-msg="Adresse copiée" data-ok=\'%s\' aria-label="Copier l\'adresse e-mail">%s</button></div></div>'
+            '<div class="cb"><div class="cl">%s TELEGRAM</div><div class="cv">@%s</div><div class="cbtn">'
+            '<a class="b1" href="https://t.me/%s" target="_blank" rel="noopener">%s Ouvrir</a>'
+            '<button class="b2" type="button" data-copy="@%s" data-msg="Identifiant copié" data-ok=\'%s\' aria-label="Copier l\'identifiant Telegram">%s</button></div></div>'
+        ) % (icon("mail"), esc(mail), esc(mail), icon("send"), esc(mail), esc(ck), icon("copy"),
+             icon("plane"), esc(tgu), esc(tgu), icon("send"), esc(tgu), esc(ck), icon("copy"))
+
+    def drawer(self, active):
+        items = [("/", "Général", "general")] + [("/rubrique/%s/" % c["slug"], c["name"], c["slug"]) for c in self.cats]
+        nav = "".join('<a class="it" href="%s"%s>%s%s</a>' % (h, ' aria-current="page"' if s == active else "", icon(s), esc(n)) for h, n, s in items)
+        legal = '<div class="legal"><a href="/a-propos/">À propos</a><a href="/mentions-legales/">Mentions légales</a><a href="/confidentialite/">Confidentialité</a></div>'
+        return (
+            '<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menu">'
+            '<div class="view on" data-view="menu"><div class="dh"><a class="logo" href="/" aria-label="CRIMTON, accueil"></a>'
+            '<button class="tbtn" type="button" data-close aria-label="Fermer le menu">%s</button></div>'
+            '<nav class="menu" aria-label="Rubriques">%s</nav>'
+            '<div class="foot">%s<button class="it" type="button" data-view-go="contact">%s Contact</button></div></div>'
+            '<div class="view" data-view="contact"><div class="dh"><a class="logo" href="/" aria-label="CRIMTON, accueil"></a>'
+            '<button class="tbtn" type="button" data-close aria-label="Fermer le menu">%s</button></div>'
+            '<div class="menu" style="margin-top:26px"><button class="it ct" type="button" data-view-go="menu" aria-label="Retour au menu">%s Contact</button>'
+            '<div class="intro">Une info, une question, une correction ? Écrivez-nous.</div>%s</div></div>'
+            '</aside>'
+        ) % (icon("close"), nav, legal, icon("mail"), icon("close"), icon("back"), self.contact_blocks())
+
+    def adz(self):
+        s = "".join('<a class="s %s" href="%s" target="_blank" rel="noopener" aria-label="%s"><img src="/assets/ico-%s.png" alt="%s" height="22"></a>' % (
+            x["id"], esc(x["url"]), esc(x["name"]), x["id"], esc(x["name"])) for x in self.c["socials"])
+        return ('<aside class="adz" aria-label="Nos réseaux"><div class="r1"><span>Suivez %s<small>%s</small></span><span class="pub">PUB</span></div>'
+                '<div class="soc">%s</div></aside>') % (esc(self.c["name"]), esc(self.c.get("handle", "")), s)
+
+    def page(self, path, title, desc, body, active=None, tabs=False, og_image=None, og_type="website", extra_head="", noindex=False, post_class=""):
+        full_title = "%s – %s" % (self.c["name"], self.c["tagline"]) if title == self.c["name"] else "%s – %s" % (title, self.c["name"])
+        canon = self.abs(path)
+        img = og_image or self.abs("/assets/og-default.png")
+        head = (
+            '<!doctype html><html lang="fr"><head><meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'
+            '<title>%s</title><meta name="description" content="%s"><link rel="canonical" href="%s">'
+            '<meta name="theme-color" content="#000000"><meta name="color-scheme" content="light dark">%s'
+            '<meta property="og:site_name" content="%s"><meta property="og:locale" content="fr_FR"><meta property="og:type" content="%s">'
+            '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s"><meta property="og:image" content="%s">'
+            '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="%s"><meta name="twitter:description" content="%s"><meta name="twitter:image" content="%s">'
+            '<link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">'
+            '<link rel="manifest" href="/manifest.webmanifest"><link rel="alternate" type="application/rss+xml" title="%s" href="/rss.xml">'
+            '<link rel="preload" href="/assets/fonts/anton.woff" as="font" type="font/woff" crossorigin>'
+            '<link rel="stylesheet" href="/assets/site.css?v=%s"><script>%s</script>%s</head>'
+        ) % (esc(full_title), esc(desc), esc(canon), '<meta name="robots" content="noindex">' if noindex else "", esc(self.c["name"]), og_type,
+             esc(full_title), esc(desc), esc(canon), esc(img), esc(full_title), esc(desc), esc(img), esc(self.c["name"]), self.version, THEME_BOOT, extra_head)
+        top = (
+            '<header class="topbar"><a class="tbtn" href="/" data-home aria-label="Accueil">%s</a>'
+            '<a class="word" href="/" data-home aria-label="CRIMTON"></a>'
+            '<div class="btns"><button class="tbtn" id="themebtn" type="button" aria-label="Changer de thème">%s%s</button>'
+            '<button class="tbtn" id="menubtn" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">%s</button></div></header>'
+        ) % (icon("home"), icon("sun", "i-sun"), icon("moon", "i-moon"), icon("menu"))
+        tail = (
+            '<div class="dim" id="dim"></div>%s<div class="toast" id="toast" role="status" aria-live="polite">%s<span></span></div>'
+            '<script src="/assets/app.js?v=%s" defer></script></body></html>'
+        ) % (self.drawer(active), icon("check"), self.version)
+        return head + '<body class="%s">' % post_class + top + (self.tabs(active) if tabs else "") + '<main id="contenu">' + body + "</main>" + self.adz() + tail
+
+    # -- pages
+    def listing(self, posts, base, active, title, desc, label):
+        pages = max(1, -(-len(posts) // self.per))
+        for n in range(1, pages + 1):
+            chunk = posts[(n - 1) * self.per: n * self.per]
+            path = base if n == 1 else "%spage/%d/" % (base, n)
+            if not chunk:
+                body = '<div class="empty"><b>Bientôt</b>De nouvelles publications arrivent très vite.</div>'
+            else:
+                body = (self.hero(chunk[0]) if n == 1 else "") + "".join(self.row(p) for p in (chunk[1:] if n == 1 else chunk))
+            pager = ""
+            if pages > 1:
+                prev = ('<a href="%s" rel="prev">← Plus récents</a>' % (base if n == 2 else "%spage/%d/" % (base, n - 1))) if n > 1 else "<span></span>"
+                nxt = ('<a href="%spage/%d/" rel="next">Plus anciens →</a>' % (base, n + 1)) if n < pages else ""
+                pager = '<div class="pager">%s%s</div>' % (prev, nxt)
+            t = title if n == 1 else "%s, page %d" % (title, n)
+            yield path, self.page(path, t, desc, body + pager, active=active, tabs=True)
+
+    def post_page(self, p, others):
+        url = self.abs(self.post_path(p))
+        cls = "img" + ("" if p.get("image") else " noimg")
+        img_abs = self.abs("/" + p["image"]) if p.get("image") else None
+        tq = urllib.parse.quote
+        share = (
+            '<div class="share"><button class="sb main" type="button" data-share data-url="%s" data-title="%s">%s Partager</button><div class="sp"></div>'
+            '<a class="sb ic" href="https://wa.me/?text=%s" target="_blank" rel="noopener" aria-label="Partager sur WhatsApp">%s</a>'
+            '<a class="sb ic" href="https://www.facebook.com/sharer/sharer.php?u=%s" target="_blank" rel="noopener" aria-label="Partager sur Facebook">%s</a>'
+            '<button class="sb ic" type="button" data-copy="%s" data-msg="Lien copié" data-ok=\'%s\' aria-label="Copier le lien">%s</button></div>'
+        ) % (esc(url), esc(p["title"]), icon("share"), tq(p["title"] + " " + url, safe=""), icon("wa"), tq(url, safe=""), icon("fb"),
+             esc(url), esc(IC["check"]), icon("link"))
+        same = [q for q in others if q["category"] == p["category"] and q["id"] != p["id"]]
+        rest = [q for q in others if q["category"] != p["category"] and q["id"] != p["id"]]
+        more = (same + rest)[:3]
+        more_html = ('<div class="more">À lire aussi</div>' + "".join(self.row(q) for q in more)) if more else ""
+        ld = {
+            "@context": "https://schema.org", "@type": "NewsArticle", "headline": p["title"][:110], "datePublished": p["date"],
+            "dateModified": p["date"], "mainEntityOfPage": url, "inLanguage": "fr",
+            "author": {"@type": "Organization", "name": self.c["name"]},
+            "publisher": {"@type": "Organization", "name": self.c["name"], "logo": {"@type": "ImageObject", "url": self.abs("/assets/icon-512.png")}},
+        }
+        if img_abs:
+            ld["image"] = [img_abs]
+        extra = '<script type="application/ld+json">%s</script>' % json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+        body = (
+            '<article class="post"><div class="%s">%s</div><div class="pb"><div class="meta"><a class="rub" href="/rubrique/%s/">%s</a><span>·</span>%s</div>'
+            '<h1 class="ttl">%s</h1>%s<div class="body">%s</div>%s</div></article>%s'
+        ) % (cls, self.img_html(p, eager=True), p["category"], esc(self.cat_name(p["category"])), self.time_tag(p, True),
+             p["title_html"], share, p["body_html"], share, more_html)
+        desc = (p["excerpt"] or p["title"])[:200]
+        return self.page(self.post_path(p), p["title"], desc, body, active=p["category"], og_image=img_abs, og_type="article",
+                         extra_head=extra, post_class="post-page")
+
+    def static_pages(self):
+        cfg, lg = self.c, self.c.get("legal", {})
+        mail = esc(cfg["contact"]["email"])
+        name = esc(cfg["name"])
+        yield "/contact/", self.page("/contact/", "Contact", "Écrivez-nous : e-mail et Telegram.",
+            '<div class="page"><h1>Contact</h1><p>Une info, une question, une correction ? Écrivez-nous.</p></div>' + self.contact_blocks())
+        yield "/a-propos/", self.page("/a-propos/", "À propos", cfg["description"],
+            '<div class="page"><h1>À propos</h1><p><b>%s</b> est un média en ligne : actualité, faits divers, insolite, histoires qui touchent le cœur.</p>'
+            '<p>%s</p><p>Nous citons nos sources à la fin de chaque publication, avec des liens pour vérifier par vous-même. '
+            'Une erreur, une précision à apporter ? <a href="/contact/">Écrivez-nous</a> : nous corrigeons rapidement.</p>'
+            '<p>Retrouvez-nous aussi sur nos réseaux : Facebook, Instagram, YouTube, TikTok, X, Bluesky et Telegram (liens en bas de chaque page).</p></div>' % (name, esc(cfg["tagline"])))
+        resp = ('<p><b>Responsable de la publication :</b> %s</p>' % esc(lg["responsable"])) if lg.get("responsable") else ""
+        yield "/mentions-legales/", self.page("/mentions-legales/", "Mentions légales", "Mentions légales du site CRIMTON.",
+            '<div class="page"><h1>Mentions légales</h1><h2>Éditeur</h2><p>%s, média d\'information en ligne.</p>%s'
+            '<p><b>Contact :</b> <a href="mailto:%s">%s</a></p>'
+            '<h2>Hébergement</h2><p>Le site est hébergé par GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>'
+            '<h2>Contenus</h2><p>Les textes et mises en forme de ce site sont la propriété de %s, sauf mention contraire. '
+            'Les images et extraits d\'autres médias restent la propriété de leurs auteurs et sont accompagnés de leurs sources lorsque cela est possible.</p>'
+            '<h2>Signaler un contenu</h2><p>Si vous pensez qu\'un contenu porte atteinte à vos droits ou contient une erreur, écrivez à <a href="mailto:%s">%s</a> en précisant la page concernée : nous l\'examinons et le corrigeons ou le retirons sans délai si nécessaire.</p>'
+            '<h2>Liens externes</h2><p>Ce site contient des liens vers d\'autres sites. %s n\'est pas responsable de leur contenu.</p>'
+            '<p style="color:var(--mut);font-size:14px">Dernière mise à jour : %s</p></div>' % (name, resp, mail, mail, name, mail, mail, name, esc(lg.get("mis_a_jour", ""))))
+        yield "/confidentialite/", self.page("/confidentialite/", "Confidentialité", "Politique de confidentialité du site CRIMTON.",
+            '<div class="page"><h1>Confidentialité</h1><p>Le site de %s ne vous demande aucun compte et n\'utilise aucun traceur publicitaire ni outil de mesure d\'audience.</p>'
+            '<h2>Ce qui est enregistré sur votre appareil</h2><p>Un seul réglage, <b>votre choix de thème clair ou sombre</b>, est mémorisé dans votre navigateur. Il reste sur votre appareil et n\'est envoyé à personne.</p>'
+            '<h2>Hébergement</h2><p>Les pages sont servies par GitHub Pages. Comme tout hébergeur, GitHub peut enregistrer des données techniques de connexion (adresse IP, par exemple). Voir la <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">politique de confidentialité de GitHub</a>.</p>'
+            '<h2>Partage et réseaux sociaux</h2><p>Les boutons de partage et les logos de réseaux sont de simples liens : rien n\'est chargé depuis ces plateformes tant que vous ne cliquez pas. Une fois sur leur site, leurs propres règles s\'appliquent.</p>'
+            '<h2>Nous contacter</h2><p>Si vous nous écrivez, nous utilisons votre message et votre adresse uniquement pour vous répondre. Pour toute demande : <a href="mailto:%s">%s</a>.</p>'
+            '<p style="color:var(--mut);font-size:14px">Dernière mise à jour : %s</p></div>' % (name, mail, mail, esc(lg.get("mis_a_jour", ""))))
+
+    def not_found(self):
+        body = '<div class="empty"><b>Page introuvable</b>Cette page n\'existe pas ou a été retirée.<br><br><a class="b1" style="display:inline-flex;padding:0 22px" href="/">Retour à l\'accueil</a></div>'
+        return self.page("/404.html", "Page introuvable", "Page introuvable.", body, noindex=True)
+
+    def rss(self):
+        items = []
+        for p in self.posts[:30]:
+            u = self.abs(self.post_path(p))
+            d = dt.datetime.strptime(p["date"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+            enc = ""
+            body = p["body_html"]
+            if p.get("image"):
+                body = '<p><img src="%s" alt=""></p>' % esc(self.abs("/" + p["image"])) + body
+            items.append("<item><title>%s</title><link>%s</link><guid isPermaLink=\"true\">%s</guid><pubDate>%s</pubDate><category>%s</category><description><![CDATA[%s]]></description>%s</item>" % (
+                esc(p["title"]), esc(u), esc(u), d.strftime("%a, %d %b %Y %H:%M:%S +0000"), esc(self.cat_name(p["category"])), body.replace("]]>", "]]&gt;"), enc))
+        return ('<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>%s</title><link>%s/</link><description>%s</description><language>fr</language>%s</channel></rss>' % (
+            esc(self.c["name"]), esc(self.url), esc(self.c["tagline"]), "".join(items)))
+
+    def sitemap(self, extra_paths):
+        urls = ["/"] + ["/rubrique/%s/" % c["slug"] for c in self.cats] + extra_paths
+        out = ['<url><loc>%s</loc></url>' % esc(self.abs(u)) for u in urls]
+        for p in self.posts:
+            out.append('<url><loc>%s</loc><lastmod>%s</lastmod></url>' % (esc(self.abs(self.post_path(p))), p["date"][:10]))
+        return '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">%s</urlset>' % "".join(out)
+
+
+def write(path, content):
+    f = OUT / path.lstrip("/")
+    if path.endswith("/") or path == "":
+        f = f / "index.html"
+    f.parent.mkdir(parents=True, exist_ok=True)
+    if isinstance(content, bytes):
+        f.write_bytes(content)
+    else:
+        f.write_text(content, encoding="utf-8")
+
+
+def cmd_build():
+    config = load_json(ROOT / "config.json", None)
+    if not config:
+        sys.exit("config.json introuvable ou invalide.")
+    posts = load_json(DATA / "posts.json", [])
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir()
+    site = Site(config, posts)
+    # fichiers du site
+    from assets_data import assets  # noqa: E402
+    for name, data in assets().items():
+        sub = "assets/fonts/" if name.endswith(".woff") else "assets/"
+        write(sub + name, data)
+    write("assets/site.css", CSS.replace("url(logo.png)", "url(/assets/logo.png)").replace("url(fonts/", "url(/assets/fonts/"))
+    write("assets/app.js", JS)
+    if IMAGES.exists():
+        shutil.copytree(IMAGES, OUT / "images")
+    # pages
+    count = 0
+    for path, html_ in site.listing(site.posts, "/", "general", site.c["name"], config["description"], "Général"):
+        write(path, html_)
+        count += 1
+    for c in site.cats:
+        sub = [p for p in site.posts if p["category"] == c["slug"]]
+        for path, html_ in site.listing(sub, "/rubrique/%s/" % c["slug"], c["slug"], c["name"],
+                                        "%s : les dernières publications de %s." % (c["name"], config["name"]), c["name"]):
+            write(path, html_)
+            count += 1
+    for p in site.posts:
+        write(site.post_path(p), site.post_page(p, site.posts))
+        count += 1
+    statics = []
+    for path, html_ in site.static_pages():
+        write(path, html_)
+        statics.append(path)
+        count += 1
+    write("/404.html", site.not_found())
+    write("/rss.xml", site.rss())
+    write("/sitemap.xml", site.sitemap(statics))
+    write("/robots.txt", "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % site.url)
+    write("/manifest.webmanifest", json.dumps({
+        "name": config["name"], "short_name": config["name"], "start_url": "/", "display": "standalone",
+        "background_color": "#000000", "theme_color": "#000000", "lang": "fr",
+        "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"},
+                  {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}]}))
+    write("/.nojekyll", "")
+    log("Site construit : %d pages, %d publications." % (count, len(site.posts)))
+
+
+def main():
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "all"
+    if cmd in ("fetch", "all"):
+        changed = cmd_fetch()
+        out = os.environ.get("GITHUB_OUTPUT")
+        if out:
+            with open(out, "a") as f:
+                f.write("changed=%s\n" % ("true" if changed else "false"))
+    if cmd in ("build", "all"):
+        cmd_build()
+    if cmd not in ("fetch", "build", "all"):
+        sys.exit(__doc__)
+
+
+if __name__ == "__main__":
+    main()
