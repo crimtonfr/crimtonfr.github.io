@@ -1,7 +1,10 @@
 {
  "channel_username": "crimtonfr",
  "chat_id": -1005777493327,
+ "groups": [
+  "14372660623405980"
+ ],
  "heartbeat": "2026-12",
- "offset": 591646160,
+ "offset": 591646165,
  "pending": null
 }
