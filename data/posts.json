@@ -1,24 +1,5 @@
 [
  {
-  "date": "2026-12-06T21:53:27Z",
-  "id": 34,
-  "image": null,
-  "msg_ids": [
-   34
-  ],
-  "raw": {
-   "entities": [
-    {
-     "length": 12,
-     "offset": 522,
-     "type": "hashtag"
-    }
-   ],
-   "text": "🇦🇫 Cinq ans après le retour des talibans au pouvoir, l'ONU décrit des femmes afghanes « effacées de la vie publique ».\nPlus de 100 décrets ont progressivement restreint leurs droits. Plus de 2,6 millions de filles n'ont plus accès à l'enseignement secondaire depuis 2021.\n Dans un sondage d'ONU Femmes auprès de 3 200 Afghanes, plus de la moitié ne sortent de chez elles qu'une ou deux fois par mois, et près de trois quarts ne se sentent pas en sécurité dehors sans tuteur masculin.\n\nℹ️ Sources : ONU Info, ONU Femmes\n\n#faitsdivers"
-  },
-  "slug": "cinq-ans-apres-le-retour-des-talibans-au-pouvoir-l-onu-34"
- },
- {
   "date": "2026-12-06T21:52:18Z",
   "id": 33,
   "image": null,
