@@ -1,22 +1,25 @@
 [
  {
-  "date": "2026-12-06T19:26:06Z",
-  "id": 23,
-  "image": null,
+  "date": "2026-12-06T20:06:10Z",
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADGWsVwDIF69qdCi4wCIU8lKYHr9E5AAKwE2sbVl2xUEsi-mId-EbkAQADAgADeQADPQQ",
+  "id": 25,
+  "image": "images/25.jpg",
   "msg_ids": [
-   23
+   25,
+   26
   ],
+  "photo_uid": "AQADsBNrG1ZdsVB-",
   "raw": {
    "entities": [
     {
-     "length": 27,
-     "offset": 0,
-     "type": "url"
+     "length": 14,
+     "offset": 343,
+     "type": "hashtag"
     }
    ],
-   "text": "https://crimtonfr.github.io"
+   "text": "Un robot humanoïde militaire capable de ramper, s'agenouiller et...\nLa télévision d’État chinoise CCTV a diffusé des images d’un robot humanoïde développé par Norinco. Il évolue sur un terrain d’essai, rampe, pose une charge de démolition et coordonne des robots quadrupèdes. Le prototype doit être exposé au salon de Zhuhai.\n\nSource : BFM TV\n#International"
   },
-  "slug": "crimtonfr-github-io-23"
+  "slug": "un-robot-humanoide-militaire-capable-de-ramper-s-25"
  },
  {
   "date": "2026-12-06T18:42:57Z",
