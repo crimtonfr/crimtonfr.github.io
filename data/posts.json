@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "date": "2026-12-06T18:33:47Z",
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADEWsVqooJoliGrg3c5oJOK2s7KZu9AAIIE2sbVl2xUD2LtiGg4_zkAQADAgADdwADPQQ",
+  "id": 17,
+  "image": "images/17.jpg",
+  "msg_ids": [
+   17,
+   18
+  ],
+  "photo_uid": "AQADCBNrG1ZdsVB8",
+  "raw": {
+   "entities": [
+    {
+     "length": 9,
+     "offset": 385,
+     "type": "hashtag"
+    }
+   ],
+   "text": "« Élever des garçons dans ce monde est difficile »\nDans un essai du livre IONBHÁ: The Empathy Book for Ireland, l'acteur irlandais Cillian Murphy, père de deux garçons, explique qu'on fait « tout son possible » pour ne pas élever de futurs intimidateurs ni de futurs misogynes, et pour éviter les stéréotypes négatifs de la masculinité. Qu'en pensez-vous ? 💬\n\nSources : Image•ie, Aol\n#citation"
+  },
+  "slug": "elever-des-garcons-dans-ce-monde-est-difficile-17"
+ }
+]
