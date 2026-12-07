@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-07T01:42:15Z",
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADLWsWDvfG5sHIVFOuQx9qBTvVsloQAAL4E2sbVl2xUEXoaOCxtJLSAQADAgADdwADPQQ",
+  "id": 45,
+  "image": "images/45.jpg",
+  "msg_ids": [
+   45,
+   46
+  ],
+  "photo_uid": "AQAD-BNrG1ZdsVB8",
+  "raw": {
+   "entities": [
+    {
+     "length": 9,
+     "offset": 476,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Il obtient son diplôme Universitaire a l'âge de 72 ans \nÀ 72 ans, Sam Kaplan, père de cinq enfants, a reçu son diplôme universitaire en cinéma à Georgia Gwinnett College, aux États-Unis. Sa mère, presque centenaire, était présente à la cérémonie. Il avait repris les études vers 68 ans, après une cinquantaine d'années sans école, pour apprendre à transformer ses histoires en scénarios. Il a obtenu son diplôme avec la mention summa cum laude.\n\nSources : NPR, My Modern Met\n\n#Touchant"
+  },
+  "slug": "il-obtient-son-diplome-universitaire-a-l-age-de-72-ans-45"
+ },
+ {
   "date": "2026-12-07T01:23:10Z",
   "file_id": "AgACAgQAAyEFAAMBWF2NTwADJGsWCP0LfPMcPzMrU7VoiBw1R3-YAALzE2sbVl2xUA-aWBMkik8oAQADAgADdwADPQQ",
   "id": 41,
