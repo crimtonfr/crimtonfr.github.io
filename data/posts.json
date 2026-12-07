@@ -1,5 +1,53 @@
 [
  {
+  "date": "2026-12-07T01:16:44Z",
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADJGsWCP0LfPMcPzMrU7VoiBw1R3-YAALzE2sbVl2xUA-aWBMkik8oAQADAgADdwADPQQ",
+  "id": 36,
+  "image": "images/36.jpg",
+  "more": [
+   {
+    "file_id": "AgACAgQAAyEFAAMBWF2NTwADJWsWCP21XwkQtyC57XD3wniq1VPmAAL0E2sbVl2xUDvuV6rLglbKAQADAgADeQADPQQ",
+    "id": 37,
+    "image": "images/37.jpg",
+    "uid": "AQAD9BNrG1ZdsVB-"
+   },
+   {
+    "file_id": "AgACAgQAAyEFAAMBWF2NTwADJmsWCP3ZJrXPK7MnsA3mGe1ji9eXAAL1E2sbVl2xUMqCquNgsg7MAQADAgADdwADPQQ",
+    "id": 38,
+    "image": "images/38.jpg",
+    "uid": "AQAD9RNrG1ZdsVB8"
+   }
+  ],
+  "msg_ids": [
+   36,
+   37,
+   38,
+   39
+  ],
+  "photo_uid": "AQAD8xNrG1ZdsVB8",
+  "raw": {
+   "entities": [
+    {
+     "length": 14,
+     "offset": 16,
+     "type": "bold"
+    },
+    {
+     "length": 9,
+     "offset": 41,
+     "type": "bold"
+    },
+    {
+     "length": 9,
+     "offset": 448,
+     "type": "url"
+    }
+   ],
+   "text": "La détention de Salah Abdeslam coûterait 430 000 € par an\nSelon la Chancellerie, la détention de Salah Abdeslam coûterait plus de 430 000 € par an à l'État. C'est un chiffre de 2021, relayé par la presse. Il couvre surtout le personnel qui le surveille jour et nuit, la vidéosurveillance et des cellules laissées vides autour de la sienne. Abdeslam est le seul membre encore en vie des commandos du 13 novembre 2015.\n\nSources : Le Tribunal du Net, Bladi.net"
+  },
+  "slug": "la-detention-de-salah-abdeslam-couterait-430-000-par-an-36"
+ },
+ {
   "date": "2026-12-06T21:52:18Z",
   "id": 33,
   "image": null,
