@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-07T14:53:35Z",
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADM2sWyG_1SwE_fGvx3XfVshVWzAY_AAIwEWsbVl25ULYkr4PB3CffAQADAgADdwADPQQ",
+  "id": 51,
+  "image": "images/51.jpg",
+  "msg_ids": [
+   51,
+   52
+  ],
+  "photo_uid": "AQADMBFrG1ZduVB8",
+  "raw": {
+   "entities": [
+    {
+     "length": 9,
+     "offset": 407,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Édouard Philippe 🗣️, concernant Emanuel Macron à la présidentielle 2027 “ ”\nJuge que le deuxième quinquennat d'Emmanuel Macron sera « le plus raté de la Ve République ». Il l'a dit dans une vidéo du média Le Crayon, publiée le 2 décembre. Il évoque notamment la crise du Covid et la dette publique. Il rappelle aussi avoir ramené le déficit sous les 3 % quand il était à Matignon.\n\nSources : LCP, 24matins\n#citation"
+  },
+  "slug": "edouard-philippe-concernant-emanuel-macron-a-la-51"
+ },
+ {
   "date": "2026-12-07T05:47:02Z",
   "file_id": "AgACAgQAAyEFAAMBWF2NTwADL2sWSFZAQfIxBx4UVeNJHr5w5k8GAAIUFGsbVl2xUAWkL2mpRrqjAQADAgADdwADPQQ",
   "id": 47,
