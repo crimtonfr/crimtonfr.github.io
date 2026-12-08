@@ -8,6 +8,13 @@
   "14372979380981148": 47
  },
  "heartbeat": "2026-12",
- "offset": 591646197,
- "pending": null
+ "offset": 591646198,
+ "pending": {
+  "date": 1796745523,
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADN2sYKTNMRkvwlkL6Pw6LeNdm7kPhAAIME2sbjL3BULWUtBoFMYRWAQADAgADdwADPQQ",
+  "group": null,
+  "id": 55,
+  "more": [],
+  "uid": "AQADDBNrG4y9wVB8"
+ }
 }
