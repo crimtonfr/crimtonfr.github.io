@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-08T06:22:02Z",
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADNWsXoglyOeQzZ92LFcjvezPtv7fiAAIUEmsbjL3BUEsBQjf2sRMzAQADAgADdwADPQQ",
+  "id": 53,
+  "image": "images/53.jpg",
+  "msg_ids": [
+   53,
+   54
+  ],
+  "photo_uid": "AQADFBJrG4y9wVB8",
+  "raw": {
+   "entities": [
+    {
+     "length": 10,
+     "offset": 954,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Bolloré Giflé avant son procès pour corruption\nLundi 7 décembre 2026, vers 12 h 45, le milliardaire Vincent Bolloré a été giflé par un homme dans l'enceinte du tribunal judiciaire de Paris, quelques instants avant l'ouverture de son procès. L'homme a crié « Vous avez volé Michel Rocard » et « Vous êtes un voleur ». Selon HeadTopics, il s'agit d'un ancien collaborateur de Michel Rocard, nommé Michel Bosio. Il reproche à Bolloré d'avoir repris le projet de boucle ferroviaire ouest-africaine entre Abidjan et Cotonou, lancé par l'ancien Premier ministre.\n\nVincent Bolloré est jugé pour corruption d'agent public étranger et complicité d'abus de confiance, dans l'affaire des ports africains. Il lui est reproché d'avoir corrompu le président togolais Faure Gnassingbé pour obtenir des contrats portuaires, il y a une quinzaine d'années. Il conteste les accusations. Le procès doit se poursuivre jusqu'au 17 décembre.\n\nSources : franceinfo, HeadTopics\n\n#actualité"
+  },
+  "slug": "bollore-gifle-avant-son-proces-pour-corruption-53"
+ },
+ {
   "date": "2026-12-07T14:53:35Z",
   "file_id": "AgACAgQAAyEFAAMBWF2NTwADM2sWyG_1SwE_fGvx3XfVshVWzAY_AAIwEWsbVl25ULYkr4PB3CffAQADAgADdwADPQQ",
   "id": 51,
