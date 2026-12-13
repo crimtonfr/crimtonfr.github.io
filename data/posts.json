@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-13T04:58:13Z",
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADOWseJeVJnp3iSJeSGC47biuZdr9zAAJAEGsbXvf5UJfxxWdirfmmAQADAgADdwADPQQ",
+  "id": 57,
+  "image": "images/57.jpg",
+  "msg_ids": [
+   57,
+   58
+  ],
+  "photo_uid": "AQADQBBrG173-VB8",
+  "raw": {
+   "entities": [
+    {
+     "length": 9,
+     "offset": 989,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Une vidéo prise à la caméra thermique circule sur les réseaux sociaux. \nElle prétendrait montrer la chanteuse Rihanna en train de péter en plein concert. Les images sont vraies en tant qu'image thermique, mais la scène ne peut pas être réelle.\n\nUne caméra thermique mesure la chaleur : les objets chauds apparaissent en rouge et en jaune, les plus froids en bleu et en violet. Un pet est à peu près à la température du corps, donc très proche de celle de l'air. Il n'est pas visible. Lors de tests, l'émission MythBusters n'a vu un nuage que lorsque l'air était beaucoup plus froid que le gaz.\n\nCe type de canular existe déjà. En 2020, une vidéo présentée comme des pets filmés par des caméras de dépistage du coronavirus en Chine était un montage de 2016, où les pets avaient été ajoutés numériquement. Je n'ai pas trouvé de média qui ait vérifié la vidéo de Rihanna précisément. La physique suffit toutefois à dire qu'elle ne montre pas ce qu'elle prétend.\n\nSources : Gizmodo, Sciencing\n#insolite"
+  },
+  "slug": "une-video-prise-a-la-camera-thermique-circule-sur-les-57"
+ },
+ {
   "date": "2026-12-08T06:22:02Z",
   "file_id": "AgACAgQAAyEFAAMBWF2NTwADNWsXoglyOeQzZ92LFcjvezPtv7fiAAIUEmsbjL3BUEsBQjf2sRMzAQADAgADdwADPQQ",
   "id": 53,
