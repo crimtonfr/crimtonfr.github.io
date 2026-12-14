@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-14T19:30:04Z",
+  "file_id": "AgACAgQAAyEFAAMBUS4gOgADBGsgQ7zDmvYIjoV8XNJfINMZIkIeAALHEGsbGxQJUXLxxCTUQr4qAQADAgADeQADPQQ",
+  "id": 1004,
+  "image": "images/1004.jpg",
+  "msg_ids": [
+   1004,
+   1005
+  ],
+  "photo_uid": "AQADxxBrGxsUCVF-",
+  "raw": {
+   "entities": [
+    {
+     "length": 9,
+     "offset": 1748,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Nouveaux billets en euros : la BCE dévoile le graphisme retenu\n\nLe 14 décembre 2026, le Conseil des gouverneurs de la Banque centrale européenne (BCE) a choisi le graphisme des futurs billets en euros. La proposition retenue, appelée « graphisme H », vient de l'atelier allemand Goppel-Toperngpong, basé à Ratisbonne. Elle s'inspire du thème « Fleuves et oiseaux : force et diversité ».\n\nAu recto, chaque coupure montre un paysage fluvial et un oiseau emblématique d'Europe :\n\n• 5 € : le tichodrome échelette ;\n• 10 € : le martin-pêcheur ;\n• 20 € : le guêpier d'Europe ;\n• 50 € : la cigogne blanche ;\n• 100 € : l'avocette élégante ;\n• 200 € : le fou de Bassan.\n\nAu verso, on retrouve les grandes institutions européennes :\n\n• 5 € : le Parlement européen ;\n• 10 € : la Commission européenne ;\n• 20 € : la BCE ;\n• 50 € : la Cour de justice de l'UE ;\n• 100 € : le Conseil européen et le Conseil de l'UE ;\n• 200 € : la Cour des comptes européenne.\n\nLe choix s'est fait à l'issue d'un concours à l'échelle de l'UE. Dix propositions avaient été dévoilées en juillet 2026. La décision tient compte d'un jury indépendant et de deux enquêtes publiques : une en ligne, avec près de 10 millions de participants, et une auprès de 21 000 citoyens de la zone euro. Il n'y a pas eu de vote au sens strict.\n\nLes premiers billets devraient entrer en circulation au début des années 2030. Christine Lagarde espère une mise en circulation vers 2030, mais la date reste difficile à fixer. Les billets des séries actuelles conservent leur valeur. La nouvelle série intégrera des signes de sécurité perfectionnés et sera plus durable sur le plan environnemental. Le graphisme sera encore affiné avant la production.\nSources : BCE (communiqué du 14 décembre 2026), La DH\n#économie\nEN\nNew euro banknotes: the ECB unveils the chosen design\n\nOn 14 December 2026, the Governing Council of the European Central Bank (ECB) chose the design for the future euro banknotes. The selected proposal, called \"design H\", comes from the German studio Goppel-Toperngpong, based in Regensburg. It is inspired by the theme \"Rivers and birds: strength and diversity\".\n\nOn the front, each denomination shows a river landscape and an emblematic European bird:\n\n• €5: the wallcreeper;\n• €10: the kingfisher;\n• €20: the European bee-eater;\n• €50: the white stork;\n• €100: the pied avocet;\n• €200: the northern gannet.\n\nOn the back, the main European institutions appear:\n\n• €5: the European Parliament;\n• €10: the European Commission;\n• €20: the ECB;\n• €50: the Court of Justice of the EU;\n• €100: the European Council and the Council of the EU;\n• €200: the European Court of Auditors.\n\nThe choice followed an EU-wide competition. Ten proposals were unveiled in July 2026. The decision takes into account an independent jury and two public surveys: an online one with nearly 10 million participants, and one of 21,000 euro area citizens. There was no vote in the strict sense.\n\nThe first banknotes are expected to enter circulation in the early 2030s. Christine Lagarde hopes for circulation around 2030, but the date remains hard to fix. Banknotes of the current series keep their value. The new series will include improved security features and be more environmentally sustainable. The design will be refined further before production.\nSources: ECB (press release of 14 December 2026), La DH"
+  },
+  "slug": "nouveaux-billets-en-euros-la-bce-devoile-le-graphisme-retenu-1004"
+ },
+ {
   "date": "2026-12-14T10:46:51Z",
   "id": 1003,
   "image": null,
