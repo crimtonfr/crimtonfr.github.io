@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-14T04:48:32Z",
+  "file_id": "AgACAgQAAyEFAAMBWF2NTwADO2sfdR836TRlk4eB8KazFr-8J7T2AALBD2sbJrQBUYXBX_Ys_F1JAQADAgADdwADPQQ",
+  "id": 59,
+  "image": "images/59.jpg",
+  "msg_ids": [
+   59,
+   60
+  ],
+  "photo_uid": "AQADwQ9rGya0AVF8",
+  "raw": {
+   "entities": [
+    {
+     "length": 9,
+     "offset": 1222,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Arnaques au placement : 46 % des nouveaux investisseurs touchés\nSelon la 10e édition du baromètre de l'Autorité des marchés financiers (AMF), publiée le 8 décembre 2026, 21 % des Français disent avoir perdu de l'argent dans une escroquerie au placement. C'est 5 points de plus qu'en 2025 (16 %).\n\nLes nouveaux investisseurs sont les plus exposés. Parmi les personnes qui ont fait leur premier placement il y a moins de trois ans, 46 % se déclarent victimes. Ce profil représente 19 % des Français, mais 44 % des victimes. Les moins de 35 ans comptent pour la moitié des victimes, alors qu'ils représentent environ un quart des Français adultes.\n\nLes offres citées sont :\n\n• des placements à « rendement garanti » très supérieurs aux livrets, que 39 % des personnes interrogées disent avoir reçus ou vus ;\n• de faux conseillers qui se font passer pour des organismes publics ;\n• des offres sur le Forex, les cryptoactifs ou des biens divers, qui figurent sur les listes noires de l'AMF.\n\nL'enquête a été menée par Audirep du 4 au 21 septembre 2026 auprès de 2 013 personnes de 18 ans et plus. Les chiffres sont déclaratifs et ne correspondent pas à des plaintes déposées.\nSources : AMF (baromètre 2026), Selectra, JeChange\n#economie"
+  },
+  "slug": "arnaques-au-placement-46-des-nouveaux-investisseurs-touches-59"
+ },
+ {
   "date": "2026-12-13T04:58:13Z",
   "file_id": "AgACAgQAAyEFAAMBWF2NTwADOWseJeVJnp3iSJeSGC47biuZdr9zAAJAEGsbXvf5UJfxxWdirfmmAQADAgADdwADPQQ",
   "id": 57,
