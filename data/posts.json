@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-15T23:39:13Z",
+  "file_id": "AgACAgQAAyEFAAMBUS4gOgADBmshz6FoOZd9TmZOI9cOZmvahtG1AAKIEGsbHxgQUV44O1guZP_EAQADAgADeQADPQQ",
+  "id": 1006,
+  "image": "images/1006.jpg",
+  "msg_ids": [
+   1006,
+   1007
+  ],
+  "photo_uid": "AQADiBBrGx8YEFF-",
+  "raw": {
+   "entities": [
+    {
+     "length": 10,
+     "offset": 1265,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Belgique : une enseignante licenciée pour son foulard, recours rejeté\n\nHadija Amajoud, enseignante dans l'enseignement spécialisé provincial à Assenede, en Flandre-Orientale (Belgique), a été licenciée par la province pour avoir refusé de retirer son foulard pendant ses heures de travail. Elle enseignait dans l'école depuis 2022 et avait été nommée à titre définitif en janvier 2024, sans évaluation négative.\n\nLe règlement du personnel de la province prévoit l'interdiction des signes religieux et philosophiques visibles, sauf pour les enseignants de cours philosophiques. Une procédure disciplinaire ouverte en 2024 avait été abandonnée, le code alors en vigueur ne permettant pas de sanction.\n\nLe mercredi 9 décembre 2026 (selon Sudinfo/Belga), la chambre de recours de l'enseignement officiel subventionné a confirmé le licenciement par 4 voix contre 3 et rejeté son recours. L'enseignante affirme perdre son emploi, ses revenus et sa nomination définitive, et juge la conception de la neutralité de la province « purement politique ». Le syndicat socialiste flamand ACOD avait annoncé vouloir contester la décision.\n\nLa province avait déjà interdit le foulard aux élèves de son réseau plus tôt cette année.\n\nSources : 21 News, Sudinfo (via Belga et Beloud)\n#actualité\n\nEN\n\nBelgium: teacher dismissed over headscarf, appeal rejected\n\nHadija Amajoud, a teacher in provincial special education in Assenede, East Flanders (Belgium), was dismissed by the province for refusing to remove her headscarf during working hours. She had taught at the school since 2022 and was appointed permanently in January 2024, with no negative evaluation.\n\nThe province's staff regulations ban visible religious and philosophical signs, except for teachers of philosophical courses. A disciplinary case opened in 2024 had been dropped because the code then in force did not allow a sanction.\n\nOn Wednesday 9 December 2026 (according to Sudinfo/Belga), the appeals chamber of subsidised official education upheld the dismissal by 4 votes to 3 and rejected her appeal. The teacher says she is losing her job, income and permanent appointment, and calls the province's view of neutrality \"purely political\". The Flemish socialist union ACOD had said it would challenge the decision.\n\nThe province had already banned the headscarf for pupils in its network earlier this year.\n\nSources: 21 News, Sudinfo (via Belga and Beloud)"
+  },
+  "slug": "belgique-une-enseignante-licenciee-pour-son-foulard-recours-1006"
+ },
+ {
   "date": "2026-12-14T19:30:04Z",
   "file_id": "AgACAgQAAyEFAAMBUS4gOgADBGsgQ7zDmvYIjoV8XNJfINMZIkIeAALHEGsbGxQJUXLxxCTUQr4qAQADAgADeQADPQQ",
   "id": 1004,
