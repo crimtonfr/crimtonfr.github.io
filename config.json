@@ -1,4 +1,8 @@
 {
+    "services": {
+    "supabase_url": "https://hakfyynoroyzbppzuzfl.supabase.co",
+    "supabase_key": "sb_publishable_qYDk1aolEoECdLAFmA4oGQ_gqB8SW9t"
+  },
   "site_url": "https://crimtonfr.github.io",
   "name": "CRIMTON",
   "tagline": "Le média qui touche. Toujours sourcé.",
