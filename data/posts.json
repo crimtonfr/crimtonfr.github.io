@@ -1,5 +1,27 @@
 [
  {
+  "date": "2026-12-17T05:35:40Z",
+  "file_id": "AgACAgQAAyEFAAMBUS4gOgADC2sjdKz9u7I67UuehPerP2iTUVIlAAK3FmsbyQgZUUDvLwFTXtRbAQADAgADeQADPQQ",
+  "id": 1011,
+  "image": "images/1011.jpg",
+  "msg_ids": [
+   1011,
+   1012
+  ],
+  "photo_uid": "AQADtxZrG8kIGVF-",
+  "raw": {
+   "entities": [
+    {
+     "length": 10,
+     "offset": 1476,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Réseaux sociaux : interdiction visée pour les moins de 15 ans en avril 2027\nMercredi 16 décembre 2026, l'Élysée a annoncé que le gouvernement voulait interdire les réseaux sociaux aux moins de 15 ans à partir du 1er avril 2027. Le projet de loi doit être présenté en Conseil des ministres le jeudi 17 décembre, puis examiné par l'Assemblée nationale à partir de la semaine du 18 janvier 2027 et enfin par le Sénat. La date du 1er avril est présentée comme un objectif, pas comme une certitude.\nLe texte prévoit :\n• une interdiction stricte avant 13 ans, sans exception ;\n• entre 13 et 15 ans, un accès possible avec l'autorisation des parents ;\n• une définition fondée sur les fonctionnalités et non sur des noms de plateformes. Il suffit qu'un service propose, par exemple, un défilement infini, le lancement automatique de vidéos ou des notifications non sollicitées. Wikipédia et les plateformes éducatives ne seraient pas visées.\nC'est la deuxième tentative. Une première loi, adoptée par les parlementaires, a été censurée par le Conseil constitutionnel durant l'été 2026 pour atteinte disproportionnée à la liberté d'expression. La nouvelle version a été notifiée à la Commission européenne, qui a indiqué le 14 décembre qu'aucun report n'était nécessaire. La loi française prévoit de s'éteindre lorsque la loi européenne dite « Kids Act » entrera en vigueur.\nLes articles consultés ne décrivent pas la méthode de vérification de l'âge.\n\nSources : CB News (AFP), 12actu\n#actualité\n\nEN\n\nSocial media: ban aimed at under-15s from April 2027\nOn Wednesday 16 December 2026, the Élysée announced that the government wants to ban social media for under-15s from 1 April 2027. The bill is due to go to the Council of Ministers on Thursday 17 December, then to the National Assembly from the week of 18 January 2027, and finally to the Senate. 1 April is presented as a target, not a certainty.\nThe text provides for:\n• a strict ban under 13, with no exception;\n• between 13 and 15, access with parental authorisation;\n• a definition based on features rather than platform names. A service only needs to offer, for example, infinite scrolling, automatic video playback or unsolicited notifications. Wikipedia and educational platforms would not be covered.\n\nThis is the second attempt. A first law, passed by lawmakers, was struck down by the Constitutional Council in summer 2026 for a disproportionate infringement of freedom of expression. The new version was notified to the European Commission, which said on 14 December that no delay was needed. The French law is due to lapse when the EU's \"Kids Act\" takes effect.\nThe articles consulted do not describe the age-verification method.\nSources: CB News (AFP), 12actu"
+  },
+  "slug": "reseaux-sociaux-interdiction-visee-pour-les-moins-de-15-ans-1011"
+ },
+ {
   "date": "2026-12-16T08:15:30Z",
   "file_id": "AgACAgQAAyEFAAMBUS4gOgADCWsiSKKlVarf7hFBS42ZiMjLyGUNAAITEWsbHxgQUZDdVy-o1MzOAQADAgADeQADPQQ",
   "id": 1009,
