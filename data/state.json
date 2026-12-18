@@ -4,6 +4,13 @@
  "groups": {},
  "heartbeat": "2026-12",
  "id_base": 1000,
- "offset": 591646217,
- "pending": null
+ "offset": 591646219,
+ "pending": {
+  "date": 1797558363,
+  "file_id": "AgACAgQAAyEFAAMBUS4gOgADDmskkFvn_dkO31F2C0KKGar4zIV7AAKeF2sbyQghUVkbggG_MlOMAQADAgADeQADPQQ",
+  "group": null,
+  "id": 1014,
+  "more": [],
+  "uid": "AQADnhdrG8kIIVF-"
+ }
 }

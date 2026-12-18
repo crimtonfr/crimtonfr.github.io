@@ -1,5 +1,54 @@
 [
  {
+  "date": "2026-12-18T01:45:58Z",
+  "id": 1013,
+  "image": null,
+  "msg_ids": [
+   1013
+  ],
+  "raw": {
+   "entities": [
+    {
+     "length": 7,
+     "offset": 0,
+     "type": "bold"
+    },
+    {
+     "length": 15,
+     "offset": 30,
+     "type": "bold"
+    },
+    {
+     "length": 10,
+     "offset": 63,
+     "type": "bold"
+    },
+    {
+     "length": 6,
+     "offset": 1467,
+     "type": "hashtag"
+    },
+    {
+     "length": 7,
+     "offset": 1479,
+     "type": "bold"
+    },
+    {
+     "length": 2,
+     "offset": 1504,
+     "type": "bold"
+    },
+    {
+     "length": 10,
+     "offset": 1535,
+     "type": "bold"
+    }
+   ],
+   "text": "Netflix aurait les droits des Coupes du monde 2030 et 2034 aux États-Unis\n\nSelon des informations rapportées le 11 décembre 2026 par la presse américaine (le New York Post, repris par Reuters et l'AP), Netflix aurait remporté les droits exclusifs de diffusion aux États-Unis des Coupes du monde masculines de football de 2030 et 2034, en anglais et en espagnol. Le contrat porterait sur le tournoi de 2030 en Espagne, au Portugal et au Maroc, et garantirait la couverture de celui de 2034 en Arabie saoudite.\n\nLe montant est estimé entre 3,5 et 4 milliards de dollars, soit environ 700 millions de dollars de plus que les offres concurrentes. À titre de comparaison, le contrat de la Coupe du monde 2026 avec Fox et Telemundo est évalué à 1,1 milliard de dollars. Netflix diffuse déjà les Coupes du monde féminines 2027 et 2031 aux États-Unis et au Canada.\n\nSelon Génération NT, tous les matchs seraient inclus dans l'offre avec publicités à 8,99 dollars par mois, sans supplément, avec aussi des projections publiques gratuites prévues dans des établissements partenaires.\n\nFox Sports, diffuseur depuis trois éditions, a annoncé avoir perdu l'appel d'offres et dénonce un « paywall exclusif » coûteux pour les fans. La National Association of Broadcasters parle d'un « coup de poing dans l'estomac » pour le public.\n\nÀ la date des articles consultés, ni la FIFA ni Netflix n'avaient officialisé l'accord.\n\nSources : Génération NT (Reuters), Sport Business Club (AP)\n#sport\n\nEN\n\nNetflix reportedly lands US rights to the 2030 and 2034 World Cups\n\nAccording to reports on 11 December 2026 in the US press (the New York Post, picked up by Reuters and the AP), Netflix has reportedly won the exclusive US broadcast rights to the 2030 and 2034 men's football World Cups, in English and Spanish. The contract would cover the 2030 tournament in Spain, Portugal and Morocco, and guarantee coverage of the 2034 tournament in Saudi Arabia.\n\nThe amount is estimated between $3.5 billion and $4 billion, about $700 million more than rival bids. By comparison, the 2026 World Cup contract with Fox and Telemundo is valued at $1.1 billion. Netflix already streams the 2027 and 2031 women's World Cups in the US and Canada.\n\nAccording to Génération NT, all matches would be included in the $8.99-a-month ad-supported plan at no extra cost, with free public screenings also planned in partner venues.\n\nFox Sports, the broadcaster for three editions, said it lost the bidding and denounces a costly \"exclusive paywall\" for fans. The National Association of Broadcasters calls it a \"punch in the gut\" for the public.\n\nAs of the articles consulted, neither FIFA nor Netflix had made the deal official.\n\nSources: Génération NT (Reuters), Sport Business Club (AP)"
+  },
+  "slug": "netflix-aurait-les-droits-des-coupes-du-monde-2030-et-2034-1013"
+ },
+ {
   "date": "2026-12-17T05:35:40Z",
   "file_id": "AgACAgQAAyEFAAMBUS4gOgADC2sjdKz9u7I67UuehPerP2iTUVIlAAK3FmsbyQgZUUDvLwFTXtRbAQADAgADeQADPQQ",
   "id": 1011,
