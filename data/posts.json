@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-19T14:23:53Z",
+  "id": 1015,
+  "image": "images/yt-dbaBYHPJcdU.jpg",
+  "msg_ids": [
+   1015
+  ],
+  "raw": {
+   "entities": [
+    {
+     "length": 58,
+     "offset": 724,
+     "type": "url"
+    },
+    {
+     "length": 9,
+     "offset": 819,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Robert Downey Jr. fait des pompes sur son étoile du Walk of Fame\n\nLe mardi 15 décembre 2026, Robert Downey Jr. a reçu sa 2 866e étoile sur le Hollywood Walk of Fame, dans la catégorie cinéma. Elle se trouve au 6908 Hollywood Boulevard, près du théâtre El Capitan. La cérémonie a eu lieu à 11 h 30 (heure du Pacifique). Jodie Foster et Jon Favreau étaient les orateurs invités, et Ellen K. animait.\n\nDans une vidéo publiée par Marvel Studios sur X, on voit l'acteur, en costume noir, faire des pompes au-dessus de l'étoile. Le studio l'accompagne de ce texte : « L'apocalypse approche et il ne fait que s'échauffer. » La phrase joue sur Avengers: Doomsday, le film dans lequel il revient, qui sort en salles le 18 décembre.\n\nhttps://youtube.com/shorts/dbaBYHPJcdU?si=pOlBqsE2nN2RAWjm\n\nSources : Marvel Studios (X), ABC7\n#insolite \n\nEN\n\nRobert Downey Jr. does push-ups on his Walk of Fame star\n\nOn Tuesday 15 December 2026, Robert Downey Jr. received the 2,866th star on the Hollywood Walk of Fame, in the motion picture category. It is located at 6908 Hollywood Boulevard, near the El Capitan Theatre. The ceremony took place at 11:30 am Pacific time. Jodie Foster and Jon Favreau were the guest speakers, and Ellen K. was the emcee.\n\nIn a video posted by Marvel Studios on X, the actor, in a black suit, does push-ups over the star. The studio captions it: \"The apocalypse is coming and he's just warming up.\" The line plays on Avengers: Doomsday, the film he returns in, which opens in theaters on 18 December.\n\nSources: Marvel Studios (X), ABC7"
+  },
+  "slug": "robert-downey-jr-fait-des-pompes-sur-son-etoile-du-walk-of-1015"
+ },
+ {
   "date": "2026-12-18T01:45:58Z",
   "id": 1013,
   "image": null,
