@@ -1,5 +1,63 @@
 [
  {
+  "date": "2026-12-19T23:45:37Z",
+  "file_id": "AgACAgQAAyEFAAMBUS4gOgADEmsnFyHfft5NbBW6EO1yaV9tOTstAAJfE2sbzEc5UWHrdJFBdtxFAQADAgADeQADPQQ",
+  "id": 1018,
+  "image": "images/1018.jpg",
+  "more": [
+   {
+    "file_id": "AgACAgQAAyEFAAMBUS4gOgADE2snFyGbb_N9RRbRRxvbFhw5Cr2iAAJgE2sbzEc5UTXKXm1gpVjNAQADAgADeQADPQQ",
+    "id": 1019,
+    "image": "images/1019.jpg",
+    "uid": "AQADYBNrG8xHOVF-"
+   },
+   {
+    "file_id": "AgACAgQAAyEFAAMBUS4gOgADFGsnFyHN-y3rH-CTX7kkXVJozTq8AAJhE2sbzEc5Uc0ViJN-ukmwAQADAgADeQADPQQ",
+    "id": 1020,
+    "image": "images/1020.jpg",
+    "uid": "AQADYRNrG8xHOVF-"
+   }
+  ],
+  "msg_ids": [
+   1018,
+   1019,
+   1020,
+   1021
+  ],
+  "photo_uid": "AQADXxNrG8xHOVF-",
+  "raw": {
+   "entities": [
+    {
+     "length": 7,
+     "offset": 5,
+     "type": "bold"
+    },
+    {
+     "length": 13,
+     "offset": 29,
+     "type": "bold"
+    },
+    {
+     "length": 9,
+     "offset": 1085,
+     "type": "hashtag"
+    },
+    {
+     "length": 7,
+     "offset": 1104,
+     "type": "bold"
+    },
+    {
+     "length": 11,
+     "offset": 1124,
+     "type": "bold"
+    }
+   ],
+   "text": "Deux tortues cachées dans un soutien-gorge repérées à l'aéroport\n\nLe jeudi 24 juillet 2025, la TSA, l'administration américaine de la sécurité des transports, a annoncé avoir découvert deux tortues vivantes cachées dans le soutien-gorge d'une passagère, à un point de contrôle de l'aéroport international de Miami. Les animaux étaient enveloppés dans ce qui ressemblait à de la gaze et du film plastique.\n\nL'une des tortues est morte. L'autre a été remise à la Commission de la faune et de la pêche de Floride. L'espèce n'a pas été précisée, et la date exacte du contrôle n'est pas indiquée dans les articles consultés. La passagère n'a pas été identifiée, et aucune poursuite ni amende n'est mentionnée.\n\nLa TSA a profité de l'affaire pour rappeler ses règles : les petits animaux de compagnie peuvent passer le contrôle, mais ils doivent être sortis de leur sac de transport et portés, « pas cachés sous les vêtements ». Elle a demandé aux voyageurs d'arrêter de cacher des animaux « dans des endroits étranges » sur leur corps.\n\nSources : Washington Times (TSA), Le Singulier (AFP)\n#insolite\n\nEN\n\nTwo turtles hidden in a bra spotted at the airport\n\nOn Thursday 24 July 2025, the TSA, the US Transportation Security Administration, announced it had found two live turtles hidden in a passenger's bra at a checkpoint at Miami International Airport. The animals were wrapped in what looked like gauze and plastic wrap.\n\nOne of the turtles died. The other was handed to the Florida Fish and Wildlife Conservation Commission. The species was not given, and the exact date of the screening is not stated in the articles consulted. The passenger was not identified, and no charges or fine are mentioned.\n\nThe TSA used the case to restate its rules: small pets may go through the checkpoint, but must be removed from their carrier and carried, \"not hidden underneath your clothing\". It asked travellers to stop hiding animals \"in weird places\" on their bodies.\n\nSources: Washington Times (TSA), Le Singulier (AFP)"
+  },
+  "slug": "deux-tortues-cachees-dans-un-soutien-gorge-reperees-a-l-1018"
+ },
+ {
   "date": "2026-12-19T14:23:53Z",
   "id": 1015,
   "image": "images/yt-dbaBYHPJcdU.jpg",

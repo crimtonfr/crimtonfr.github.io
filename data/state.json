@@ -2,30 +2,10 @@
  "channel_username": "",
  "chat_id": -1005656944698,
  "groups": {
-  "14381791499255292": "pending"
+  "14381791499255292": 1018
  },
  "heartbeat": "2026-12",
  "id_base": 1000,
- "offset": 591646225,
- "pending": {
-  "date": 1797723937,
-  "file_id": "AgACAgQAAyEFAAMBUS4gOgADEmsnFyHfft5NbBW6EO1yaV9tOTstAAJfE2sbzEc5UWHrdJFBdtxFAQADAgADeQADPQQ",
-  "group": "14381791499255292",
-  "id": 1018,
-  "more": [
-   {
-    "file_id": "AgACAgQAAyEFAAMBUS4gOgADE2snFyGbb_N9RRbRRxvbFhw5Cr2iAAJgE2sbzEc5UTXKXm1gpVjNAQADAgADeQADPQQ",
-    "id": 1019,
-    "image": null,
-    "uid": "AQADYBNrG8xHOVF-"
-   },
-   {
-    "file_id": "AgACAgQAAyEFAAMBUS4gOgADFGsnFyHN-y3rH-CTX7kkXVJozTq8AAJhE2sbzEc5Uc0ViJN-ukmwAQADAgADeQADPQQ",
-    "id": 1020,
-    "image": null,
-    "uid": "AQADYRNrG8xHOVF-"
-   }
-  ],
-  "uid": "AQADXxNrG8xHOVF-"
- }
+ "offset": 591646226,
+ "pending": null
 }
