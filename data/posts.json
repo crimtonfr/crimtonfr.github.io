@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-12-21T16:36:11Z",
-  "id": 1023,
-  "image": null,
-  "msg_ids": [
-   1023
-  ],
-  "raw": {
-   "entities": [
-    {
-     "length": 6,
-     "offset": 16,
-     "type": "bold"
-    },
-    {
-     "length": 39,
-     "offset": 25,
-     "type": "url"
-    }
-   ],
-   "text": "Suivez-nous sur BakkMe \n\nhttps://bakkme.com/s/rv5tnqvreu?lang=fr"
-  },
-  "slug": "suivez-nous-sur-bakkme-1023"
- },
- {
   "date": "2026-12-21T14:34:47Z",
   "id": 1022,
   "image": "images/yt-ppIVB_nsbhw.jpg",
