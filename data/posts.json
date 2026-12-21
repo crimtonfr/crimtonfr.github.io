@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-21T14:34:47Z",
+  "id": 1022,
+  "image": "images/yt-ppIVB_nsbhw.jpg",
+  "msg_ids": [
+   1022
+  ],
+  "raw": {
+   "entities": [
+    {
+     "length": 48,
+     "offset": 681,
+     "type": "url"
+    },
+    {
+     "length": 12,
+     "offset": 780,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Braquage : un gérant maîtrise son agresseur, filmé par une caméra de surveillance\n\nUne vidéo de vidéosurveillance, relayée par Ulyces, montre un braquage dans un magasin d'électronique. Selon la légende de la vidéo, le responsable du magasin parvient à maîtriser son assaillant au moment où celui-ci range son arme. Sur les images, un homme tient une arme à la main pendant qu'un second se penche sur un tiroir ouvert, et un troisième homme est assis au fond du magasin.\n\nLe lieu, la date des faits et l'issue de l'affaire ne sont pas indiqués. L'horodatage de la caméra affiche « 20-09-2024 », sans autre précision. Je n'ai pas trouvé d'article de presse confirmant l'événement.\n\nhttps://youtu.be/ppIVB_nsbhw?si=VH7ukBSNalZCQkiw\n\nSources : Ulyces (TikTok), vidéo de surveillance\n#faitsdivers\n\nEN\n\nRobbery: store manager overpowers his attacker, caught on CCTV\n\nA surveillance video shared by Ulyces shows a robbery in an electronics store. According to the video's caption, the store manager manages to overpower his attacker as the latter puts his gun away. In the footage, one man holds a gun while a second bends over an open drawer, and a third man sits at the back of the shop.\n\nThe location, the date of the events and the outcome are not given. The camera's timestamp reads \"20-09-2024\", with no further detail. I found no press article confirming the event.\n\nSources: Ulyces (TikTok), CCTV footage"
+  },
+  "slug": "braquage-un-gerant-maitrise-son-agresseur-filme-par-une-1022"
+ },
+ {
   "date": "2026-12-19T23:45:37Z",
   "file_id": "AgACAgQAAyEFAAMBUS4gOgADEmsnFyHfft5NbBW6EO1yaV9tOTstAAJfE2sbzEc5UWHrdJFBdtxFAQADAgADeQADPQQ",
   "id": 1018,
