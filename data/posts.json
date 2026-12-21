@@ -1,5 +1,42 @@
 [
  {
+  "date": "2026-12-21T20:08:53Z",
+  "file_id": "AgACAgQAAyEFAAMBUS4gOgADHWsph1X77EEhm9RKbi8xDMH6dDQ1AALQEWsbviVQUfstlh3K_VL4AQADAgADeQADPQQ",
+  "id": 1029,
+  "image": "images/1029.jpg",
+  "msg_ids": [
+   1029,
+   1030
+  ],
+  "photo_uid": "AQAD0BFrG74lUFF-",
+  "raw": {
+   "entities": [
+    {
+     "length": 6,
+     "offset": 25,
+     "type": "bold"
+    },
+    {
+     "length": 10,
+     "offset": 38,
+     "type": "bold"
+    },
+    {
+     "length": 4,
+     "offset": 60,
+     "type": "bold"
+    },
+    {
+     "length": 9,
+     "offset": 1144,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Adhara Pérez Sánchez : à 15 ans, déjà ingénieure et rêve de NASA\n\nNée en 2011 à Veracruz (Mexique), Adhara Maite Pérez Sánchez est présentée par la presse mexicaine comme l'une des plus jeunes diplômées du pays. Elle a reçu à 3 ans un diagnostic de syndrome d'Asperger, dans le spectre autistique. Selon El Español, elle a été victime de harcèlement et a changé trois fois d'école, ce qui a poussé sa famille à chercher des programmes éducatifs spécialisés.\n\nSon quotient intellectuel serait de 162, selon les articles consultés, qui le comparent à celui d'Albert Einstein, une comparaison que El Dictamen juge impossible à établir directement.\n\nSelon la presse, elle a obtenu deux diplômes d'ingénierie (systèmes, et industrielle orientée vers les mathématiques), puis une maîtrise à 11 ans. El Español situe cette maîtrise au Cinvestav de l'IPN, sans que cela soit repris par El Dictamen. Elle travaille avec l'Agence spatiale mexicaine, et son rêve est de devenir la première astronaute mexicaine à aller sur la Lune et sur Mars. Aucun article consulté ne mentionne de collaboration actuelle avec la NASA.\n\nSources : El Dictamen, El Español\n#touchant\n\nEN\n\nAdhara Pérez Sánchez: at 15, already an engineer dreaming of NASA\n\nBorn in 2011 in Veracruz (Mexico), Adhara Maite Pérez Sánchez is described by the Mexican press as one of the country's youngest graduates. At age 3 she was diagnosed with Asperger syndrome, on the autism spectrum. According to El Español, she was bullied and changed schools three times, which led her family to look for specialised education programmes.\n\nHer IQ is reported to be 162, according to the articles consulted, which compare it to Albert Einstein's, a comparison El Dictamen says cannot be established directly.\n\nAccording to the press, she earned two engineering degrees (systems, and industrial engineering oriented towards mathematics), then a master's degree at 11. El Español places the master's at the IPN's Cinvestav, which El Dictamen does not repeat. She works with the Mexican Space Agency, and her dream is to become the first Mexican astronaut to reach the Moon and Mars. None of the articles consulted mentions a current collaboration with NASA.\n\nSources: El Dictamen, El Español"
+  },
+  "slug": "adhara-perez-sanchez-a-15-ans-deja-ingenieure-et-reve-de-1029"
+ },
+ {
   "date": "2026-12-21T14:34:47Z",
   "id": 1022,
   "image": "images/yt-ppIVB_nsbhw.jpg",
