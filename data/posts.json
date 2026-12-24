@@ -1,5 +1,47 @@
 [
  {
+  "date": "2026-12-24T18:36:10Z",
+  "file_id": "AgACAgQAAyEFAAMBUS4gOgADJGstZhmvUY-4dwkoqXDSIaJke3SPAAL2FWsbT-lwUQaAowYB9yKxAQADAgADeQADPQQ",
+  "id": 1036,
+  "image": "images/1036.jpg",
+  "msg_ids": [
+   1036,
+   1037
+  ],
+  "photo_uid": "AQAD9hVrG0_pcFF-",
+  "raw": {
+   "entities": [
+    {
+     "length": 6,
+     "offset": 0,
+     "type": "bold"
+    },
+    {
+     "length": 4,
+     "offset": 39,
+     "type": "bold"
+    },
+    {
+     "length": 9,
+     "offset": 850,
+     "type": "hashtag"
+    },
+    {
+     "length": 8,
+     "offset": 866,
+     "type": "bold"
+    },
+    {
+     "length": 4,
+     "offset": 899,
+     "type": "bold"
+    }
+   ],
+   "text": "Rennes : leurs yeux passent du doré au bleu en hiver\n\nChez le renne, une couche réfléchissante située derrière la rétine, le tapetum lucidum, change de couleur selon les saisons : elle est dorée en été et bleu profond en hiver. Ce phénomène a été décrit en 2013 par des chercheurs de l'UCL et de l'Université de Tromsø dans la revue Proceedings of the Royal Society B.\n\nEn hiver, les pupilles restent dilatées de longues périodes, ce qui augmente la pression dans l'œil. Selon les chercheurs, cette pression pourrait comprimer le tapetum et rapprocher ses fibres de collagène, ce qui renvoie une lumière plus bleue. Le renne y gagnerait en sensibilité à la lumière pendant la nuit polaire, ce qui pourrait l'aider à repérer ses prédateurs. Il s'agit d'une hypothèse des chercheurs, pas d'un fait établi.\n\nSources : Royal Society, National Geographic\n#insolite \n\nEN\n\nReindeer eyes shift from gold to blue in winter\n\nIn reindeer, a reflective layer behind the retina, the tapetum lucidum, changes colour with the seasons: golden in summer, deep blue in winter. The effect was described in 2013 by researchers at UCL and the University of Tromsø in the journal Proceedings of the Royal Society B.\n\nIn winter, the pupils stay dilated for long periods, which raises pressure inside the eye. According to the researchers, this pressure may squeeze the tapetum and bring its collagen fibres closer together, reflecting bluer light. The reindeer would gain sensitivity to light during the polar night, which could help them spot predators. This is the researchers' hypothesis, not an established fact.\n\nSources: Royal Society, National Geographic"
+  },
+  "slug": "rennes-leurs-yeux-passent-du-dore-au-bleu-en-hiver-1036"
+ },
+ {
   "date": "2026-12-24T12:59:46Z",
   "file_id": "AgACAgQAAyEFAAMBUS4gOgADImstF0LWHlUGBsEcOLrECYv_ab0QAAJmEmsbT-loUbR9L97f8Y3CAQADAgADeQADPQQ",
   "id": 1034,
