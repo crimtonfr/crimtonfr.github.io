@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-24T09:39:28Z",
+  "id": 1033,
+  "image": "images/yt-ndDUyUh8O-U.jpg",
+  "msg_ids": [
+   1033
+  ],
+  "raw": {
+   "entities": [
+    {
+     "length": 58,
+     "offset": 609,
+     "type": "url"
+    },
+    {
+     "length": 9,
+     "offset": 700,
+     "type": "hashtag"
+    }
+   ],
+   "text": "Maxence, 11 ans, signe La Marseillaise avec le XV de France\n\nLe 5 février 2026, avant le match France-Irlande du Tournoi des Six Nations, Maxence, 11 ans, a interprété La Marseillaise en langue des signes sur la pelouse du Stade de France, aux côtés des Bleus et de leur capitaine Antoine Dupont. Le jeune supporter est malentendant : il souffre d'une maladie qui lui fait perdre l'audition. Il a tenu la main de Dupont pendant l'hymne.\n\nCette Marseillaise en langue des signes est une initiative de Société Générale, partenaire de la Fédération française de rugby. La France s'est imposée 36-14 ce soir-là.\n\nhttps://youtube.com/shorts/ndDUyUh8O-U?si=5Vk0ta9pfDQMzveP\n\nSources : Le10Sport, Sud Radio\n#touchant \n\nEN\n\nMaxence, 11, signs La Marseillaise with the French rugby team\n\nOn 5 February 2026, before the France-Ireland Six Nations match, Maxence, 11, performed La Marseillaise in sign language on the pitch at the Stade de France, alongside the national team and captain Antoine Dupont. The young fan is hard of hearing: he has an illness that is causing him to lose his hearing. He held Dupont's hand during the anthem.\n\nThe sign-language Marseillaise was an initiative of Société Générale, a partner of the French Rugby Federation. France won 36-14 that night.\n\nSources: Le10Sport, Sud Radio"
+  },
+  "slug": "maxence-11-ans-signe-la-marseillaise-avec-le-xv-de-france-1033"
+ },
+ {
   "date": "2026-12-21T20:08:53Z",
   "file_id": "AgACAgQAAyEFAAMBUS4gOgADHWsph1X77EEhm9RKbi8xDMH6dDQ1AALQEWsbviVQUfstlh3K_VL4AQADAgADeQADPQQ",
   "id": 1029,
