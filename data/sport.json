@@ -18,22 +18,6 @@
   },
   {
    "a": [
-    "Sunderland",
-    "SUN"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Everton",
-    "EVE"
-   ],
-   "id": 560705,
-   "s": "FINISHED",
-   "sa": 2,
-   "sh": 0
-  },
-  {
-   "a": [
     "Brentford",
     "BRE"
    ],
@@ -63,6 +47,22 @@
    "s": "FINISHED",
    "sa": 0,
    "sh": 1
+  },
+  {
+   "a": [
+    "Sunderland",
+    "SUN"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Everton",
+    "EVE"
+   ],
+   "id": 560705,
+   "s": "FINISHED",
+   "sa": 2,
+   "sh": 0
   },
   {
    "a": [
@@ -124,9 +124,9 @@
     "COV"
    ],
    "id": 560706,
-   "s": "FINISHED",
-   "sa": 3,
-   "sh": 1
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
   },
   {
    "a": [
@@ -140,9 +140,9 @@
     "MUN"
    ],
    "id": 560703,
-   "s": "FINISHED",
-   "sa": 0,
-   "sh": 2
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
   },
   {
    "a": [
@@ -156,9 +156,9 @@
     "CRY"
    ],
    "id": 560704,
-   "s": "FINISHED",
-   "sa": 1,
-   "sh": 1
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
   },
   {
    "a": [
@@ -210,22 +210,6 @@
   },
   {
    "a": [
-    "Nottingham",
-    "NOT"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Newcastle",
-    "NEW"
-   ],
-   "id": 560715,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Bournemouth",
     "BOU"
    ],
@@ -268,6 +252,22 @@
     "COV"
    ],
    "id": 560713,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Nottingham",
+    "NOT"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Newcastle",
+    "NEW"
+   ],
+   "id": 560715,
    "s": "TIMED",
    "sa": null,
    "sh": null
