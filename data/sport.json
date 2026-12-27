@@ -18,22 +18,6 @@
   },
   {
    "a": [
-    "Bournemouth",
-    "BOU"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Tottenham",
-    "TOT"
-   ],
-   "id": 560709,
-   "s": "FINISHED",
-   "sa": 0,
-   "sh": 1
-  },
-  {
-   "a": [
     "Sunderland",
     "SUN"
    ],
@@ -63,6 +47,22 @@
    "s": "FINISHED",
    "sa": 0,
    "sh": 0
+  },
+  {
+   "a": [
+    "Bournemouth",
+    "BOU"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Tottenham",
+    "TOT"
+   ],
+   "id": 560709,
+   "s": "FINISHED",
+   "sa": 0,
+   "sh": 1
   },
   {
    "a": [
@@ -156,9 +156,9 @@
     "CRY"
    ],
    "id": 560704,
-   "s": "IN_PLAY",
-   "sa": 0,
-   "sh": 0
+   "s": "FINISHED",
+   "sa": 1,
+   "sh": 1
   },
   {
    "a": [
@@ -290,22 +290,6 @@
   },
   {
    "a": [
-    "Liverpool",
-    "LIV"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T20:15:00Z",
-   "h": [
-    "Aston Villa",
-    "AVL"
-   ],
-   "id": 560714,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Chelsea",
     "CHE"
    ],
@@ -316,6 +300,22 @@
     "IPS"
    ],
    "id": 560718,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Liverpool",
+    "LIV"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T20:15:00Z",
+   "h": [
+    "Aston Villa",
+    "AVL"
+   ],
+   "id": 560714,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -670,6 +670,13 @@
     "tn": "Aston Villa"
    },
    {
+    "a": 1,
+    "g": 7,
+    "n": "Kai Havertz",
+    "t": "ARS",
+    "tn": "Arsenal"
+   },
+   {
     "a": 2,
     "g": 7,
     "n": "Thierno Barry",
@@ -689,13 +696,6 @@
     "n": "Bruno Fernandes",
     "t": "MUN",
     "tn": "Man United"
-   },
-   {
-    "a": 3,
-    "g": 7,
-    "n": "Oliver McBurnie",
-    "t": "HUL",
-    "tn": "Hull City"
    }
   ],
   "SA": [
