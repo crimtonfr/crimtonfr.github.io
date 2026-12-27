@@ -18,19 +18,19 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
+    "Bournemouth",
+    "BOU"
    ],
    "c": "PL",
    "d": "2026-12-26T15:00:00Z",
    "h": [
-    "Fulham",
-    "FUL"
+    "Tottenham",
+    "TOT"
    ],
-   "id": 560708,
+   "id": 560709,
    "s": "FINISHED",
-   "sa": 4,
-   "sh": 0
+   "sa": 0,
+   "sh": 1
   },
   {
    "a": [
@@ -66,19 +66,19 @@
   },
   {
    "a": [
-    "Bournemouth",
-    "BOU"
+    "Brighton Hove",
+    "BHA"
    ],
    "c": "PL",
    "d": "2026-12-26T15:00:00Z",
    "h": [
-    "Tottenham",
-    "TOT"
+    "Fulham",
+    "FUL"
    ],
-   "id": 560709,
+   "id": 560708,
    "s": "FINISHED",
-   "sa": 0,
-   "sh": 1
+   "sa": 4,
+   "sh": 0
   },
   {
    "a": [
@@ -125,8 +125,8 @@
    ],
    "id": 560706,
    "s": "IN_PLAY",
-   "sa": 1,
-   "sh": 0
+   "sa": 3,
+   "sh": 1
   },
   {
    "a": [
@@ -162,22 +162,6 @@
   },
   {
    "a": [
-    "Leeds United",
-    "LEE"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Hull City",
-    "HUL"
-   ],
-   "id": 560716,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Brighton Hove",
     "BHA"
    ],
@@ -194,6 +178,22 @@
   },
   {
    "a": [
+    "Leeds United",
+    "LEE"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Hull City",
+    "HUL"
+   ],
+   "id": 560716,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Man City",
     "MCI"
    ],
@@ -204,22 +204,6 @@
     "EVE"
    ],
    "id": 560720,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Arsenal",
-    "ARS"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -284,6 +268,22 @@
     "COV"
    ],
    "id": 560713,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Arsenal",
+    "ARS"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -651,6 +651,13 @@
    {
     "a": 3,
     "g": 8,
+    "n": "João Pedro",
+    "t": "CHE",
+    "tn": "Chelsea"
+   },
+   {
+    "a": 3,
+    "g": 8,
     "n": "Harvey Barnes",
     "t": "NEW",
     "tn": "Newcastle"
@@ -668,13 +675,6 @@
     "n": "Thierno Barry",
     "t": "EVE",
     "tn": "Everton"
-   },
-   {
-    "a": 3,
-    "g": 7,
-    "n": "João Pedro",
-    "t": "CHE",
-    "tn": "Chelsea"
    },
    {
     "a": 0,
@@ -1574,7 +1574,7 @@
     "t": "BRE"
    },
    {
-    "gd": 2,
+    "gd": 3,
     "n": "Chelsea",
     "p": 8,
     "pl": 17,
@@ -1638,7 +1638,7 @@
     "t": "SUN"
    },
    {
-    "gd": -18,
+    "gd": -19,
     "n": "Coventry City",
     "p": 16,
     "pl": 17,
