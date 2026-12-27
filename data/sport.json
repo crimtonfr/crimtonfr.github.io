@@ -18,6 +18,22 @@
   },
   {
    "a": [
+    "Brighton Hove",
+    "BHA"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560708,
+   "s": "FINISHED",
+   "sa": 4,
+   "sh": 0
+  },
+  {
+   "a": [
     "Bournemouth",
     "BOU"
    ],
@@ -66,22 +82,6 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560708,
-   "s": "FINISHED",
-   "sa": 4,
-   "sh": 0
-  },
-  {
-   "a": [
     "Liverpool",
     "LIV"
    ],
@@ -124,9 +124,9 @@
     "COV"
    ],
    "id": 560706,
-   "s": "IN_PLAY",
-   "sa": 3,
-   "sh": 1
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
   },
   {
    "a": [
@@ -162,22 +162,6 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Tottenham",
-    "TOT"
-   ],
-   "id": 560719,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Leeds United",
     "LEE"
    ],
@@ -188,6 +172,22 @@
     "HUL"
    ],
    "id": 560716,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Brighton Hove",
+    "BHA"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Tottenham",
+    "TOT"
+   ],
+   "id": 560719,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -210,32 +210,16 @@
   },
   {
    "a": [
-    "Nottingham",
-    "NOT"
+    "Arsenal",
+    "ARS"
    ],
    "c": "PL",
    "d": "2026-12-30T19:30:00Z",
    "h": [
-    "Newcastle",
-    "NEW"
+    "Fulham",
+    "FUL"
    ],
-   "id": 560715,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Bournemouth",
-    "BOU"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Crystal Palace",
-    "CRY"
-   ],
-   "id": 560721,
+   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -274,16 +258,32 @@
   },
   {
    "a": [
-    "Arsenal",
-    "ARS"
+    "Nottingham",
+    "NOT"
    ],
    "c": "PL",
    "d": "2026-12-30T19:30:00Z",
    "h": [
-    "Fulham",
-    "FUL"
+    "Newcastle",
+    "NEW"
    ],
-   "id": 560712,
+   "id": 560715,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Bournemouth",
+    "BOU"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Crystal Palace",
+    "CRY"
+   ],
+   "id": 560721,
    "s": "TIMED",
    "sa": null,
    "sh": null
