@@ -18,22 +18,6 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560708,
-   "s": "FINISHED",
-   "sa": 4,
-   "sh": 0
-  },
-  {
-   "a": [
     "Bournemouth",
     "BOU"
    ],
@@ -82,6 +66,22 @@
   },
   {
    "a": [
+    "Brighton Hove",
+    "BHA"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560708,
+   "s": "FINISHED",
+   "sa": 4,
+   "sh": 0
+  },
+  {
+   "a": [
     "Liverpool",
     "LIV"
    ],
@@ -124,9 +124,9 @@
     "COV"
    ],
    "id": 560706,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
+   "s": "FINISHED",
+   "sa": 3,
+   "sh": 1
   },
   {
    "a": [
@@ -140,9 +140,9 @@
     "MUN"
    ],
    "id": 560703,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
+   "s": "IN_PLAY",
+   "sa": 0,
+   "sh": 0
   },
   {
    "a": [
@@ -156,22 +156,6 @@
     "CRY"
    ],
    "id": 560704,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Leeds United",
-    "LEE"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Hull City",
-    "HUL"
-   ],
-   "id": 560716,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -194,6 +178,22 @@
   },
   {
    "a": [
+    "Leeds United",
+    "LEE"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Hull City",
+    "HUL"
+   ],
+   "id": 560716,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Man City",
     "MCI"
    ],
@@ -204,22 +204,6 @@
     "EVE"
    ],
    "id": 560720,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Arsenal",
-    "ARS"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -284,6 +268,22 @@
     "CRY"
    ],
    "id": 560721,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Arsenal",
+    "ARS"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -1617,8 +1617,8 @@
     "gd": -4,
     "n": "Nottingham",
     "p": 13,
-    "pl": 16,
-    "pts": 18,
+    "pl": 17,
+    "pts": 19,
     "t": "NOT"
    },
    {
@@ -1662,20 +1662,20 @@
     "t": "IPS"
    },
    {
+    "gd": -14,
+    "n": "Man United",
+    "p": 19,
+    "pl": 17,
+    "pts": 12,
+    "t": "MUN"
+   },
+   {
     "gd": -16,
     "n": "Crystal Palace",
-    "p": 19,
+    "p": 20,
     "pl": 16,
     "pts": 12,
     "t": "CRY"
-   },
-   {
-    "gd": -14,
-    "n": "Man United",
-    "p": 20,
-    "pl": 16,
-    "pts": 11,
-    "t": "MUN"
    }
   ],
   "SA": [
