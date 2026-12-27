@@ -18,6 +18,22 @@
   },
   {
    "a": [
+    "Brighton Hove",
+    "BHA"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560708,
+   "s": "FINISHED",
+   "sa": 4,
+   "sh": 0
+  },
+  {
+   "a": [
     "Bournemouth",
     "BOU"
    ],
@@ -62,22 +78,6 @@
    "id": 560711,
    "s": "FINISHED",
    "sa": 0,
-   "sh": 0
-  },
-  {
-   "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560708,
-   "s": "FINISHED",
-   "sa": 4,
    "sh": 0
   },
   {
@@ -162,22 +162,6 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Tottenham",
-    "TOT"
-   ],
-   "id": 560719,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Leeds United",
     "LEE"
    ],
@@ -188,6 +172,22 @@
     "HUL"
    ],
    "id": 560716,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Brighton Hove",
+    "BHA"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Tottenham",
+    "TOT"
+   ],
+   "id": 560719,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -210,32 +210,16 @@
   },
   {
    "a": [
-    "Sunderland",
-    "SUN"
+    "Arsenal",
+    "ARS"
    ],
    "c": "PL",
    "d": "2026-12-30T19:30:00Z",
    "h": [
-    "Man United",
-    "MUN"
+    "Fulham",
+    "FUL"
    ],
-   "id": 560717,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Brentford",
-    "BRE"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Coventry City",
-    "COV"
-   ],
-   "id": 560713,
+   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -274,32 +258,32 @@
   },
   {
    "a": [
-    "Arsenal",
-    "ARS"
+    "Sunderland",
+    "SUN"
    ],
    "c": "PL",
    "d": "2026-12-30T19:30:00Z",
    "h": [
-    "Fulham",
-    "FUL"
+    "Man United",
+    "MUN"
    ],
-   "id": 560712,
+   "id": 560717,
    "s": "TIMED",
    "sa": null,
    "sh": null
   },
   {
    "a": [
-    "Chelsea",
-    "CHE"
+    "Brentford",
+    "BRE"
    ],
    "c": "PL",
-   "d": "2026-12-30T20:15:00Z",
+   "d": "2026-12-30T19:30:00Z",
    "h": [
-    "Ipswich Town",
-    "IPS"
+    "Coventry City",
+    "COV"
    ],
-   "id": 560718,
+   "id": 560713,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -316,6 +300,22 @@
     "AVL"
    ],
    "id": 560714,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Chelsea",
+    "CHE"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T20:15:00Z",
+   "h": [
+    "Ipswich Town",
+    "IPS"
+   ],
+   "id": 560718,
    "s": "TIMED",
    "sa": null,
    "sh": null
