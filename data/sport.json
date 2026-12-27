@@ -18,18 +18,18 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
+    "Brentford",
+    "BRE"
    ],
    "c": "PL",
    "d": "2026-12-26T15:00:00Z",
    "h": [
-    "Fulham",
-    "FUL"
+    "Ipswich Town",
+    "IPS"
    ],
-   "id": 560708,
+   "id": 560711,
    "s": "FINISHED",
-   "sa": 4,
+   "sa": 0,
    "sh": 0
   },
   {
@@ -66,18 +66,18 @@
   },
   {
    "a": [
-    "Brentford",
-    "BRE"
+    "Brighton Hove",
+    "BHA"
    ],
    "c": "PL",
    "d": "2026-12-26T15:00:00Z",
    "h": [
-    "Ipswich Town",
-    "IPS"
+    "Fulham",
+    "FUL"
    ],
-   "id": 560711,
+   "id": 560708,
    "s": "FINISHED",
-   "sa": 0,
+   "sa": 4,
    "sh": 0
   },
   {
@@ -142,7 +142,7 @@
    "id": 560703,
    "s": "IN_PLAY",
    "sa": 0,
-   "sh": 0
+   "sh": 2
   },
   {
    "a": [
@@ -156,22 +156,6 @@
     "CRY"
    ],
    "id": 560704,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Leeds United",
-    "LEE"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Hull City",
-    "HUL"
-   ],
-   "id": 560716,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -194,6 +178,22 @@
   },
   {
    "a": [
+    "Leeds United",
+    "LEE"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Hull City",
+    "HUL"
+   ],
+   "id": 560716,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Man City",
     "MCI"
    ],
@@ -204,38 +204,6 @@
     "EVE"
    ],
    "id": 560720,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Arsenal",
-    "ARS"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560712,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Nottingham",
-    "NOT"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Newcastle",
-    "NEW"
-   ],
-   "id": 560715,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -290,16 +258,32 @@
   },
   {
    "a": [
-    "Liverpool",
-    "LIV"
+    "Nottingham",
+    "NOT"
    ],
    "c": "PL",
-   "d": "2026-12-30T20:15:00Z",
+   "d": "2026-12-30T19:30:00Z",
    "h": [
-    "Aston Villa",
-    "AVL"
+    "Newcastle",
+    "NEW"
    ],
-   "id": 560714,
+   "id": 560715,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Arsenal",
+    "ARS"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -316,6 +300,22 @@
     "IPS"
    ],
    "id": 560718,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Liverpool",
+    "LIV"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T20:15:00Z",
+   "h": [
+    "Aston Villa",
+    "AVL"
+   ],
+   "id": 560714,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -684,7 +684,7 @@
     "tn": "Liverpool"
    },
    {
-    "a": 4,
+    "a": 5,
     "g": 7,
     "n": "Bruno Fernandes",
     "t": "MUN",
@@ -1614,11 +1614,11 @@
     "t": "BOU"
    },
    {
-    "gd": -4,
+    "gd": -6,
     "n": "Nottingham",
     "p": 13,
     "pl": 17,
-    "pts": 19,
+    "pts": 18,
     "t": "NOT"
    },
    {
@@ -1647,8 +1647,16 @@
    },
    {
     "gd": -12,
-    "n": "Fulham",
+    "n": "Man United",
     "p": 17,
+    "pl": 17,
+    "pts": 14,
+    "t": "MUN"
+   },
+   {
+    "gd": -12,
+    "n": "Fulham",
+    "p": 18,
     "pl": 17,
     "pts": 13,
     "t": "FUL"
@@ -1656,18 +1664,10 @@
    {
     "gd": -17,
     "n": "Ipswich Town",
-    "p": 18,
+    "p": 19,
     "pl": 17,
     "pts": 13,
     "t": "IPS"
-   },
-   {
-    "gd": -14,
-    "n": "Man United",
-    "p": 19,
-    "pl": 17,
-    "pts": 12,
-    "t": "MUN"
    },
    {
     "gd": -16,
