@@ -18,22 +18,6 @@
   },
   {
    "a": [
-    "Brentford",
-    "BRE"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Ipswich Town",
-    "IPS"
-   ],
-   "id": 560711,
-   "s": "FINISHED",
-   "sa": 0,
-   "sh": 0
-  },
-  {
-   "a": [
     "Bournemouth",
     "BOU"
    ],
@@ -62,6 +46,22 @@
    "id": 560705,
    "s": "FINISHED",
    "sa": 2,
+   "sh": 0
+  },
+  {
+   "a": [
+    "Brentford",
+    "BRE"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Ipswich Town",
+    "IPS"
+   ],
+   "id": 560711,
+   "s": "FINISHED",
+   "sa": 0,
    "sh": 0
   },
   {
@@ -124,9 +124,9 @@
     "COV"
    ],
    "id": 560706,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
+   "s": "FINISHED",
+   "sa": 3,
+   "sh": 1
   },
   {
    "a": [
@@ -140,9 +140,9 @@
     "MUN"
    ],
    "id": 560703,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
+   "s": "FINISHED",
+   "sa": 0,
+   "sh": 2
   },
   {
    "a": [
@@ -156,9 +156,9 @@
     "CRY"
    ],
    "id": 560704,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
+   "s": "FINISHED",
+   "sa": 1,
+   "sh": 1
   },
   {
    "a": [
