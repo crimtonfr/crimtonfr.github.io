@@ -18,6 +18,22 @@
   },
   {
    "a": [
+    "Brighton Hove",
+    "BHA"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560708,
+   "s": "FINISHED",
+   "sa": 4,
+   "sh": 0
+  },
+  {
+   "a": [
     "Brentford",
     "BRE"
    ],
@@ -62,22 +78,6 @@
    "id": 560705,
    "s": "FINISHED",
    "sa": 2,
-   "sh": 0
-  },
-  {
-   "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560708,
-   "s": "FINISHED",
-   "sa": 4,
    "sh": 0
   },
   {
@@ -140,7 +140,7 @@
     "MUN"
    ],
    "id": 560703,
-   "s": "IN_PLAY",
+   "s": "FINISHED",
    "sa": 0,
    "sh": 2
   },
@@ -156,22 +156,6 @@
     "CRY"
    ],
    "id": 560704,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Tottenham",
-    "TOT"
-   ],
-   "id": 560719,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -194,6 +178,22 @@
   },
   {
    "a": [
+    "Brighton Hove",
+    "BHA"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Tottenham",
+    "TOT"
+   ],
+   "id": 560719,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Man City",
     "MCI"
    ],
@@ -204,6 +204,22 @@
     "EVE"
    ],
    "id": 560720,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Arsenal",
+    "ARS"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -268,22 +284,6 @@
     "NEW"
    ],
    "id": 560715,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Arsenal",
-    "ARS"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
