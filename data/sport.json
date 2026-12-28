@@ -210,22 +210,6 @@
   },
   {
    "a": [
-    "Sunderland",
-    "SUN"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Man United",
-    "MUN"
-   ],
-   "id": 560717,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Brentford",
     "BRE"
    ],
@@ -268,6 +252,22 @@
     "CRY"
    ],
    "id": 560721,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Sunderland",
+    "SUN"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Man United",
+    "MUN"
+   ],
+   "id": 560717,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -418,22 +418,6 @@
   },
   {
    "a": [
-    "Coventry City",
-    "COV"
-   ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
-   "h": [
-    "Liverpool",
-    "LIV"
-   ],
-   "id": 560727,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Crystal Palace",
     "CRY"
    ],
@@ -460,6 +444,22 @@
     "ARS"
    ],
    "id": 560725,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Coventry City",
+    "COV"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Liverpool",
+    "LIV"
+   ],
+   "id": 560727,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -594,22 +594,6 @@
   },
   {
    "a": [
-    "Stade Rennais",
-    "REN"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Troyes",
-    "ETR"
-   ],
-   "id": 559588,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Nice",
     "NIC"
    ],
@@ -620,6 +604,22 @@
     "ASM"
    ],
    "id": 559590,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Stade Rennais",
+    "REN"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Troyes",
+    "ETR"
+   ],
+   "id": 559588,
    "s": "TIMED",
    "sa": null,
    "sh": null
