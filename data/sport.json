@@ -386,22 +386,6 @@
   },
   {
    "a": [
-    "Venezia FC",
-    "VEN"
-   ],
-   "c": "SA",
-   "d": "2027-01-02T14:00:00Z",
-   "h": [
-    "Torino",
-    "TOR"
-   ],
-   "id": 558474,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Lazio",
     "LAZ"
    ],
@@ -418,16 +402,16 @@
   },
   {
    "a": [
-    "Crystal Palace",
-    "CRY"
+    "Venezia FC",
+    "VEN"
    ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
+   "c": "SA",
+   "d": "2027-01-02T14:00:00Z",
    "h": [
-    "Brentford",
-    "BRE"
+    "Torino",
+    "TOR"
    ],
-   "id": 560723,
+   "id": 558474,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -466,16 +450,16 @@
   },
   {
    "a": [
-    "Fulham",
-    "FUL"
+    "Crystal Palace",
+    "CRY"
    ],
    "c": "PL",
    "d": "2027-01-02T15:00:00Z",
    "h": [
-    "Nottingham",
-    "NOT"
+    "Brentford",
+    "BRE"
    ],
-   "id": 560729,
+   "id": 560723,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -492,6 +476,22 @@
     "SUN"
    ],
    "id": 560726,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Fulham",
+    "FUL"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Nottingham",
+    "NOT"
+   ],
+   "id": 560729,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -626,22 +626,6 @@
   },
   {
    "a": [
-    "Angers SCO",
-    "ANG"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Toulouse",
-    "TOU"
-   ],
-   "id": 559589,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Auxerre",
     "AJA"
    ],
@@ -652,6 +636,22 @@
     "FCL"
    ],
    "id": 559592,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Angers SCO",
+    "ANG"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Toulouse",
+    "TOU"
+   ],
+   "id": 559589,
    "s": "TIMED",
    "sa": null,
    "sh": null
