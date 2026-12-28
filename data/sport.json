@@ -18,22 +18,6 @@
   },
   {
    "a": [
-    "Sunderland",
-    "SUN"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Everton",
-    "EVE"
-   ],
-   "id": 560705,
-   "s": "FINISHED",
-   "sa": 2,
-   "sh": 0
-  },
-  {
-   "a": [
     "Brentford",
     "BRE"
    ],
@@ -63,6 +47,22 @@
    "s": "FINISHED",
    "sa": 0,
    "sh": 1
+  },
+  {
+   "a": [
+    "Sunderland",
+    "SUN"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Everton",
+    "EVE"
+   ],
+   "id": 560705,
+   "s": "FINISHED",
+   "sa": 2,
+   "sh": 0
   },
   {
    "a": [
@@ -594,22 +594,6 @@
   },
   {
    "a": [
-    "Nice",
-    "NIC"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Monaco",
-    "ASM"
-   ],
-   "id": 559590,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Stade Rennais",
     "REN"
    ],
@@ -620,6 +604,22 @@
     "ETR"
    ],
    "id": 559588,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Nice",
+    "NIC"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Monaco",
+    "ASM"
+   ],
+   "id": 559590,
    "s": "TIMED",
    "sa": null,
    "sh": null
