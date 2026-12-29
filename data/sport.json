@@ -18,18 +18,18 @@
   },
   {
    "a": [
-    "Brentford",
-    "BRE"
+    "Brighton Hove",
+    "BHA"
    ],
    "c": "PL",
    "d": "2026-12-26T15:00:00Z",
    "h": [
-    "Ipswich Town",
-    "IPS"
+    "Fulham",
+    "FUL"
    ],
-   "id": 560711,
+   "id": 560708,
    "s": "FINISHED",
-   "sa": 0,
+   "sa": 4,
    "sh": 0
   },
   {
@@ -66,18 +66,18 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
+    "Brentford",
+    "BRE"
    ],
    "c": "PL",
    "d": "2026-12-26T15:00:00Z",
    "h": [
-    "Fulham",
-    "FUL"
+    "Ipswich Town",
+    "IPS"
    ],
-   "id": 560708,
+   "id": 560711,
    "s": "FINISHED",
-   "sa": 4,
+   "sa": 0,
    "sh": 0
   },
   {
@@ -162,22 +162,6 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Tottenham",
-    "TOT"
-   ],
-   "id": 560719,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Leeds United",
     "LEE"
    ],
@@ -194,6 +178,22 @@
   },
   {
    "a": [
+    "Brighton Hove",
+    "BHA"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Tottenham",
+    "TOT"
+   ],
+   "id": 560719,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Man City",
     "MCI"
    ],
@@ -204,6 +204,38 @@
     "EVE"
    ],
    "id": 560720,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Arsenal",
+    "ARS"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Fulham",
+    "FUL"
+   ],
+   "id": 560712,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Brentford",
+    "BRE"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Coventry City",
+    "COV"
+   ],
+   "id": 560713,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -252,38 +284,6 @@
     "MUN"
    ],
    "id": 560717,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Brentford",
-    "BRE"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Coventry City",
-    "COV"
-   ],
-   "id": 560713,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Arsenal",
-    "ARS"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -386,22 +386,6 @@
   },
   {
    "a": [
-    "Lazio",
-    "LAZ"
-   ],
-   "c": "SA",
-   "d": "2027-01-02T14:00:00Z",
-   "h": [
-    "Fiorentina",
-    "FIO"
-   ],
-   "id": 558478,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Venezia FC",
     "VEN"
    ],
@@ -418,16 +402,48 @@
   },
   {
    "a": [
-    "Ipswich Town",
-    "IPS"
+    "Lazio",
+    "LAZ"
+   ],
+   "c": "SA",
+   "d": "2027-01-02T14:00:00Z",
+   "h": [
+    "Fiorentina",
+    "FIO"
+   ],
+   "id": 558478,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Fulham",
+    "FUL"
    ],
    "c": "PL",
    "d": "2027-01-02T15:00:00Z",
    "h": [
-    "Arsenal",
-    "ARS"
+    "Nottingham",
+    "NOT"
    ],
-   "id": 560725,
+   "id": 560729,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Hull City",
+    "HUL"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Sunderland",
+    "SUN"
+   ],
+   "id": 560726,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -466,32 +482,16 @@
   },
   {
    "a": [
-    "Hull City",
-    "HUL"
+    "Ipswich Town",
+    "IPS"
    ],
    "c": "PL",
    "d": "2027-01-02T15:00:00Z",
    "h": [
-    "Sunderland",
-    "SUN"
+    "Arsenal",
+    "ARS"
    ],
-   "id": 560726,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Fulham",
-    "FUL"
-   ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
-   "h": [
-    "Nottingham",
-    "NOT"
-   ],
-   "id": 560729,
+   "id": 560725,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -594,6 +594,38 @@
   },
   {
    "a": [
+    "Angers SCO",
+    "ANG"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Toulouse",
+    "TOU"
+   ],
+   "id": 559589,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Auxerre",
+    "AJA"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Lorient",
+    "FCL"
+   ],
+   "id": 559592,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Stade Rennais",
     "REN"
    ],
@@ -620,38 +652,6 @@
     "ASM"
    ],
    "id": 559590,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Auxerre",
-    "AJA"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Lorient",
-    "FCL"
-   ],
-   "id": 559592,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Angers SCO",
-    "ANG"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Toulouse",
-    "TOU"
-   ],
-   "id": 559589,
    "s": "TIMED",
    "sa": null,
    "sh": null
