@@ -18,6 +18,22 @@
   },
   {
    "a": [
+    "Brentford",
+    "BRE"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Ipswich Town",
+    "IPS"
+   ],
+   "id": 560711,
+   "s": "FINISHED",
+   "sa": 0,
+   "sh": 0
+  },
+  {
+   "a": [
     "Bournemouth",
     "BOU"
    ],
@@ -46,22 +62,6 @@
    "id": 560705,
    "s": "FINISHED",
    "sa": 2,
-   "sh": 0
-  },
-  {
-   "a": [
-    "Brentford",
-    "BRE"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Ipswich Town",
-    "IPS"
-   ],
-   "id": 560711,
-   "s": "FINISHED",
-   "sa": 0,
    "sh": 0
   },
   {
@@ -210,6 +210,22 @@
   },
   {
    "a": [
+    "Bournemouth",
+    "BOU"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Crystal Palace",
+    "CRY"
+   ],
+   "id": 560721,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Sunderland",
     "SUN"
    ],
@@ -252,22 +268,6 @@
     "NEW"
    ],
    "id": 560715,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Bournemouth",
-    "BOU"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Crystal Palace",
-    "CRY"
-   ],
-   "id": 560721,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -786,22 +786,6 @@
   },
   {
    "a": [
-    "Strasbourg",
-    "RC "
-   ],
-   "c": "FL1",
-   "d": "2027-01-03T16:15:00Z",
-   "h": [
-    "Lille",
-    "LIL"
-   ],
-   "id": 559593,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Le Havre",
     "HAC"
    ],
@@ -812,6 +796,22 @@
     "PFC"
    ],
    "id": 559591,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Strasbourg",
+    "RC "
+   ],
+   "c": "FL1",
+   "d": "2027-01-03T16:15:00Z",
+   "h": [
+    "Lille",
+    "LIL"
+   ],
+   "id": 559593,
    "s": "TIMED",
    "sa": null,
    "sh": null
