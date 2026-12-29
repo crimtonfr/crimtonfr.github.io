@@ -34,6 +34,22 @@
   },
   {
    "a": [
+    "Brentford",
+    "BRE"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Ipswich Town",
+    "IPS"
+   ],
+   "id": 560711,
+   "s": "FINISHED",
+   "sa": 0,
+   "sh": 0
+  },
+  {
+   "a": [
     "Bournemouth",
     "BOU"
    ],
@@ -62,22 +78,6 @@
    "id": 560705,
    "s": "FINISHED",
    "sa": 2,
-   "sh": 0
-  },
-  {
-   "a": [
-    "Brentford",
-    "BRE"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Ipswich Town",
-    "IPS"
-   ],
-   "id": 560711,
-   "s": "FINISHED",
-   "sa": 0,
    "sh": 0
   },
   {
@@ -226,22 +226,6 @@
   },
   {
    "a": [
-    "Brentford",
-    "BRE"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Coventry City",
-    "COV"
-   ],
-   "id": 560713,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Nottingham",
     "NOT"
    ],
@@ -284,6 +268,22 @@
     "MUN"
    ],
    "id": 560717,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Brentford",
+    "BRE"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Coventry City",
+    "COV"
+   ],
+   "id": 560713,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -434,38 +434,6 @@
   },
   {
    "a": [
-    "Crystal Palace",
-    "CRY"
-   ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
-   "h": [
-    "Brentford",
-    "BRE"
-   ],
-   "id": 560723,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Fulham",
-    "FUL"
-   ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
-   "h": [
-    "Nottingham",
-    "NOT"
-   ],
-   "id": 560729,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Ipswich Town",
     "IPS"
    ],
@@ -492,6 +460,38 @@
     "LIV"
    ],
    "id": 560727,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Crystal Palace",
+    "CRY"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Brentford",
+    "BRE"
+   ],
+   "id": 560723,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Fulham",
+    "FUL"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Nottingham",
+    "NOT"
+   ],
+   "id": 560729,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -594,22 +594,6 @@
   },
   {
    "a": [
-    "Stade Rennais",
-    "REN"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Troyes",
-    "ETR"
-   ],
-   "id": 559588,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Nice",
     "NIC"
    ],
@@ -636,6 +620,22 @@
     "FCL"
    ],
    "id": 559592,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Stade Rennais",
+    "REN"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Troyes",
+    "ETR"
+   ],
+   "id": 559588,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -786,22 +786,6 @@
   },
   {
    "a": [
-    "Strasbourg",
-    "RC "
-   ],
-   "c": "FL1",
-   "d": "2027-01-03T16:15:00Z",
-   "h": [
-    "Lille",
-    "LIL"
-   ],
-   "id": 559593,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Le Havre",
     "HAC"
    ],
@@ -812,6 +796,22 @@
     "PFC"
    ],
    "id": 559591,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Strasbourg",
+    "RC "
+   ],
+   "c": "FL1",
+   "d": "2027-01-03T16:15:00Z",
+   "h": [
+    "Lille",
+    "LIL"
+   ],
+   "id": 559593,
    "s": "TIMED",
    "sa": null,
    "sh": null
