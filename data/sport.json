@@ -18,22 +18,6 @@
   },
   {
    "a": [
-    "Brentford",
-    "BRE"
-   ],
-   "c": "PL",
-   "d": "2026-12-26T15:00:00Z",
-   "h": [
-    "Ipswich Town",
-    "IPS"
-   ],
-   "id": 560711,
-   "s": "FINISHED",
-   "sa": 0,
-   "sh": 0
-  },
-  {
-   "a": [
     "Bournemouth",
     "BOU"
    ],
@@ -62,6 +46,22 @@
    "id": 560705,
    "s": "FINISHED",
    "sa": 2,
+   "sh": 0
+  },
+  {
+   "a": [
+    "Brentford",
+    "BRE"
+   ],
+   "c": "PL",
+   "d": "2026-12-26T15:00:00Z",
+   "h": [
+    "Ipswich Town",
+    "IPS"
+   ],
+   "id": 560711,
+   "s": "FINISHED",
+   "sa": 0,
    "sh": 0
   },
   {
@@ -210,22 +210,6 @@
   },
   {
    "a": [
-    "Bournemouth",
-    "BOU"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Crystal Palace",
-    "CRY"
-   ],
-   "id": 560721,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Sunderland",
     "SUN"
    ],
@@ -268,6 +252,22 @@
     "NEW"
    ],
    "id": 560715,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Bournemouth",
+    "BOU"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Crystal Palace",
+    "CRY"
+   ],
+   "id": 560721,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -386,22 +386,6 @@
   },
   {
    "a": [
-    "Lazio",
-    "LAZ"
-   ],
-   "c": "SA",
-   "d": "2027-01-02T14:00:00Z",
-   "h": [
-    "Fiorentina",
-    "FIO"
-   ],
-   "id": 558478,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Venezia FC",
     "VEN"
    ],
@@ -412,6 +396,22 @@
     "TOR"
    ],
    "id": 558474,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Lazio",
+    "LAZ"
+   ],
+   "c": "SA",
+   "d": "2027-01-02T14:00:00Z",
+   "h": [
+    "Fiorentina",
+    "FIO"
+   ],
+   "id": 558478,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -786,22 +786,6 @@
   },
   {
    "a": [
-    "Le Havre",
-    "HAC"
-   ],
-   "c": "FL1",
-   "d": "2027-01-03T16:15:00Z",
-   "h": [
-    "Paris FC",
-    "PFC"
-   ],
-   "id": 559591,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Strasbourg",
     "RC "
    ],
@@ -812,6 +796,22 @@
     "LIL"
    ],
    "id": 559593,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Le Havre",
+    "HAC"
+   ],
+   "c": "FL1",
+   "d": "2027-01-03T16:15:00Z",
+   "h": [
+    "Paris FC",
+    "PFC"
+   ],
+   "id": 559591,
    "s": "TIMED",
    "sa": null,
    "sh": null
