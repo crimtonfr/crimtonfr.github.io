@@ -3,13 +3,15 @@
   {
    "a": [
     "Chelsea",
-    "CHE"
+    "CHE",
+    "images/crests/d23909f1bd90.png"
    ],
    "c": "PL",
    "d": "2026-12-27T14:00:00Z",
    "h": [
     "Coventry City",
-    "COV"
+    "COV",
+    "images/crests/053e746158dd.png"
    ],
    "id": 560706,
    "s": "FINISHED",
@@ -19,13 +21,15 @@
   {
    "a": [
     "Nottingham",
-    "NOT"
+    "NOT",
+    "images/crests/30338054222c.png"
    ],
    "c": "PL",
    "d": "2026-12-27T16:30:00Z",
    "h": [
     "Man United",
-    "MUN"
+    "MUN",
+    "images/crests/4ab987db0e79.png"
    ],
    "id": 560703,
    "s": "FINISHED",
@@ -35,13 +39,15 @@
   {
    "a": [
     "Arsenal",
-    "ARS"
+    "ARS",
+    "images/crests/dfd117e8e5a3.png"
    ],
    "c": "PL",
    "d": "2026-12-27T19:00:00Z",
    "h": [
     "Crystal Palace",
-    "CRY"
+    "CRY",
+    "images/crests/4979ed2c2270.png"
    ],
    "id": 560704,
    "s": "FINISHED",
@@ -50,30 +56,16 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Tottenham",
-    "TOT"
-   ],
-   "id": 560719,
-   "s": "FINISHED",
-   "sa": 1,
-   "sh": 1
-  },
-  {
-   "a": [
     "Leeds United",
-    "LEE"
+    "LEE",
+    "images/crests/2a6c6308d68a.png"
    ],
    "c": "PL",
    "d": "2026-12-29T19:30:00Z",
    "h": [
     "Hull City",
-    "HUL"
+    "HUL",
+    "images/crests/405be3dce685.png"
    ],
    "id": 560716,
    "s": "FINISHED",
@@ -82,14 +74,34 @@
   },
   {
    "a": [
+    "Brighton Hove",
+    "BHA",
+    "images/crests/8e5f682a90f7.png"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Tottenham",
+    "TOT",
+    "images/crests/0489cffc2e53.png"
+   ],
+   "id": 560719,
+   "s": "FINISHED",
+   "sa": 1,
+   "sh": 1
+  },
+  {
+   "a": [
     "Man City",
-    "MCI"
+    "MCI",
+    "images/crests/98af28a5b050.png"
    ],
    "c": "PL",
    "d": "2026-12-29T20:15:00Z",
    "h": [
     "Everton",
-    "EVE"
+    "EVE",
+    "images/crests/9af73f92ff8e.png"
    ],
    "id": 560720,
    "s": "FINISHED",
@@ -98,14 +110,34 @@
   },
   {
    "a": [
+    "Arsenal",
+    "ARS",
+    "images/crests/dfd117e8e5a3.png"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Fulham",
+    "FUL",
+    "images/crests/04e2fc1bbd20.png"
+   ],
+   "id": 560712,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Bournemouth",
-    "BOU"
+    "BOU",
+    "images/crests/23fd487d0451.png"
    ],
    "c": "PL",
    "d": "2026-12-30T19:30:00Z",
    "h": [
     "Crystal Palace",
-    "CRY"
+    "CRY",
+    "images/crests/4979ed2c2270.png"
    ],
    "id": 560721,
    "s": "TIMED",
@@ -115,13 +147,15 @@
   {
    "a": [
     "Sunderland",
-    "SUN"
+    "SUN",
+    "images/crests/a9c77eabda81.png"
    ],
    "c": "PL",
    "d": "2026-12-30T19:30:00Z",
    "h": [
     "Man United",
-    "MUN"
+    "MUN",
+    "images/crests/4ab987db0e79.png"
    ],
    "id": 560717,
    "s": "TIMED",
@@ -131,13 +165,15 @@
   {
    "a": [
     "Brentford",
-    "BRE"
+    "BRE",
+    "images/crests/d4f60e84ad33.png"
    ],
    "c": "PL",
    "d": "2026-12-30T19:30:00Z",
    "h": [
     "Coventry City",
-    "COV"
+    "COV",
+    "images/crests/053e746158dd.png"
    ],
    "id": 560713,
    "s": "TIMED",
@@ -147,13 +183,15 @@
   {
    "a": [
     "Nottingham",
-    "NOT"
+    "NOT",
+    "images/crests/30338054222c.png"
    ],
    "c": "PL",
    "d": "2026-12-30T19:30:00Z",
    "h": [
     "Newcastle",
-    "NEW"
+    "NEW",
+    "images/crests/b7f6a32750b0.png"
    ],
    "id": 560715,
    "s": "TIMED",
@@ -162,30 +200,16 @@
   },
   {
    "a": [
-    "Arsenal",
-    "ARS"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Fulham",
-    "FUL"
-   ],
-   "id": 560712,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Chelsea",
-    "CHE"
+    "CHE",
+    "images/crests/d23909f1bd90.png"
    ],
    "c": "PL",
    "d": "2026-12-30T20:15:00Z",
    "h": [
     "Ipswich Town",
-    "IPS"
+    "IPS",
+    "images/crests/2636d0b7b221.png"
    ],
    "id": 560718,
    "s": "TIMED",
@@ -195,13 +219,15 @@
   {
    "a": [
     "Liverpool",
-    "LIV"
+    "LIV",
+    "images/crests/4f88c46737df.png"
    ],
    "c": "PL",
    "d": "2026-12-30T20:15:00Z",
    "h": [
     "Aston Villa",
-    "AVL"
+    "AVL",
+    "images/crests/92a89f520a82.png"
    ],
    "id": 560714,
    "s": "TIMED",
@@ -211,13 +237,15 @@
   {
    "a": [
     "Everton",
-    "EVE"
+    "EVE",
+    "images/crests/9af73f92ff8e.png"
    ],
    "c": "PL",
    "d": "2027-01-01T20:00:00Z",
    "h": [
     "Leeds United",
-    "LEE"
+    "LEE",
+    "images/crests/2a6c6308d68a.png"
    ],
    "id": 560724,
    "s": "TIMED",
@@ -227,13 +255,15 @@
   {
    "a": [
     "Genoa",
-    "GEN"
+    "GEN",
+    "images/crests/09992326a104.png"
    ],
    "c": "SA",
    "d": "2027-01-02T11:30:00Z",
    "h": [
     "Cagliari",
-    "CAG"
+    "CAG",
+    "images/crests/41af4dd5e2c8.png"
    ],
    "id": 558473,
    "s": "TIMED",
@@ -243,13 +273,15 @@
   {
    "a": [
     "Man United",
-    "MUN"
+    "MUN",
+    "images/crests/4ab987db0e79.png"
    ],
    "c": "PL",
    "d": "2027-01-02T12:30:00Z",
    "h": [
     "Brighton Hove",
-    "BHA"
+    "BHA",
+    "images/crests/8e5f682a90f7.png"
    ],
    "id": 560730,
    "s": "TIMED",
@@ -259,13 +291,15 @@
   {
    "a": [
     "Atleti",
-    "ATL"
+    "ATL",
+    "images/crests/b3c0bb758ca2.png"
    ],
    "c": "PD",
    "d": "2027-01-02T13:00:00Z",
    "h": [
     "Rayo Vallecano",
-    "RAY"
+    "RAY",
+    "images/crests/05dc872e3bd2.png"
    ],
    "id": 564807,
    "s": "TIMED",
@@ -275,13 +309,15 @@
   {
    "a": [
     "Lazio",
-    "LAZ"
+    "LAZ",
+    "images/crests/0651b2995d66.png"
    ],
    "c": "SA",
    "d": "2027-01-02T14:00:00Z",
    "h": [
     "Fiorentina",
-    "FIO"
+    "FIO",
+    "images/crests/2b777943aabd.png"
    ],
    "id": 558478,
    "s": "TIMED",
@@ -291,13 +327,15 @@
   {
    "a": [
     "Venezia FC",
-    "VEN"
+    "VEN",
+    "images/crests/f39677dc6238.png"
    ],
    "c": "SA",
    "d": "2027-01-02T14:00:00Z",
    "h": [
     "Torino",
-    "TOR"
+    "TOR",
+    "images/crests/65d896747203.png"
    ],
    "id": 558474,
    "s": "TIMED",
@@ -306,16 +344,18 @@
   },
   {
    "a": [
-    "Ipswich Town",
-    "IPS"
+    "Hull City",
+    "HUL",
+    "images/crests/405be3dce685.png"
    ],
    "c": "PL",
    "d": "2027-01-02T15:00:00Z",
    "h": [
-    "Arsenal",
-    "ARS"
+    "Sunderland",
+    "SUN",
+    "images/crests/a9c77eabda81.png"
    ],
-   "id": 560725,
+   "id": 560726,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -323,13 +363,15 @@
   {
    "a": [
     "Coventry City",
-    "COV"
+    "COV",
+    "images/crests/053e746158dd.png"
    ],
    "c": "PL",
    "d": "2027-01-02T15:00:00Z",
    "h": [
     "Liverpool",
-    "LIV"
+    "LIV",
+    "images/crests/4f88c46737df.png"
    ],
    "id": 560727,
    "s": "TIMED",
@@ -339,13 +381,15 @@
   {
    "a": [
     "Crystal Palace",
-    "CRY"
+    "CRY",
+    "images/crests/4979ed2c2270.png"
    ],
    "c": "PL",
    "d": "2027-01-02T15:00:00Z",
    "h": [
     "Brentford",
-    "BRE"
+    "BRE",
+    "images/crests/d4f60e84ad33.png"
    ],
    "id": 560723,
    "s": "TIMED",
@@ -355,13 +399,15 @@
   {
    "a": [
     "Fulham",
-    "FUL"
+    "FUL",
+    "images/crests/04e2fc1bbd20.png"
    ],
    "c": "PL",
    "d": "2027-01-02T15:00:00Z",
    "h": [
     "Nottingham",
-    "NOT"
+    "NOT",
+    "images/crests/30338054222c.png"
    ],
    "id": 560729,
    "s": "TIMED",
@@ -370,16 +416,18 @@
   },
   {
    "a": [
-    "Hull City",
-    "HUL"
+    "Ipswich Town",
+    "IPS",
+    "images/crests/2636d0b7b221.png"
    ],
    "c": "PL",
    "d": "2027-01-02T15:00:00Z",
    "h": [
-    "Sunderland",
-    "SUN"
+    "Arsenal",
+    "ARS",
+    "images/crests/dfd117e8e5a3.png"
    ],
-   "id": 560726,
+   "id": 560725,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -387,13 +435,15 @@
   {
    "a": [
     "Valencia",
-    "VAL"
+    "VAL",
+    "images/crests/4a318d597e0c.png"
    ],
    "c": "PD",
    "d": "2027-01-02T15:15:00Z",
    "h": [
     "Levante",
-    "LEV"
+    "LEV",
+    "images/crests/a218f6727ced.png"
    ],
    "id": 564800,
    "s": "TIMED",
@@ -403,13 +453,15 @@
   {
    "a": [
     "Marseille",
-    "MAR"
+    "MAR",
+    "images/crests/a988284018f0.png"
    ],
    "c": "FL1",
    "d": "2027-01-02T16:00:00Z",
    "h": [
     "Brest",
-    "BRE"
+    "BRE",
+    "images/crests/2b43258105be.png"
    ],
    "id": 559587,
    "s": "TIMED",
@@ -419,13 +471,15 @@
   {
    "a": [
     "Frosinone",
-    "FRO"
+    "FRO",
+    "images/crests/8fdf1e9c8160.png"
    ],
    "c": "SA",
    "d": "2027-01-02T17:00:00Z",
    "h": [
     "Roma",
-    "ROM"
+    "ROM",
+    "images/crests/370cdfc481d7.png"
    ],
    "id": 558471,
    "s": "TIMED",
@@ -435,13 +489,15 @@
   {
    "a": [
     "Osasuna",
-    "OSA"
+    "OSA",
+    "images/crests/f648848a0134.png"
    ],
    "c": "PD",
    "d": "2027-01-02T17:30:00Z",
    "h": [
     "Real Sociedad",
-    "RSO"
+    "RSO",
+    "images/crests/ee98485083c2.png"
    ],
    "id": 564799,
    "s": "TIMED",
@@ -451,13 +507,15 @@
   {
    "a": [
     "Aston Villa",
-    "AVL"
+    "AVL",
+    "images/crests/92a89f520a82.png"
    ],
    "c": "PL",
    "d": "2027-01-02T17:30:00Z",
    "h": [
     "Bournemouth",
-    "BOU"
+    "BOU",
+    "images/crests/23fd487d0451.png"
    ],
    "id": 560722,
    "s": "TIMED",
@@ -467,13 +525,15 @@
   {
    "a": [
     "Milan",
-    "MIL"
+    "MIL",
+    "images/crests/782c7e2ade1c.png"
    ],
    "c": "SA",
    "d": "2027-01-02T19:45:00Z",
    "h": [
     "Monza",
-    "MON"
+    "MON",
+    "images/crests/257dbff75246.png"
    ],
    "id": 558475,
    "s": "TIMED",
@@ -482,46 +542,16 @@
   },
   {
    "a": [
-    "Angers SCO",
-    "ANG"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Toulouse",
-    "TOU"
-   ],
-   "id": 559589,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Auxerre",
-    "AJA"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Lorient",
-    "FCL"
-   ],
-   "id": 559592,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Stade Rennais",
-    "REN"
+    "REN",
+    "images/crests/06a910ee72d0.png"
    ],
    "c": "FL1",
    "d": "2027-01-02T20:00:00Z",
    "h": [
     "Troyes",
-    "ETR"
+    "ETR",
+    "images/crests/8a64fec6e423.png"
    ],
    "id": 559588,
    "s": "TIMED",
@@ -531,13 +561,15 @@
   {
    "a": [
     "Nice",
-    "NIC"
+    "NIC",
+    "images/crests/cad6e6c2d810.png"
    ],
    "c": "FL1",
    "d": "2027-01-02T20:00:00Z",
    "h": [
     "Monaco",
-    "ASM"
+    "ASM",
+    "images/crests/908fa5b93403.png"
    ],
    "id": 559590,
    "s": "TIMED",
@@ -546,14 +578,52 @@
   },
   {
    "a": [
+    "Auxerre",
+    "AJA",
+    "images/crests/c890af5d1d25.png"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Lorient",
+    "FCL",
+    "images/crests/ed173b76106a.png"
+   ],
+   "id": 559592,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Angers SCO",
+    "ANG",
+    "images/crests/6324115f7fff.png"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Toulouse",
+    "TOU",
+    "images/crests/e041aa5b23a9.png"
+   ],
+   "id": 559589,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Barça",
-    "FCB"
+    "FCB",
+    "images/crests/31b2ca0cf694.png"
    ],
    "c": "PD",
    "d": "2027-01-02T20:00:00Z",
    "h": [
     "Espanyol",
-    "ESP"
+    "ESP",
+    "images/crests/3588c2f4f9da.png"
    ],
    "id": 564805,
    "s": "TIMED",
@@ -563,13 +633,15 @@
   {
    "a": [
     "Sassuolo",
-    "SAS"
+    "SAS",
+    "images/crests/68ab3bb17f51.png"
    ],
    "c": "SA",
    "d": "2027-01-03T11:30:00Z",
    "h": [
     "Inter",
-    "INT"
+    "INT",
+    "images/crests/3be5e09524d4.png"
    ],
    "id": 558476,
    "s": "TIMED",
@@ -579,13 +651,15 @@
   {
    "a": [
     "Sevilla FC",
-    "SEV"
+    "SEV",
+    "images/crests/011ca40cee62.png"
    ],
    "c": "PD",
    "d": "2027-01-03T13:00:00Z",
    "h": [
     "Villarreal",
-    "VIL"
+    "VIL",
+    "images/crests/b1945a8644e4.png"
    ],
    "id": 564806,
    "s": "TIMED",
@@ -595,13 +669,15 @@
   {
    "a": [
     "Olympique Lyon",
-    "LYO"
+    "LYO",
+    "images/crests/a8256b27a25e.png"
    ],
    "c": "FL1",
    "d": "2027-01-03T14:00:00Z",
    "h": [
     "Le Mans",
-    "LMF"
+    "LMF",
+    "images/crests/f7449bd14743.png"
    ],
    "id": 559586,
    "s": "TIMED",
@@ -611,13 +687,15 @@
   {
    "a": [
     "Newcastle",
-    "NEW"
+    "NEW",
+    "images/crests/b7f6a32750b0.png"
    ],
    "c": "PL",
    "d": "2027-01-03T14:00:00Z",
    "h": [
     "Chelsea",
-    "CHE"
+    "CHE",
+    "images/crests/d23909f1bd90.png"
    ],
    "id": 560728,
    "s": "TIMED",
@@ -626,30 +704,16 @@
   },
   {
    "a": [
-    "Atalanta",
-    "ATA"
-   ],
-   "c": "SA",
-   "d": "2027-01-03T14:00:00Z",
-   "h": [
-    "Udinese",
-    "UDI"
-   ],
-   "id": 558469,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Lecce",
-    "USL"
+    "USL",
+    "images/crests/ccc2617f119a.png"
    ],
    "c": "SA",
    "d": "2027-01-03T14:00:00Z",
    "h": [
     "Como 1907",
-    "COM"
+    "COM",
+    "images/crests/a63d35f8ce59.png"
    ],
    "id": 558470,
    "s": "TIMED",
@@ -658,14 +722,34 @@
   },
   {
    "a": [
+    "Atalanta",
+    "ATA",
+    "images/crests/3925d4d51889.png"
+   ],
+   "c": "SA",
+   "d": "2027-01-03T14:00:00Z",
+   "h": [
+    "Udinese",
+    "UDI",
+    "images/crests/c15ce35af634.png"
+   ],
+   "id": 558469,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Getafe",
-    "GET"
+    "GET",
+    "images/crests/ddf48ac84ffe.png"
    ],
    "c": "PD",
    "d": "2027-01-03T15:15:00Z",
    "h": [
     "Real Madrid",
-    "RMA"
+    "RMA",
+    "images/crests/c9a9952b6a35.png"
    ],
    "id": 564798,
    "s": "TIMED",
@@ -675,13 +759,15 @@
   {
    "a": [
     "Strasbourg",
-    "RC "
+    "RC ",
+    "images/crests/ad7b4bfc04d4.png"
    ],
    "c": "FL1",
    "d": "2027-01-03T16:15:00Z",
    "h": [
     "Lille",
-    "LIL"
+    "LIL",
+    "images/crests/8fe21dce458a.png"
    ],
    "id": 559593,
    "s": "TIMED",
@@ -691,13 +777,15 @@
   {
    "a": [
     "Le Havre",
-    "HAC"
+    "HAC",
+    "images/crests/e0b5908278e8.png"
    ],
    "c": "FL1",
    "d": "2027-01-03T16:15:00Z",
    "h": [
     "Paris FC",
-    "PFC"
+    "PFC",
+    "images/crests/0a8aa4d96950.png"
    ],
    "id": 559591,
    "s": "TIMED",
@@ -707,13 +795,15 @@
   {
    "a": [
     "Tottenham",
-    "TOT"
+    "TOT",
+    "images/crests/0489cffc2e53.png"
    ],
    "c": "PL",
    "d": "2027-01-03T16:30:00Z",
    "h": [
     "Man City",
-    "MCI"
+    "MCI",
+    "images/crests/98af28a5b050.png"
    ],
    "id": 560731,
    "s": "TIMED",
@@ -723,13 +813,15 @@
   {
    "a": [
     "Napoli",
-    "NAP"
+    "NAP",
+    "images/crests/63b595418e27.png"
    ],
    "c": "SA",
    "d": "2027-01-03T17:00:00Z",
    "h": [
     "Parma",
-    "PAR"
+    "PAR",
+    "images/crests/2c6b968a1acc.png"
    ],
    "id": 558472,
    "s": "TIMED",
@@ -738,30 +830,16 @@
   },
   {
    "a": [
-    "Elche",
-    "ELC"
-   ],
-   "c": "PD",
-   "d": "2027-01-03T17:30:00Z",
-   "h": [
-    "Málaga",
-    "MAL"
-   ],
-   "id": 564802,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Athletic",
-    "ATH"
+    "ATH",
+    "images/crests/8d43b3fedfa8.png"
    ],
    "c": "PD",
    "d": "2027-01-03T17:30:00Z",
    "h": [
     "Santander",
-    "SAN"
+    "SAN",
+    "images/crests/c9abe85505e5.png"
    ],
    "id": 564801,
    "s": "TIMED",
@@ -770,14 +848,34 @@
   },
   {
    "a": [
+    "Elche",
+    "ELC",
+    "images/crests/166471df7ecc.png"
+   ],
+   "c": "PD",
+   "d": "2027-01-03T17:30:00Z",
+   "h": [
+    "Málaga",
+    "MAL",
+    "images/crests/80661d65b419.png"
+   ],
+   "id": 564802,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "PSG",
-    "PSG"
+    "PSG",
+    "images/crests/563842c1ce2f.png"
    ],
    "c": "FL1",
    "d": "2027-01-03T19:45:00Z",
    "h": [
     "RC Lens",
-    "RCL"
+    "RCL",
+    "images/crests/4ee609bd3496.png"
    ],
    "id": 559585,
    "s": "TIMED",
@@ -787,13 +885,15 @@
   {
    "a": [
     "Juventus",
-    "JUV"
+    "JUV",
+    "images/crests/3fd101775f02.png"
    ],
    "c": "SA",
    "d": "2027-01-03T19:45:00Z",
    "h": [
     "Bologna",
-    "BOL"
+    "BOL",
+    "images/crests/22079e1413f9.png"
    ],
    "id": 558477,
    "s": "TIMED",
@@ -803,13 +903,15 @@
   {
    "a": [
     "Deportivo",
-    "DEP"
+    "DEP",
+    "images/crests/b8d131f82c77.png"
    ],
    "c": "PD",
    "d": "2027-01-03T20:00:00Z",
    "h": [
     "Celta",
-    "CEL"
+    "CEL",
+    "images/crests/d2da3163f5d2.png"
    ],
    "id": 564804,
    "s": "TIMED",
@@ -819,13 +921,15 @@
   {
    "a": [
     "Alavés",
-    "ALA"
+    "ALA",
+    "images/crests/c3fee69794c9.png"
    ],
    "c": "PD",
    "d": "2027-01-04T20:00:00Z",
    "h": [
     "Real Betis",
-    "BET"
+    "BET",
+    "images/crests/79680ac2d6b2.png"
    ],
    "id": 564803,
    "s": "TIMED",
@@ -837,6 +941,7 @@
   "BL1": [
    {
     "a": 2,
+    "c": "images/crests/b8476d6117f5.png",
     "g": 14,
     "n": "Patrik Schick",
     "t": "B04",
@@ -844,6 +949,7 @@
    },
    {
     "a": 1,
+    "c": "",
     "g": 11,
     "n": "Niclas Füllkrug",
     "t": "SVW",
@@ -851,6 +957,7 @@
    },
    {
     "a": 0,
+    "c": "",
     "g": 9,
     "n": "Phillip Tietz",
     "t": "M05",
@@ -858,6 +965,7 @@
    },
    {
     "a": 2,
+    "c": "",
     "g": 8,
     "n": "Younes Ebnoutalib",
     "t": "SGE",
@@ -865,6 +973,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/0fadd34ea952.png",
     "g": 8,
     "n": "Igor Matanovic",
     "t": "SCF",
@@ -872,6 +981,7 @@
    },
    {
     "a": 0,
+    "c": "",
     "g": 8,
     "n": "Michael Gregoritsch",
     "t": "FCA",
@@ -879,6 +989,7 @@
    },
    {
     "a": 3,
+    "c": "",
     "g": 8,
     "n": "Christopher Nkunku",
     "t": "RBL",
@@ -886,6 +997,7 @@
    },
    {
     "a": 3,
+    "c": "",
     "g": 7,
     "n": "Michael Olise",
     "t": "FCB",
@@ -893,6 +1005,7 @@
    },
    {
     "a": 4,
+    "c": "",
     "g": 7,
     "n": "Said El Mala",
     "t": "KOE",
@@ -900,6 +1013,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/0fadd34ea952.png",
     "g": 7,
     "n": "Yuito Suzuki",
     "t": "SCF",
@@ -909,6 +1023,7 @@
   "CL": [
    {
     "a": 2,
+    "c": "images/crests/c9a9952b6a35.png",
     "g": 8,
     "n": "Kylian Mbappé",
     "t": "RMA",
@@ -916,6 +1031,7 @@
    },
    {
     "a": 0,
+    "c": "",
     "g": 6,
     "n": "Nicolo Tresoldi",
     "t": "BRU",
@@ -923,6 +1039,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/98af28a5b050.png",
     "g": 6,
     "n": "Erling Haaland",
     "t": "MCI",
@@ -930,6 +1047,7 @@
    },
    {
     "a": 0,
+    "c": "",
     "g": 6,
     "n": "Luis Suárez",
     "t": "SPO",
@@ -937,6 +1055,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/a63d35f8ce59.png",
     "g": 6,
     "n": "Anastasios Douvikas",
     "t": "COM",
@@ -944,6 +1063,7 @@
    },
    {
     "a": 0,
+    "c": "",
     "g": 5,
     "n": "Sehrou Guirassy",
     "t": "BVB",
@@ -951,6 +1071,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/31b2ca0cf694.png",
     "g": 5,
     "n": "Raphinha",
     "t": "FCB",
@@ -958,6 +1079,7 @@
    },
    {
     "a": 2,
+    "c": "images/crests/370cdfc481d7.png",
     "g": 5,
     "n": "Donyell Malen",
     "t": "ROM",
@@ -965,6 +1087,7 @@
    },
    {
     "a": 0,
+    "c": "",
     "g": 4,
     "n": "Ermedin Demirovic",
     "t": "VFB",
@@ -972,6 +1095,7 @@
    },
    {
     "a": 3,
+    "c": "images/crests/563842c1ce2f.png",
     "g": 4,
     "n": "Ousmane Dembélé",
     "t": "PSG",
@@ -981,6 +1105,7 @@
   "FL1": [
    {
     "a": 2,
+    "c": "images/crests/06a910ee72d0.png",
     "g": 12,
     "n": "Esteban Lepaul",
     "t": "REN",
@@ -988,6 +1113,7 @@
    },
    {
     "a": 4,
+    "c": "images/crests/a988284018f0.png",
     "g": 11,
     "n": "Amine Gouiri",
     "t": "MAR",
@@ -995,6 +1121,7 @@
    },
    {
     "a": 5,
+    "c": "images/crests/0a8aa4d96950.png",
     "g": 9,
     "n": "Lassine Sinayoko",
     "t": "PFC",
@@ -1002,6 +1129,7 @@
    },
    {
     "a": 2,
+    "c": "images/crests/cad6e6c2d810.png",
     "g": 9,
     "n": "Sepe Elye Wahi",
     "t": "NIC",
@@ -1009,6 +1137,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/c890af5d1d25.png",
     "g": 7,
     "n": "Cameron Archer",
     "t": "AJA",
@@ -1016,6 +1145,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/06a910ee72d0.png",
     "g": 7,
     "n": "Boulaye Dia",
     "t": "REN",
@@ -1023,6 +1153,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/f7449bd14743.png",
     "g": 6,
     "n": "Louis Mafouta",
     "t": "LMF",
@@ -1030,6 +1161,7 @@
    },
    {
     "a": 2,
+    "c": "images/crests/563842c1ce2f.png",
     "g": 6,
     "n": "Ferrán Torres",
     "t": "PSG",
@@ -1037,6 +1169,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/6324115f7fff.png",
     "g": 6,
     "n": "Amine El Ouazzani",
     "t": "ANG",
@@ -1044,6 +1177,7 @@
    },
    {
     "a": 2,
+    "c": "images/crests/2b43258105be.png",
     "g": 6,
     "n": "Ludovic Ajorque",
     "t": "BRE",
@@ -1053,6 +1187,7 @@
   "PD": [
    {
     "a": 4,
+    "c": "images/crests/31b2ca0cf694.png",
     "g": 24,
     "n": "Raphinha",
     "t": "FCB",
@@ -1060,6 +1195,7 @@
    },
    {
     "a": 4,
+    "c": "images/crests/c9a9952b6a35.png",
     "g": 17,
     "n": "Kylian Mbappé",
     "t": "RMA",
@@ -1067,6 +1203,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/c9abe85505e5.png",
     "g": 13,
     "n": "Yassir Zabiri",
     "t": "SAN",
@@ -1074,6 +1211,7 @@
    },
    {
     "a": 11,
+    "c": "images/crests/31b2ca0cf694.png",
     "g": 12,
     "n": "Lamine Yamal",
     "t": "FCB",
@@ -1081,6 +1219,7 @@
    },
    {
     "a": 6,
+    "c": "images/crests/31b2ca0cf694.png",
     "g": 10,
     "n": "Fermín López",
     "t": "FCB",
@@ -1088,6 +1227,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/f648848a0134.png",
     "g": 10,
     "n": "Ante Budimir",
     "t": "OSA",
@@ -1095,6 +1235,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/3588c2f4f9da.png",
     "g": 9,
     "n": "Roberto Fernández",
     "t": "ESP",
@@ -1102,6 +1243,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/80661d65b419.png",
     "g": 9,
     "n": "Adrián",
     "t": "MAL",
@@ -1109,6 +1251,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/b1945a8644e4.png",
     "g": 8,
     "n": "Georges Mikautadze",
     "t": "VIL",
@@ -1116,6 +1259,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/c3fee69794c9.png",
     "g": 8,
     "n": "Lucas Boyé",
     "t": "ALA",
@@ -1125,6 +1269,7 @@
   "PL": [
    {
     "a": 1,
+    "c": "images/crests/98af28a5b050.png",
     "g": 16,
     "n": "Erling Haaland",
     "t": "MCI",
@@ -1132,6 +1277,7 @@
    },
    {
     "a": 2,
+    "c": "images/crests/2a6c6308d68a.png",
     "g": 10,
     "n": "Dominic Calvert-Lewin",
     "t": "LEE",
@@ -1139,6 +1285,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/92a89f520a82.png",
     "g": 10,
     "n": "Nicolas Jackson",
     "t": "AVL",
@@ -1146,6 +1293,7 @@
    },
    {
     "a": 3,
+    "c": "images/crests/d23909f1bd90.png",
     "g": 8,
     "n": "João Pedro",
     "t": "CHE",
@@ -1153,6 +1301,7 @@
    },
    {
     "a": 3,
+    "c": "images/crests/b7f6a32750b0.png",
     "g": 8,
     "n": "Harvey Barnes",
     "t": "NEW",
@@ -1160,6 +1309,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/92a89f520a82.png",
     "g": 8,
     "n": "Alysson",
     "t": "AVL",
@@ -1167,6 +1317,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/dfd117e8e5a3.png",
     "g": 7,
     "n": "Kai Havertz",
     "t": "ARS",
@@ -1174,6 +1325,7 @@
    },
    {
     "a": 2,
+    "c": "images/crests/9af73f92ff8e.png",
     "g": 7,
     "n": "Thierno Barry",
     "t": "EVE",
@@ -1181,6 +1333,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/4f88c46737df.png",
     "g": 7,
     "n": "Alexander Isak",
     "t": "LIV",
@@ -1188,6 +1341,7 @@
    },
    {
     "a": 5,
+    "c": "images/crests/4ab987db0e79.png",
     "g": 7,
     "n": "Bruno Fernandes",
     "t": "MUN",
@@ -1197,6 +1351,7 @@
   "SA": [
    {
     "a": 3,
+    "c": "images/crests/370cdfc481d7.png",
     "g": 14,
     "n": "Donyell Malen",
     "t": "ROM",
@@ -1204,6 +1359,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/257dbff75246.png",
     "g": 13,
     "n": "Gustavo Varela",
     "t": "MON",
@@ -1211,6 +1367,7 @@
    },
    {
     "a": 2,
+    "c": "images/crests/3925d4d51889.png",
     "g": 11,
     "n": "Nikola Krstović",
     "t": "ATA",
@@ -1218,6 +1375,7 @@
    },
    {
     "a": 3,
+    "c": "images/crests/3be5e09524d4.png",
     "g": 10,
     "n": "Marcus Thuram-Ulien",
     "t": "INT",
@@ -1225,6 +1383,7 @@
    },
    {
     "a": 2,
+    "c": "images/crests/3be5e09524d4.png",
     "g": 9,
     "n": "Francesco Esposito",
     "t": "INT",
@@ -1232,6 +1391,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/8fdf1e9c8160.png",
     "g": 9,
     "n": "Antonio Raimondo",
     "t": "FRO",
@@ -1239,6 +1399,7 @@
    },
    {
     "a": 1,
+    "c": "images/crests/a63d35f8ce59.png",
     "g": 7,
     "n": "Anastasios Douvikas",
     "t": "COM",
@@ -1246,6 +1407,7 @@
    },
    {
     "a": 0,
+    "c": "images/crests/2b777943aabd.png",
     "g": 7,
     "n": "Mateo Pellegrino",
     "t": "FIO",
@@ -1253,6 +1415,7 @@
    },
    {
     "a": 5,
+    "c": "images/crests/3be5e09524d4.png",
     "g": 7,
     "n": "Lautaro Martínez",
     "t": "INT",
@@ -1260,6 +1423,7 @@
    },
    {
     "a": 5,
+    "c": "images/crests/0651b2995d66.png",
     "g": 7,
     "n": "Tijjani Noslin",
     "t": "LAZ",
@@ -1270,6 +1434,7 @@
  "tables": {
   "BL1": [
    {
+    "c": "images/crests/b8476d6117f5.png",
     "gd": 16,
     "n": "Leverkusen",
     "p": 1,
@@ -1278,6 +1443,7 @@
     "t": "B04"
    },
    {
+    "c": "images/crests/0fadd34ea952.png",
     "gd": 15,
     "n": "Freiburg",
     "p": 2,
@@ -1286,6 +1452,7 @@
     "t": "SCF"
    },
    {
+    "c": "",
     "gd": 10,
     "n": "Dortmund",
     "p": 3,
@@ -1294,6 +1461,7 @@
     "t": "BVB"
    },
    {
+    "c": "",
     "gd": 21,
     "n": "Bayern",
     "p": 4,
@@ -1302,6 +1470,7 @@
     "t": "FCB"
    },
    {
+    "c": "",
     "gd": 15,
     "n": "RB Leipzig",
     "p": 5,
@@ -1310,6 +1479,7 @@
     "t": "RBL"
    },
    {
+    "c": "",
     "gd": 7,
     "n": "Augsburg",
     "p": 6,
@@ -1318,6 +1488,7 @@
     "t": "FCA"
    },
    {
+    "c": "",
     "gd": -1,
     "n": "Elversberg",
     "p": 7,
@@ -1326,6 +1497,7 @@
     "t": "ELV"
    },
    {
+    "c": "",
     "gd": -6,
     "n": "Frankfurt",
     "p": 8,
@@ -1334,6 +1506,7 @@
     "t": "SGE"
    },
    {
+    "c": "",
     "gd": 0,
     "n": "Hoffenheim",
     "p": 9,
@@ -1342,6 +1515,7 @@
     "t": "TSG"
    },
    {
+    "c": "",
     "gd": 0,
     "n": "Bremen",
     "p": 9,
@@ -1350,6 +1524,7 @@
     "t": "SVW"
    },
    {
+    "c": "",
     "gd": 2,
     "n": "1. FC Köln",
     "p": 11,
@@ -1358,6 +1533,7 @@
     "t": "KOE"
    },
    {
+    "c": "",
     "gd": -3,
     "n": "Mainz",
     "p": 12,
@@ -1366,6 +1542,7 @@
     "t": "M05"
    },
    {
+    "c": "",
     "gd": -3,
     "n": "Stuttgart",
     "p": 13,
@@ -1374,6 +1551,7 @@
     "t": "VFB"
    },
    {
+    "c": "",
     "gd": -15,
     "n": "HSV",
     "p": 14,
@@ -1382,6 +1560,7 @@
     "t": "HSV"
    },
    {
+    "c": "",
     "gd": -5,
     "n": "SC Paderborn",
     "p": 15,
@@ -1390,6 +1569,7 @@
     "t": "SCP"
    },
    {
+    "c": "",
     "gd": -11,
     "n": "Schalke",
     "p": 16,
@@ -1398,6 +1578,7 @@
     "t": "S04"
    },
    {
+    "c": "",
     "gd": -25,
     "n": "Union Berlin",
     "p": 17,
@@ -1406,6 +1587,7 @@
     "t": "UNB"
    },
    {
+    "c": "",
     "gd": -17,
     "n": "M'gladbach",
     "p": 18,
@@ -1417,6 +1599,7 @@
   "CL": [],
   "FL1": [
    {
+    "c": "images/crests/563842c1ce2f.png",
     "gd": 19,
     "n": "PSG",
     "p": 1,
@@ -1425,6 +1608,7 @@
     "t": "PSG"
    },
    {
+    "c": "images/crests/a988284018f0.png",
     "gd": 11,
     "n": "Marseille",
     "p": 2,
@@ -1433,6 +1617,7 @@
     "t": "MAR"
    },
    {
+    "c": "images/crests/0a8aa4d96950.png",
     "gd": 8,
     "n": "Paris FC",
     "p": 3,
@@ -1441,6 +1626,7 @@
     "t": "PFC"
    },
    {
+    "c": "images/crests/a8256b27a25e.png",
     "gd": 5,
     "n": "Olympique Lyon",
     "p": 4,
@@ -1449,6 +1635,7 @@
     "t": "LYO"
    },
    {
+    "c": "images/crests/908fa5b93403.png",
     "gd": 3,
     "n": "Monaco",
     "p": 5,
@@ -1457,6 +1644,7 @@
     "t": "ASM"
    },
    {
+    "c": "images/crests/06a910ee72d0.png",
     "gd": 2,
     "n": "Stade Rennais",
     "p": 6,
@@ -1465,6 +1653,7 @@
     "t": "REN"
    },
    {
+    "c": "images/crests/8fe21dce458a.png",
     "gd": 3,
     "n": "Lille",
     "p": 7,
@@ -1473,6 +1662,7 @@
     "t": "LIL"
    },
    {
+    "c": "images/crests/ed173b76106a.png",
     "gd": 3,
     "n": "Lorient",
     "p": 8,
@@ -1481,6 +1671,7 @@
     "t": "FCL"
    },
    {
+    "c": "images/crests/2b43258105be.png",
     "gd": 6,
     "n": "Brest",
     "p": 9,
@@ -1489,6 +1680,7 @@
     "t": "BRE"
    },
    {
+    "c": "images/crests/4ee609bd3496.png",
     "gd": 5,
     "n": "RC Lens",
     "p": 10,
@@ -1497,6 +1689,7 @@
     "t": "RCL"
    },
    {
+    "c": "images/crests/cad6e6c2d810.png",
     "gd": 3,
     "n": "Nice",
     "p": 11,
@@ -1505,6 +1698,7 @@
     "t": "NIC"
    },
    {
+    "c": "images/crests/e041aa5b23a9.png",
     "gd": 0,
     "n": "Toulouse",
     "p": 12,
@@ -1513,6 +1707,7 @@
     "t": "TOU"
    },
    {
+    "c": "",
     "gd": -7,
     "n": "Le Mans",
     "p": 13,
@@ -1521,6 +1716,7 @@
     "t": "LMF"
    },
    {
+    "c": "images/crests/8a64fec6e423.png",
     "gd": -11,
     "n": "Troyes",
     "p": 14,
@@ -1529,6 +1725,7 @@
     "t": "ETR"
    },
    {
+    "c": "images/crests/ad7b4bfc04d4.png",
     "gd": -6,
     "n": "Strasbourg",
     "p": 15,
@@ -1537,6 +1734,7 @@
     "t": "RC "
    },
    {
+    "c": "images/crests/c890af5d1d25.png",
     "gd": -13,
     "n": "Auxerre",
     "p": 16,
@@ -1545,6 +1743,7 @@
     "t": "AJA"
    },
    {
+    "c": "images/crests/6324115f7fff.png",
     "gd": -17,
     "n": "Angers SCO",
     "p": 17,
@@ -1553,6 +1752,7 @@
     "t": "ANG"
    },
    {
+    "c": "images/crests/e0b5908278e8.png",
     "gd": -14,
     "n": "Le Havre",
     "p": 18,
@@ -1563,6 +1763,7 @@
   ],
   "PD": [
    {
+    "c": "images/crests/31b2ca0cf694.png",
     "gd": 53,
     "n": "Barça",
     "p": 1,
@@ -1571,6 +1772,7 @@
     "t": "FCB"
    },
    {
+    "c": "images/crests/c9a9952b6a35.png",
     "gd": 33,
     "n": "Real Madrid",
     "p": 2,
@@ -1579,6 +1781,7 @@
     "t": "RMA"
    },
    {
+    "c": "images/crests/b3c0bb758ca2.png",
     "gd": 17,
     "n": "Atleti",
     "p": 3,
@@ -1587,6 +1790,7 @@
     "t": "ATL"
    },
    {
+    "c": "images/crests/79680ac2d6b2.png",
     "gd": 4,
     "n": "Real Betis",
     "p": 4,
@@ -1595,6 +1799,7 @@
     "t": "BET"
    },
    {
+    "c": "images/crests/011ca40cee62.png",
     "gd": 9,
     "n": "Sevilla FC",
     "p": 5,
@@ -1603,6 +1808,7 @@
     "t": "SEV"
    },
    {
+    "c": "images/crests/8d43b3fedfa8.png",
     "gd": 10,
     "n": "Athletic",
     "p": 6,
@@ -1611,6 +1817,7 @@
     "t": "ATH"
    },
    {
+    "c": "images/crests/b1945a8644e4.png",
     "gd": 8,
     "n": "Villarreal",
     "p": 7,
@@ -1619,6 +1826,7 @@
     "t": "VIL"
    },
    {
+    "c": "images/crests/ee98485083c2.png",
     "gd": -9,
     "n": "Real Sociedad",
     "p": 8,
@@ -1627,6 +1835,7 @@
     "t": "RSO"
    },
    {
+    "c": "images/crests/c3fee69794c9.png",
     "gd": 3,
     "n": "Alavés",
     "p": 9,
@@ -1635,6 +1844,7 @@
     "t": "ALA"
    },
    {
+    "c": "images/crests/3588c2f4f9da.png",
     "gd": 2,
     "n": "Espanyol",
     "p": 10,
@@ -1643,6 +1853,7 @@
     "t": "ESP"
    },
    {
+    "c": "images/crests/05dc872e3bd2.png",
     "gd": -11,
     "n": "Rayo Vallecano",
     "p": 11,
@@ -1651,6 +1862,7 @@
     "t": "RAY"
    },
    {
+    "c": "images/crests/c9abe85505e5.png",
     "gd": -15,
     "n": "Santander",
     "p": 12,
@@ -1659,6 +1871,7 @@
     "t": "SAN"
    },
    {
+    "c": "images/crests/b8d131f82c77.png",
     "gd": -7,
     "n": "Deportivo",
     "p": 13,
@@ -1667,6 +1880,7 @@
     "t": "DEP"
    },
    {
+    "c": "images/crests/f648848a0134.png",
     "gd": -15,
     "n": "Osasuna",
     "p": 14,
@@ -1675,6 +1889,7 @@
     "t": "OSA"
    },
    {
+    "c": "images/crests/4a318d597e0c.png",
     "gd": -10,
     "n": "Valencia",
     "p": 15,
@@ -1683,6 +1898,7 @@
     "t": "VAL"
    },
    {
+    "c": "images/crests/ddf48ac84ffe.png",
     "gd": -17,
     "n": "Getafe",
     "p": 16,
@@ -1691,6 +1907,7 @@
     "t": "GET"
    },
    {
+    "c": "images/crests/d2da3163f5d2.png",
     "gd": -7,
     "n": "Celta",
     "p": 17,
@@ -1699,6 +1916,7 @@
     "t": "CEL"
    },
    {
+    "c": "images/crests/a218f6727ced.png",
     "gd": -9,
     "n": "Levante",
     "p": 18,
@@ -1707,6 +1925,7 @@
     "t": "LEV"
    },
    {
+    "c": "images/crests/166471df7ecc.png",
     "gd": -11,
     "n": "Elche",
     "p": 19,
@@ -1715,6 +1934,7 @@
     "t": "ELC"
    },
    {
+    "c": "images/crests/80661d65b419.png",
     "gd": -28,
     "n": "Málaga",
     "p": 20,
@@ -1725,6 +1945,7 @@
   ],
   "PL": [
    {
+    "c": "images/crests/dfd117e8e5a3.png",
     "gd": 14,
     "n": "Arsenal",
     "p": 1,
@@ -1733,6 +1954,7 @@
     "t": "ARS"
    },
    {
+    "c": "images/crests/98af28a5b050.png",
     "gd": 12,
     "n": "Man City",
     "p": 2,
@@ -1741,6 +1963,7 @@
     "t": "MCI"
    },
    {
+    "c": "images/crests/8e5f682a90f7.png",
     "gd": 25,
     "n": "Brighton Hove",
     "p": 3,
@@ -1749,6 +1972,7 @@
     "t": "BHA"
    },
    {
+    "c": "images/crests/2a6c6308d68a.png",
     "gd": 13,
     "n": "Leeds United",
     "p": 4,
@@ -1757,6 +1981,7 @@
     "t": "LEE"
    },
    {
+    "c": "images/crests/4f88c46737df.png",
     "gd": 7,
     "n": "Liverpool",
     "p": 5,
@@ -1765,6 +1990,7 @@
     "t": "LIV"
    },
    {
+    "c": "images/crests/92a89f520a82.png",
     "gd": 8,
     "n": "Aston Villa",
     "p": 6,
@@ -1773,6 +1999,7 @@
     "t": "AVL"
    },
    {
+    "c": "images/crests/d4f60e84ad33.png",
     "gd": 12,
     "n": "Brentford",
     "p": 7,
@@ -1781,6 +2008,7 @@
     "t": "BRE"
    },
    {
+    "c": "images/crests/d23909f1bd90.png",
     "gd": 3,
     "n": "Chelsea",
     "p": 8,
@@ -1789,6 +2017,7 @@
     "t": "CHE"
    },
    {
+    "c": "images/crests/b7f6a32750b0.png",
     "gd": 3,
     "n": "Newcastle",
     "p": 9,
@@ -1797,6 +2026,7 @@
     "t": "NEW"
    },
    {
+    "c": "images/crests/405be3dce685.png",
     "gd": 1,
     "n": "Hull City",
     "p": 10,
@@ -1805,6 +2035,7 @@
     "t": "HUL"
    },
    {
+    "c": "images/crests/0489cffc2e53.png",
     "gd": 1,
     "n": "Tottenham",
     "p": 11,
@@ -1813,6 +2044,7 @@
     "t": "TOT"
    },
    {
+    "c": "images/crests/23fd487d0451.png",
     "gd": -1,
     "n": "Bournemouth",
     "p": 12,
@@ -1821,6 +2053,7 @@
     "t": "BOU"
    },
    {
+    "c": "images/crests/9af73f92ff8e.png",
     "gd": -7,
     "n": "Everton",
     "p": 13,
@@ -1829,6 +2062,7 @@
     "t": "EVE"
    },
    {
+    "c": "images/crests/30338054222c.png",
     "gd": -6,
     "n": "Nottingham",
     "p": 14,
@@ -1837,6 +2071,7 @@
     "t": "NOT"
    },
    {
+    "c": "images/crests/a9c77eabda81.png",
     "gd": -9,
     "n": "Sunderland",
     "p": 15,
@@ -1845,6 +2080,7 @@
     "t": "SUN"
    },
    {
+    "c": "images/crests/053e746158dd.png",
     "gd": -19,
     "n": "Coventry City",
     "p": 16,
@@ -1853,6 +2089,7 @@
     "t": "COV"
    },
    {
+    "c": "images/crests/4ab987db0e79.png",
     "gd": -12,
     "n": "Man United",
     "p": 17,
@@ -1861,6 +2098,7 @@
     "t": "MUN"
    },
    {
+    "c": "images/crests/04e2fc1bbd20.png",
     "gd": -12,
     "n": "Fulham",
     "p": 18,
@@ -1869,6 +2107,7 @@
     "t": "FUL"
    },
    {
+    "c": "images/crests/4979ed2c2270.png",
     "gd": -16,
     "n": "Crystal Palace",
     "p": 19,
@@ -1877,6 +2116,7 @@
     "t": "CRY"
    },
    {
+    "c": "images/crests/2636d0b7b221.png",
     "gd": -17,
     "n": "Ipswich Town",
     "p": 20,
@@ -1887,6 +2127,7 @@
   ],
   "SA": [
    {
+    "c": "images/crests/0651b2995d66.png",
     "gd": 25,
     "n": "Lazio",
     "p": 1,
@@ -1895,6 +2136,7 @@
     "t": "LAZ"
    },
    {
+    "c": "images/crests/3be5e09524d4.png",
     "gd": 23,
     "n": "Inter",
     "p": 2,
@@ -1903,6 +2145,7 @@
     "t": "INT"
    },
    {
+    "c": "images/crests/782c7e2ade1c.png",
     "gd": 16,
     "n": "Milan",
     "p": 3,
@@ -1911,6 +2154,7 @@
     "t": "MIL"
    },
    {
+    "c": "images/crests/370cdfc481d7.png",
     "gd": 24,
     "n": "Roma",
     "p": 4,
@@ -1919,6 +2163,7 @@
     "t": "ROM"
    },
    {
+    "c": "images/crests/a63d35f8ce59.png",
     "gd": 12,
     "n": "Como 1907",
     "p": 5,
@@ -1927,6 +2172,7 @@
     "t": "COM"
    },
    {
+    "c": "images/crests/3fd101775f02.png",
     "gd": 10,
     "n": "Juventus",
     "p": 6,
@@ -1935,6 +2181,7 @@
     "t": "JUV"
    },
    {
+    "c": "images/crests/8fdf1e9c8160.png",
     "gd": 5,
     "n": "Frosinone",
     "p": 7,
@@ -1943,6 +2190,7 @@
     "t": "FRO"
    },
    {
+    "c": "images/crests/22079e1413f9.png",
     "gd": 4,
     "n": "Bologna",
     "p": 8,
@@ -1951,6 +2199,7 @@
     "t": "BOL"
    },
    {
+    "c": "images/crests/3925d4d51889.png",
     "gd": 1,
     "n": "Atalanta",
     "p": 9,
@@ -1959,6 +2208,7 @@
     "t": "ATA"
    },
    {
+    "c": "images/crests/63b595418e27.png",
     "gd": 4,
     "n": "Napoli",
     "p": 10,
@@ -1967,6 +2217,7 @@
     "t": "NAP"
    },
    {
+    "c": "images/crests/65d896747203.png",
     "gd": -3,
     "n": "Torino",
     "p": 11,
@@ -1975,6 +2226,7 @@
     "t": "TOR"
    },
    {
+    "c": "images/crests/257dbff75246.png",
     "gd": -5,
     "n": "Monza",
     "p": 12,
@@ -1983,6 +2235,7 @@
     "t": "MON"
    },
    {
+    "c": "images/crests/41af4dd5e2c8.png",
     "gd": -11,
     "n": "Cagliari",
     "p": 13,
@@ -1991,6 +2244,7 @@
     "t": "CAG"
    },
    {
+    "c": "images/crests/09992326a104.png",
     "gd": -12,
     "n": "Genoa",
     "p": 14,
@@ -1999,6 +2253,7 @@
     "t": "GEN"
    },
    {
+    "c": "images/crests/68ab3bb17f51.png",
     "gd": -12,
     "n": "Sassuolo",
     "p": 15,
@@ -2007,6 +2262,7 @@
     "t": "SAS"
    },
    {
+    "c": "images/crests/ccc2617f119a.png",
     "gd": -18,
     "n": "Lecce",
     "p": 16,
@@ -2015,6 +2271,7 @@
     "t": "USL"
    },
    {
+    "c": "images/crests/2b777943aabd.png",
     "gd": -13,
     "n": "Fiorentina",
     "p": 17,
@@ -2023,6 +2280,7 @@
     "t": "FIO"
    },
    {
+    "c": "images/crests/c15ce35af634.png",
     "gd": -15,
     "n": "Udinese",
     "p": 18,
@@ -2031,6 +2289,7 @@
     "t": "UDI"
    },
    {
+    "c": "images/crests/f39677dc6238.png",
     "gd": -17,
     "n": "Venezia FC",
     "p": 19,
@@ -2039,6 +2298,7 @@
     "t": "VEN"
    },
    {
+    "c": "images/crests/2c6b968a1acc.png",
     "gd": -18,
     "n": "Parma",
     "p": 20,
