@@ -122,44 +122,8 @@
     "images/crests/04e2fc1bbd20.png"
    ],
    "id": 560712,
-   "s": "IN_PLAY",
+   "s": "FINISHED",
    "sa": 2,
-   "sh": 1
-  },
-  {
-   "a": [
-    "Bournemouth",
-    "BOU",
-    "images/crests/23fd487d0451.png"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Crystal Palace",
-    "CRY",
-    "images/crests/4979ed2c2270.png"
-   ],
-   "id": 560721,
-   "s": "IN_PLAY",
-   "sa": 0,
-   "sh": 0
-  },
-  {
-   "a": [
-    "Sunderland",
-    "SUN",
-    "images/crests/a9c77eabda81.png"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Man United",
-    "MUN",
-    "images/crests/4ab987db0e79.png"
-   ],
-   "id": 560717,
-   "s": "IN_PLAY",
-   "sa": 0,
    "sh": 1
   },
   {
@@ -177,7 +141,7 @@
    ],
    "id": 560713,
    "s": "IN_PLAY",
-   "sa": 2,
+   "sa": 3,
    "sh": 1
   },
   {
@@ -195,7 +159,43 @@
    ],
    "id": 560715,
    "s": "IN_PLAY",
+   "sa": 2,
+   "sh": 2
+  },
+  {
+   "a": [
+    "Bournemouth",
+    "BOU",
+    "images/crests/23fd487d0451.png"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Crystal Palace",
+    "CRY",
+    "images/crests/4979ed2c2270.png"
+   ],
+   "id": 560721,
+   "s": "IN_PLAY",
    "sa": 1,
+   "sh": 0
+  },
+  {
+   "a": [
+    "Sunderland",
+    "SUN",
+    "images/crests/a9c77eabda81.png"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Man United",
+    "MUN",
+    "images/crests/4ab987db0e79.png"
+   ],
+   "id": 560717,
+   "s": "FINISHED",
+   "sa": 0,
    "sh": 2
   },
   {
@@ -213,7 +213,7 @@
    ],
    "id": 560718,
    "s": "IN_PLAY",
-   "sa": 0,
+   "sa": 2,
    "sh": 0
   },
   {
@@ -231,7 +231,7 @@
    ],
    "id": 560714,
    "s": "IN_PLAY",
-   "sa": 0,
+   "sa": 1,
    "sh": 2
   },
   {
@@ -362,24 +362,6 @@
   },
   {
    "a": [
-    "Coventry City",
-    "COV",
-    "images/crests/053e746158dd.png"
-   ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
-   "h": [
-    "Liverpool",
-    "LIV",
-    "images/crests/4f88c46737df.png"
-   ],
-   "id": 560727,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Crystal Palace",
     "CRY",
     "images/crests/4979ed2c2270.png"
@@ -428,6 +410,24 @@
     "images/crests/dfd117e8e5a3.png"
    ],
    "id": 560725,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Coventry City",
+    "COV",
+    "images/crests/053e746158dd.png"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Liverpool",
+    "LIV",
+    "images/crests/4f88c46737df.png"
+   ],
+   "id": 560727,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -542,6 +542,24 @@
   },
   {
    "a": [
+    "Nice",
+    "NIC",
+    "images/crests/cad6e6c2d810.png"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Monaco",
+    "ASM",
+    "images/crests/908fa5b93403.png"
+   ],
+   "id": 559590,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Auxerre",
     "AJA",
     "images/crests/c890af5d1d25.png"
@@ -572,24 +590,6 @@
     "images/crests/8a64fec6e423.png"
    ],
    "id": 559588,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Nice",
-    "NIC",
-    "images/crests/cad6e6c2d810.png"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Monaco",
-    "ASM",
-    "images/crests/908fa5b93403.png"
-   ],
-   "id": 559590,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -758,24 +758,6 @@
   },
   {
    "a": [
-    "Strasbourg",
-    "RC ",
-    "images/crests/ad7b4bfc04d4.png"
-   ],
-   "c": "FL1",
-   "d": "2027-01-03T16:15:00Z",
-   "h": [
-    "Lille",
-    "LIL",
-    "images/crests/8fe21dce458a.png"
-   ],
-   "id": 559593,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Le Havre",
     "HAC",
     "images/crests/e0b5908278e8.png"
@@ -788,6 +770,24 @@
     "images/crests/0a8aa4d96950.png"
    ],
    "id": 559591,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Strasbourg",
+    "RC ",
+    "images/crests/ad7b4bfc04d4.png"
+   ],
+   "c": "FL1",
+   "d": "2027-01-03T16:15:00Z",
+   "h": [
+    "Lille",
+    "LIL",
+    "images/crests/8fe21dce458a.png"
+   ],
+   "id": 559593,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -1308,6 +1308,14 @@
     "tn": "Chelsea"
    },
    {
+    "a": 5,
+    "c": "images/crests/4ab987db0e79.png",
+    "g": 8,
+    "n": "Bruno Fernandes",
+    "t": "MUN",
+    "tn": "Man United"
+   },
+   {
     "a": 0,
     "c": "images/crests/92a89f520a82.png",
     "g": 8,
@@ -1338,14 +1346,6 @@
     "n": "Alexander Isak",
     "t": "LIV",
     "tn": "Liverpool"
-   },
-   {
-    "a": 5,
-    "c": "images/crests/4ab987db0e79.png",
-    "g": 7,
-    "n": "Bruno Fernandes",
-    "t": "MUN",
-    "tn": "Man United"
    }
   ],
   "SA": [
@@ -2298,7 +2298,7 @@
    },
    {
     "c": "images/crests/92a89f520a82.png",
-    "gd": 10,
+    "gd": 9,
     "n": "Aston Villa",
     "p": 4,
     "pl": 18,
@@ -2316,7 +2316,7 @@
    },
    {
     "c": "images/crests/4f88c46737df.png",
-    "gd": 5,
+    "gd": 6,
     "n": "Liverpool",
     "p": 6,
     "pl": 18,
@@ -2325,7 +2325,7 @@
    },
    {
     "c": "images/crests/d4f60e84ad33.png",
-    "gd": 13,
+    "gd": 14,
     "n": "Brentford",
     "p": 7,
     "pl": 18,
@@ -2333,28 +2333,37 @@
     "t": "BRE"
    },
    {
-    "c": "images/crests/b7f6a32750b0.png",
+    "c": "images/crests/d23909f1bd90.png",
     "gd": 4,
-    "n": "Newcastle",
+    "n": "Chelsea",
     "p": 8,
     "pl": 18,
-    "pts": 28,
+    "pts": 29,
+    "t": "CHE"
+   },
+   {
+    "c": "images/crests/b7f6a32750b0.png",
+    "gd": 3,
+    "n": "Newcastle",
+    "p": 9,
+    "pl": 18,
+    "pts": 26,
     "t": "NEW"
    },
    {
-    "c": "images/crests/d23909f1bd90.png",
-    "gd": 3,
-    "n": "Chelsea",
-    "p": 9,
+    "c": "images/crests/23fd487d0451.png",
+    "gd": 0,
+    "n": "Bournemouth",
+    "p": 10,
     "pl": 18,
-    "pts": 27,
-    "t": "CHE"
+    "pts": 26,
+    "t": "BOU"
    },
    {
     "c": "images/crests/405be3dce685.png",
     "gd": 1,
     "n": "Hull City",
-    "p": 10,
+    "p": 11,
     "pl": 18,
     "pts": 25,
     "t": "HUL"
@@ -2363,59 +2372,50 @@
     "c": "images/crests/0489cffc2e53.png",
     "gd": 1,
     "n": "Tottenham",
-    "p": 11,
+    "p": 12,
     "pl": 18,
     "pts": 24,
     "t": "TOT"
    },
    {
-    "c": "images/crests/23fd487d0451.png",
-    "gd": -1,
-    "n": "Bournemouth",
-    "p": 12,
+    "c": "images/crests/30338054222c.png",
+    "gd": -6,
+    "n": "Nottingham",
+    "p": 13,
     "pl": 18,
-    "pts": 24,
-    "t": "BOU"
+    "pts": 19,
+    "t": "NOT"
    },
    {
     "c": "images/crests/9af73f92ff8e.png",
     "gd": -7,
     "n": "Everton",
-    "p": 13,
+    "p": 14,
     "pl": 18,
     "pts": 19,
     "t": "EVE"
    },
    {
-    "c": "images/crests/30338054222c.png",
-    "gd": -7,
-    "n": "Nottingham",
-    "p": 14,
-    "pl": 18,
-    "pts": 18,
-    "t": "NOT"
-   },
-   {
-    "c": "images/crests/a9c77eabda81.png",
-    "gd": -10,
-    "n": "Sunderland",
-    "p": 15,
-    "pl": 18,
-    "pts": 17,
-    "t": "SUN"
-   },
-   {
     "c": "images/crests/4ab987db0e79.png",
-    "gd": -11,
+    "gd": -10,
     "n": "Man United",
-    "p": 16,
+    "p": 15,
     "pl": 18,
     "pts": 17,
     "t": "MUN"
    },
    {
+    "c": "images/crests/a9c77eabda81.png",
+    "gd": -11,
+    "n": "Sunderland",
+    "p": 16,
+    "pl": 18,
+    "pts": 17,
+    "t": "SUN"
+   },
+   {
     "c": "images/crests/053e746158dd.png",
-    "gd": -20,
+    "gd": -21,
     "n": "Coventry City",
     "p": 17,
     "pl": 18,
@@ -2423,31 +2423,31 @@
     "t": "COV"
    },
    {
-    "c": "images/crests/4979ed2c2270.png",
-    "gd": -16,
-    "n": "Crystal Palace",
+    "c": "images/crests/04e2fc1bbd20.png",
+    "gd": -13,
+    "n": "Fulham",
     "p": 18,
     "pl": 18,
-    "pts": 14,
+    "pts": 13,
+    "t": "FUL"
+   },
+   {
+    "c": "images/crests/4979ed2c2270.png",
+    "gd": -17,
+    "n": "Crystal Palace",
+    "p": 19,
+    "pl": 18,
+    "pts": 13,
     "t": "CRY"
    },
    {
     "c": "images/crests/2636d0b7b221.png",
-    "gd": -17,
+    "gd": -18,
     "n": "Ipswich Town",
-    "p": 19,
-    "pl": 18,
-    "pts": 14,
-    "t": "IPS"
-   },
-   {
-    "c": "images/crests/04e2fc1bbd20.png",
-    "gd": -13,
-    "n": "Fulham",
     "p": 20,
     "pl": 18,
     "pts": 13,
-    "t": "FUL"
+    "t": "IPS"
    }
   ],
   "SA": [
