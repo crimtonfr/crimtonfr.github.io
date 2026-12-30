@@ -56,24 +56,6 @@
   },
   {
    "a": [
-    "Brighton Hove",
-    "BHA",
-    "images/crests/8e5f682a90f7.png"
-   ],
-   "c": "PL",
-   "d": "2026-12-29T19:30:00Z",
-   "h": [
-    "Tottenham",
-    "TOT",
-    "images/crests/0489cffc2e53.png"
-   ],
-   "id": 560719,
-   "s": "FINISHED",
-   "sa": 1,
-   "sh": 1
-  },
-  {
-   "a": [
     "Leeds United",
     "LEE",
     "images/crests/2a6c6308d68a.png"
@@ -92,6 +74,24 @@
   },
   {
    "a": [
+    "Brighton Hove",
+    "BHA",
+    "images/crests/8e5f682a90f7.png"
+   ],
+   "c": "PL",
+   "d": "2026-12-29T19:30:00Z",
+   "h": [
+    "Tottenham",
+    "TOT",
+    "images/crests/0489cffc2e53.png"
+   ],
+   "id": 560719,
+   "s": "FINISHED",
+   "sa": 1,
+   "sh": 1
+  },
+  {
+   "a": [
     "Man City",
     "MCI",
     "images/crests/98af28a5b050.png"
@@ -107,6 +107,24 @@
    "s": "FINISHED",
    "sa": 0,
    "sh": 0
+  },
+  {
+   "a": [
+    "Arsenal",
+    "ARS",
+    "images/crests/dfd117e8e5a3.png"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T19:30:00Z",
+   "h": [
+    "Fulham",
+    "FUL",
+    "images/crests/04e2fc1bbd20.png"
+   ],
+   "id": 560712,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
   },
   {
    "a": [
@@ -176,24 +194,6 @@
     "images/crests/4ab987db0e79.png"
    ],
    "id": 560717,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Arsenal",
-    "ARS",
-    "images/crests/dfd117e8e5a3.png"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Fulham",
-    "FUL",
-    "images/crests/04e2fc1bbd20.png"
-   ],
-   "id": 560712,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -344,6 +344,42 @@
   },
   {
    "a": [
+    "Hull City",
+    "HUL",
+    "images/crests/405be3dce685.png"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Sunderland",
+    "SUN",
+    "images/crests/a9c77eabda81.png"
+   ],
+   "id": 560726,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Coventry City",
+    "COV",
+    "images/crests/053e746158dd.png"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Liverpool",
+    "LIV",
+    "images/crests/4f88c46737df.png"
+   ],
+   "id": 560727,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
     "Crystal Palace",
     "CRY",
     "images/crests/4979ed2c2270.png"
@@ -392,42 +428,6 @@
     "images/crests/dfd117e8e5a3.png"
    ],
    "id": 560725,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Coventry City",
-    "COV",
-    "images/crests/053e746158dd.png"
-   ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
-   "h": [
-    "Liverpool",
-    "LIV",
-    "images/crests/4f88c46737df.png"
-   ],
-   "id": 560727,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
-    "Hull City",
-    "HUL",
-    "images/crests/405be3dce685.png"
-   ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
-   "h": [
-    "Sunderland",
-    "SUN",
-    "images/crests/a9c77eabda81.png"
-   ],
-   "id": 560726,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -542,24 +542,6 @@
   },
   {
    "a": [
-    "Angers SCO",
-    "ANG",
-    "images/crests/6324115f7fff.png"
-   ],
-   "c": "FL1",
-   "d": "2027-01-02T20:00:00Z",
-   "h": [
-    "Toulouse",
-    "TOU",
-    "images/crests/e041aa5b23a9.png"
-   ],
-   "id": 559589,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Nice",
     "NIC",
     "images/crests/cad6e6c2d810.png"
@@ -608,6 +590,24 @@
     "images/crests/8a64fec6e423.png"
    ],
    "id": 559588,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Angers SCO",
+    "ANG",
+    "images/crests/6324115f7fff.png"
+   ],
+   "c": "FL1",
+   "d": "2027-01-02T20:00:00Z",
+   "h": [
+    "Toulouse",
+    "TOU",
+    "images/crests/e041aa5b23a9.png"
+   ],
+   "id": 559589,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -704,24 +704,6 @@
   },
   {
    "a": [
-    "Atalanta",
-    "ATA",
-    "images/crests/3925d4d51889.png"
-   ],
-   "c": "SA",
-   "d": "2027-01-03T14:00:00Z",
-   "h": [
-    "Udinese",
-    "UDI",
-    "images/crests/c15ce35af634.png"
-   ],
-   "id": 558469,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Lecce",
     "USL",
     "images/crests/ccc2617f119a.png"
@@ -734,6 +716,24 @@
     "images/crests/a63d35f8ce59.png"
    ],
    "id": 558470,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Atalanta",
+    "ATA",
+    "images/crests/3925d4d51889.png"
+   ],
+   "c": "SA",
+   "d": "2027-01-03T14:00:00Z",
+   "h": [
+    "Udinese",
+    "UDI",
+    "images/crests/c15ce35af634.png"
+   ],
+   "id": 558469,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -830,24 +830,6 @@
   },
   {
    "a": [
-    "Elche",
-    "ELC",
-    "images/crests/166471df7ecc.png"
-   ],
-   "c": "PD",
-   "d": "2027-01-03T17:30:00Z",
-   "h": [
-    "Málaga",
-    "MAL",
-    "images/crests/80661d65b419.png"
-   ],
-   "id": 564802,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Athletic",
     "ATH",
     "images/crests/8d43b3fedfa8.png"
@@ -860,6 +842,24 @@
     "images/crests/c9abe85505e5.png"
    ],
    "id": 564801,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Elche",
+    "ELC",
+    "images/crests/166471df7ecc.png"
+   ],
+   "c": "PD",
+   "d": "2027-01-03T17:30:00Z",
+   "h": [
+    "Málaga",
+    "MAL",
+    "images/crests/80661d65b419.png"
+   ],
+   "id": 564802,
    "s": "TIMED",
    "sa": null,
    "sh": null
