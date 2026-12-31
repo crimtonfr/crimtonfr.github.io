@@ -1,5 +1,72 @@
 [
  {
+  "date": "2026-12-31T04:26:57Z",
+  "file_id": "AgACAgQAAyEFAAMBUS4gOgADM2s12ZE4ElbCYFv2C6DSFkfrLgMBAAJeEmsb-Q-wUR4oVvnbBddPAQADAgADeQADPQQ",
+  "id": 1051,
+  "image": "images/1051.jpg",
+  "msg_ids": [
+   1051,
+   1052
+  ],
+  "photo_uid": "AQADXhJrG_kPsFF-",
+  "raw": {
+   "entities": [
+    {
+     "length": 5,
+     "offset": 7,
+     "type": "bold"
+    },
+    {
+     "length": 6,
+     "offset": 22,
+     "type": "bold"
+    },
+    {
+     "length": 14,
+     "offset": 781,
+     "type": "bold"
+    },
+    {
+     "length": 13,
+     "offset": 1240,
+     "type": "bold"
+    },
+    {
+     "length": 16,
+     "offset": 1417,
+     "type": "bold"
+    },
+    {
+     "length": 19,
+     "offset": 1833,
+     "type": "bold"
+    },
+    {
+     "length": 10,
+     "offset": 2203,
+     "type": "hashtag"
+    },
+    {
+     "length": 21,
+     "offset": 2916,
+     "type": "bold"
+    },
+    {
+     "length": 20,
+     "offset": 3294,
+     "type": "bold"
+    },
+    {
+     "length": 15,
+     "offset": 3778,
+     "type": "bold"
+    }
+   ],
+   "text": "Cuba : Trump répond à Macron, « Contrairement à Emmanuel, je fais ce qu'il faut » \n\nDonald Trump a répliqué à Emmanuel Macron sur Cuba, selon Euronews et Bluewin, qui reprennent l'AFP. Le 28 décembre 2026, sur son réseau Truth Social, il a écrit que le président français n'avait « absolument rien à voir avec Cuba ». Il a ajouté : « Contrairement à Emmanuel, je fais ce qu'il faut ». Il a aussi appelé Macron à se concentrer sur « la Révolution française » plutôt que sur Cuba.\n\nCette réponse fait suite à une publication de Macron sur X. Il y affirmait que l'action militaire américaine contre Cuba avait été « menée en violation du droit international ». Selon Euronews, il a aussi dit qu'une ingérence militaire ne produit jamais le changement que les peuples font eux-mêmes.\n\nSelon Euronews, Trump a décrit Macron comme le « bientôt ancien président » français. Il a affirmé que l'attaque avait été très bien accueillie parmi les Américains d'origine hispanique, avec des célébrations à Miami. Il a demandé pourquoi la France se préoccupait d'opérations touchant aux intérêts américains, à « 90 miles » de ses frontières. Il a ajouté que, contrairement à Macron, il aidait l'Europe sur l'Ukraine et gardait le détroit d'Ormuz ouvert.\n\nSelon Bluewin, les frappes américaines ont visé des cibles militaires dans le port de La Havane, en pleine nuit. Les articles consultés donnent peu de détails sur l'opération.\n\nD'après Euronews, d'autres réactions ont suivi. Berlin, en s'appuyant sur la Charte de l'ONU, a estimé qu'elle ne disposait pas d'éléments suffisants pour juger une intervention militaire justifiée au regard du droit international. Le Royaume-Uni s'est dit « préoccupé ». D'autres titres du site rapportent que le secrétaire général de l'ONU, António Guterres, a accusé Washington de violer le droit international.\n\nLes deux dirigeants se sont déjà opposés plus tôt dans l'année. En avril 2026, Trump avait critiqué la France pour avoir refusé le survol de son territoire à des avions militaires américains pendant le conflit avec l'Iran. Fin novembre, Macron avait demandé à Trump de ne pas s'ingérer dans la présidentielle française de 2027.\n\nSources : Euronews (AFP), Bluewin (AFP).\n#Actualité\n\nEN\n\nCuba: Trump hits back at Macron, \"Unlike Emmanuel, I do what's right\"\n\nDonald Trump has replied to Emmanuel Macron over Cuba, according to Euronews and Bluewin, both relaying AFP. On 28 December 2026, on his Truth Social network, he wrote that the French president had \"absolutely nothing to do with Cuba\". He added: \"Unlike Emmanuel, I do what's right\". He also urged Macron to focus on \"the French Revolution\" rather than Cuba.\n\nThe reply follows a post by Macron on X, saying that the US military action against Cuba had been \"carried out in violation of international law\". According to Euronews, he also said military interference never produces the change that peoples make for themselves.\n\nAccording to Euronews, Trump called Macron France's \"soon-to-be former president\". He claimed the attack was very popular among Hispanic Americans, with celebrations in Miami. He asked why France cared about operations in the US's core interests, \"90 miles\" from its border. He added that, unlike Macron, he was helping Europe on Ukraine and keeping the Strait of Hormuz open.\n\nAccording to Bluewin, the US strikes hit military targets in Havana's harbour overnight. The articles reviewed give few details about the operation.\n\nEuronews reports further reactions. Berlin, citing the UN Charter, said it lacked sufficient grounds to consider a military intervention justified under international law. The UK said it was \"concerned\". Other headlines on the site report that UN Secretary-General António Guterres accused Washington of violating international law.\n\nThe two leaders have clashed before this year. In April 2026, Trump criticised France for refusing overflight to US military aircraft during the Iran conflict. In late November, Macron urged Trump not to interfere in France's 2027 presidential election.\n\nSources: Euronews (AFP), Bluewin (AFP)."
+  },
+  "slug": "cuba-trump-repond-a-macron-contrairement-a-emmanuel-je-fais-1051"
+ },
+ {
   "date": "2026-12-30T07:09:00Z",
   "file_id": "AgACAgQAAyEFAAMBUS4gOgADMWs0rgsT_1i6ik3gFZTDFIbQM5zmAAJzEGsb2VyoUd9UEoncFt9nAQADAgADeQADPQQ",
   "id": 1049,
