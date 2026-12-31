@@ -74,24 +74,6 @@
   },
   {
    "a": [
-    "Brentford",
-    "BRE",
-    "images/crests/d4f60e84ad33.png"
-   ],
-   "c": "PL",
-   "d": "2026-12-30T19:30:00Z",
-   "h": [
-    "Coventry City",
-    "COV",
-    "images/crests/053e746158dd.png"
-   ],
-   "id": 560713,
-   "s": "FINISHED",
-   "sa": 3,
-   "sh": 1
-  },
-  {
-   "a": [
     "Nottingham",
     "NOT",
     "images/crests/30338054222c.png"
@@ -146,21 +128,21 @@
   },
   {
    "a": [
-    "Chelsea",
-    "CHE",
-    "images/crests/d23909f1bd90.png"
+    "Brentford",
+    "BRE",
+    "images/crests/d4f60e84ad33.png"
    ],
    "c": "PL",
-   "d": "2026-12-30T20:15:00Z",
+   "d": "2026-12-30T19:30:00Z",
    "h": [
-    "Ipswich Town",
-    "IPS",
-    "images/crests/2636d0b7b221.png"
+    "Coventry City",
+    "COV",
+    "images/crests/053e746158dd.png"
    ],
-   "id": 560718,
+   "id": 560713,
    "s": "FINISHED",
-   "sa": 4,
-   "sh": 0
+   "sa": 3,
+   "sh": 1
   },
   {
    "a": [
@@ -179,6 +161,24 @@
    "s": "FINISHED",
    "sa": 5,
    "sh": 2
+  },
+  {
+   "a": [
+    "Chelsea",
+    "CHE",
+    "images/crests/d23909f1bd90.png"
+   ],
+   "c": "PL",
+   "d": "2026-12-30T20:15:00Z",
+   "h": [
+    "Ipswich Town",
+    "IPS",
+    "images/crests/2636d0b7b221.png"
+   ],
+   "id": 560718,
+   "s": "FINISHED",
+   "sa": 4,
+   "sh": 0
   },
   {
    "a": [
@@ -308,24 +308,6 @@
   },
   {
    "a": [
-    "Crystal Palace",
-    "CRY",
-    "images/crests/4979ed2c2270.png"
-   ],
-   "c": "PL",
-   "d": "2027-01-02T15:00:00Z",
-   "h": [
-    "Brentford",
-    "BRE",
-    "images/crests/d4f60e84ad33.png"
-   ],
-   "id": 560723,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Fulham",
     "FUL",
     "images/crests/04e2fc1bbd20.png"
@@ -374,6 +356,24 @@
     "images/crests/4f88c46737df.png"
    ],
    "id": 560727,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Crystal Palace",
+    "CRY",
+    "images/crests/4979ed2c2270.png"
+   ],
+   "c": "PL",
+   "d": "2027-01-02T15:00:00Z",
+   "h": [
+    "Brentford",
+    "BRE",
+    "images/crests/d4f60e84ad33.png"
+   ],
+   "id": 560723,
    "s": "TIMED",
    "sa": null,
    "sh": null
