@@ -254,24 +254,6 @@
   },
   {
    "a": [
-    "Lazio",
-    "LAZ",
-    "images/crests/0651b2995d66.png"
-   ],
-   "c": "SA",
-   "d": "2027-01-02T14:00:00Z",
-   "h": [
-    "Fiorentina",
-    "FIO",
-    "images/crests/2b777943aabd.png"
-   ],
-   "id": 558478,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Venezia FC",
     "VEN",
     "images/crests/f39677dc6238.png"
@@ -284,6 +266,24 @@
     "images/crests/65d896747203.png"
    ],
    "id": 558474,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Lazio",
+    "LAZ",
+    "images/crests/0651b2995d66.png"
+   ],
+   "c": "SA",
+   "d": "2027-01-02T14:00:00Z",
+   "h": [
+    "Fiorentina",
+    "FIO",
+    "images/crests/2b777943aabd.png"
+   ],
+   "id": 558478,
    "s": "TIMED",
    "sa": null,
    "sh": null
