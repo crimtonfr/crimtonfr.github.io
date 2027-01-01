@@ -704,24 +704,6 @@
   },
   {
    "a": [
-    "Strasbourg",
-    "RC ",
-    "images/crests/ad7b4bfc04d4.png"
-   ],
-   "c": "FL1",
-   "d": "2027-01-03T16:15:00Z",
-   "h": [
-    "Lille",
-    "LIL",
-    "images/crests/8fe21dce458a.png"
-   ],
-   "id": 559593,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Le Havre",
     "HAC",
     "images/crests/e0b5908278e8.png"
@@ -734,6 +716,24 @@
     "images/crests/0a8aa4d96950.png"
    ],
    "id": 559591,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Strasbourg",
+    "RC ",
+    "images/crests/ad7b4bfc04d4.png"
+   ],
+   "c": "FL1",
+   "d": "2027-01-03T16:15:00Z",
+   "h": [
+    "Lille",
+    "LIL",
+    "images/crests/8fe21dce458a.png"
+   ],
+   "id": 559593,
    "s": "TIMED",
    "sa": null,
    "sh": null
@@ -1118,24 +1118,6 @@
   },
   {
    "a": [
-    "Coventry City",
-    "COV",
-    "images/crests/053e746158dd.png"
-   ],
-   "c": "PL",
-   "d": "2027-01-06T19:30:00Z",
-   "h": [
-    "Ipswich Town",
-    "IPS",
-    "images/crests/2636d0b7b221.png"
-   ],
-   "id": 560741,
-   "s": "TIMED",
-   "sa": null,
-   "sh": null
-  },
-  {
-   "a": [
     "Tottenham",
     "TOT",
     "images/crests/0489cffc2e53.png"
@@ -1148,6 +1130,24 @@
     "images/crests/04e2fc1bbd20.png"
    ],
    "id": 560737,
+   "s": "TIMED",
+   "sa": null,
+   "sh": null
+  },
+  {
+   "a": [
+    "Coventry City",
+    "COV",
+    "images/crests/053e746158dd.png"
+   ],
+   "c": "PL",
+   "d": "2027-01-06T19:30:00Z",
+   "h": [
+    "Ipswich Town",
+    "IPS",
+    "images/crests/2636d0b7b221.png"
+   ],
+   "id": 560741,
    "s": "TIMED",
    "sa": null,
    "sh": null
